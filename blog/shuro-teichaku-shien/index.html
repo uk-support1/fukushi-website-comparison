@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Admin analytics exclusion: must run before gtag.js (?analytics=off / ?analytics=on) -->
+<script>
+(function(){
+  var ID='G-KNYX0KWWLY',K='ga_exclude',m=null,err=false,note=null;
+  function hasCk(){try{return /(?:^|;\s*)ga_exclude=1(?:;|$)/.test(document.cookie)}catch(e){return false}}
+  function hasLs(){try{return localStorage.getItem(K)==='1'}catch(e){return false}}
+  function isOn(){return hasCk()||hasLs()}
+  function put(v){
+    try{document.cookie=K+'='+(v?'1':'')+'; Path=/; SameSite=Lax; Max-Age='+(v?34560000:0)+(location.protocol==='https:'?'; Secure':'')}catch(e){}
+    try{if(v)localStorage.setItem(K,'1');else localStorage.removeItem(K)}catch(e){}
+  }
+  var q=location.search;
+  if(q.length>1){
+    var parts=q.slice(1).split('&'),keep=[];
+    for(var i=0;i<parts.length;i++){
+      var kv=parts[i].split('='),key=kv[0];
+      try{key=decodeURIComponent(key)}catch(e){}
+      var val=kv.slice(1).join('=');
+      if(key==='analytics'&&(val==='off'||val==='on'))m=val;else keep.push(parts[i]);
+    }
+    if(m){
+      put(m==='off');
+      err=m==='off'?!isOn():isOn();
+      note=err?'設定を保存できませんでした。ブラウザのCookie設定をご確認ください':m==='off'?'このブラウザはアクセス解析から除外されました':'アクセス解析の除外設定を解除しました';
+      try{history.replaceState(history.state,'',location.pathname+(keep.length?'?'+keep.join('&'):'')+location.hash)}catch(e){}
+    }
+  }
+  if(isOn()){window['ga-disable-'+ID]=true;if(!m)put(true)}
+  else if(m==='off'){window['ga-disable-'+ID]=true}
+  if(note){
+    var show=function(){
+      var d=document.createElement('div');
+      d.setAttribute('role','status');
+      d.textContent=note;
+      d.style.cssText='position:fixed;left:50%;bottom:20px;transform:translateX(-50%);max-width:calc(100% - 32px);padding:10px 16px;border-radius:6px;color:#fff;font:13px/1.6 sans-serif;z-index:2147483647;pointer-events:none;box-shadow:0 2px 8px rgba(0,0,0,.25);background:'+(err?'#b3401f':'#1e493c');
+      document.body.appendChild(d);
+      setTimeout(function(){if(d.parentNode)d.parentNode.removeChild(d)},4000);
+    };
+    if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',show);else show();
+  }
+})();
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KNYX0KWWLY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-KNYX0KWWLY');
+</script>
+
+<title>就労定着支援とは？就職後6か月から最長3年、受けられる支援と利用の条件・費用｜福祉ホームページ制作比較ガイド</title>
+<meta name="description" content="障害のある方が就職した後、職場に定着できるよう支える就労定着支援について、対象者、利用できる期間（就職後6か月経過後から最長3年）、支援内容、利用料、ジョブコーチや障害者就業・生活支援センターとの違いを解説します。">
+<link rel="canonical" href="https://fukushi-hp-hikaku.com/blog/shuro-teichaku-shien/">
+
+<meta property="og:site_name" content="福祉ホームページ制作比較ガイド">
+<meta property="og:type" content="article">
+<meta property="og:title" content="就労定着支援とは？就職後6か月から最長3年、受けられる支援と利用の条件・費用｜福祉ホームページ制作比較ガイド">
+<meta property="og:description" content="障害のある方が就職した後、職場に定着できるよう支える就労定着支援について、対象者、利用できる期間（就職後6か月経過後から最長3年）、支援内容、利用料、ジョブコーチや障害者就業・生活支援センターとの違いを解説します。">
+<meta property="og:url" content="https://fukushi-hp-hikaku.com/blog/shuro-teichaku-shien/">
+<meta property="og:image" content="https://fukushi-hp-hikaku.com/assets/images/blog/shuro-teichaku-shien.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-11-29">
+<meta property="article:modified_time" content="2026-11-29">
+<meta property="article:section" content="福祉の基礎知識">
+<link rel="icon" href="../../favicon.ico?v=3" sizes="any">
+<link rel="icon" type="image/png" sizes="16x16" href="../../favicon-v3-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../../favicon-v3-32x32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="../../favicon-v3-48x48.png">
+<link rel="apple-touch-icon" href="../../apple-touch-icon-v3.png">
+<link rel="icon" type="image/png" sizes="192x192" href="https://fukushi-hp-hikaku.com/favicon-v3-192x192.png">
+<link rel="manifest" href="../../site.webmanifest">
+<meta name="theme-color" content="#1e493c">
+
+<link rel="stylesheet" href="../../assets/css/base.css">
+<link rel="stylesheet" href="../../assets/css/blog.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "就労定着支援とは？就職後6か月から最長3年、受けられる支援と利用の条件・費用",
+  "description": "障害のある方が就職した後、職場に定着できるよう支える就労定着支援について、対象者、利用できる期間（就職後6か月経過後から最長3年）、支援内容、利用料、ジョブコーチや障害者就業・生活支援センターとの違いを解説します。",
+  "mainEntityOfPage": "https://fukushi-hp-hikaku.com/blog/shuro-teichaku-shien/",
+  "url": "https://fukushi-hp-hikaku.com/blog/shuro-teichaku-shien/",
+  "datePublished": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "articleSection": "福祉の基礎知識",
+  "inLanguage": "ja",
+  "author": {
+    "@type": "Organization",
+    "name": "福祉ホームページ制作比較ガイド編集部",
+    "url": "https://fukushi-hp-hikaku.com/about/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "福祉ホームページ制作比較ガイド",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://fukushi-hp-hikaku.com/favicon-v3-512x512.png"
+    }
+  },
+  "image": "https://fukushi-hp-hikaku.com/assets/images/blog/shuro-teichaku-shien.jpg"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ホーム",
+      "item": "https://fukushi-hp-hikaku.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "お役立ち記事",
+      "item": "https://fukushi-hp-hikaku.com/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "福祉の基礎知識",
+      "item": "https://fukushi-hp-hikaku.com/blog/category/fukushi-kiso/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "就労定着支援とは？就職後6か月から最長3年、受けられる支援と利用の条件・費用",
+      "item": "https://fukushi-hp-hikaku.com/blog/shuro-teichaku-shien/"
+    }
+  ]
+}
+</script>
+</head>
+<body class="blog-page">
+
+<header class="site-header">
+<div class="container site-header__inner">
+<a class="site-header__logo" href="../../">
+<span class="site-header__logo-icon"><img src="../../assets/images/brand/logo.png" alt=""></span>
+<span class="site-header__logo-text">福祉ホームページ制作比較ガイド</span>
+</a>
+
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="global-nav" aria-label="メニューを開閉">
+<span class="nav-toggle__bar"></span>
+<span class="nav-toggle__bar"></span>
+<span class="nav-toggle__bar"></span>
+</button>
+
+<nav class="global-nav" id="global-nav">
+<ul class="global-nav__list">
+<li class="global-nav__item"><a class="global-nav__link" href="../../#comparisons">比較記事</a></li>
+<li class="global-nav__item"><a class="global-nav__link" href="../../blog/">お役立ち記事</a></li>
+<li class="global-nav__item"><a class="global-nav__link" href="../../#criteria">比較基準</a></li>
+<li class="global-nav__item"><a class="global-nav__link" href="../../about/">運営者情報</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<main>
+<div class="container blog-container">
+<nav class="blog-breadcrumb" aria-label="パンくずリスト"><ol><li><a href="../../">ホーム</a></li><li><a href="../../blog/">お役立ち記事</a></li><li><a href="../../blog/category/fukushi-kiso/">福祉の基礎知識</a></li><li aria-current="page">就労定着支援とは？就職後6か月から最長3年、受けられる支援と利用の条件・費用</li></ol></nav>
+<article class="blog-article">
+<header class="blog-article__head">
+<a class="blog-cat blog-cat--fukushi-kiso" href="../../blog/category/fukushi-kiso/">福祉の基礎知識</a>
+<h1 class="blog-article__title">就労定着支援とは？就職後6か月から最長3年、受けられる支援と利用の条件・費用</h1>
+<p class="blog-article__meta">
+<span>公開日 <time datetime="2026-11-29">2026年11月29日</time></span>
+
+<span>読了目安 約3分</span>
+<span>執筆・編集 <a href="../../about/">福祉ホームページ制作比較ガイド編集部</a></span>
+</p>
+<figure class="blog-article__cover"><img src="../../assets/images/blog/shuro-teichaku-shien.jpg" alt="" width="1200" height="630" fetchpriority="high"></figure>
+<p class="blog-article__lead">就職はゴールではなくスタートです。新しい職場での人間関係、仕事の進め方、生活リズムの変化など、就職後に困りごとが出てくることは珍しくありません。就職した後の「働き続ける」を支えるのが、就労定着支援です。</p>
+</header>
+<div class="blog-summary"><p class="blog-summary__title">この記事でわかること</p><ul><li>就労定着支援の目的と、対象となる方</li><li>利用できる期間（就職後6か月経過後から最長3年）</li><li>受けられる支援の内容と利用料</li><li>ジョブコーチ、障害者就業・生活支援センターとの違い</li></ul></div>
+<nav class="blog-toc" aria-label="目次"><p class="blog-toc__title">目次</p><ol><li><a href="#sec-1">就労定着支援とは</a></li><li><a href="#sec-2">対象となる方</a></li><li><a href="#sec-3">利用できる期間</a></li><li><a href="#sec-4">受けられる支援の内容</a></li><li><a href="#sec-5">利用料</a></li><li><a href="#sec-6">ほかの定着支援との違い</a></li><li><a href="#sec-7">事業所選びで確認したいこと</a></li><li><a href="#sec-8">まとめ</a></li></ol></nav>
+<div class="blog-body">
+<h2 id="sec-1">就労定着支援とは</h2>
+<p>就労定着支援は、障害者総合支援法の「訓練等給付」にもとづくサービスで、2018年4月に始まりました。障害のある方が一般企業などに就職した後、仕事を続けるうえで生じる生活面・職場面の課題に対応し、職場への定着を支援します。</p>
+<div class="blog-box blog-box--point"><p class="blog-box__title">定着支援の取り組みは、ホームページで伝えると強みになります</p><p>就職後の支援を行っていることは、企業にも本人にも安心材料です。載せ方の相談ができる制作会社は、<a href="../../comparisons/shuro-iko-comparison.html">就労移行支援向けの比較記事</a>で探せます。</p>
+<ul class="blog-list"><li><strong><a href="../../comparisons/shuro-iko-comparison.html">就労移行支援向けホームページ制作会社比較を見る ›</a></strong></li></ul></div>
+<h2 id="sec-2">対象となる方</h2>
+<p>就労移行支援、就労継続支援A型・B型、生活介護、自立訓練を利用した後に、<strong>一般企業などに就職した方</strong>で、就労に伴う環境の変化により生活面の課題が生じている方が対象です。</p>
+<h2 id="sec-3">利用できる期間</h2>
+<div class="blog-table-wrap"><table class="blog-table"><thead><tr><th scope="col">時期</th><th scope="col">支援を行うところ</th></tr></thead><tbody><tr><th scope="row">就職から6か月まで</th><td>就職前に利用していた就労移行支援事業所などが、職場定着の支援を行う</td></tr><tr><th scope="row">就職後6か月経過後〜最長3年</th><td>就労定着支援事業所が支援を行う</td></tr></tbody></table></div>
+<p>就労定着支援を利用できるのは、<strong>就職して6か月が経過した後から、最長3年間</strong>です。利用期間は1年ごとに更新します。</p>
+<h2 id="sec-4">受けられる支援の内容</h2>
+<p>就労定着支援事業所の支援員が、本人との面談や職場訪問を通じて、次のような支援を行います。</p>
+<ul class="blog-list"><li><strong>生活リズムの相談</strong>：通勤、睡眠、食事など、働き始めて変化した生活の整え方</li><li><strong>体調管理の相談</strong>：服薬、通院、疲れやストレスへの対処</li><li><strong>金銭管理の相談</strong>：給料の使い方、家計の管理</li><li><strong>職場の困りごとの相談</strong>：仕事の進め方、人間関係、配慮してほしいことの伝え方</li><li><strong>企業との調整</strong>：本人の同意のもと、上司や人事担当者と働き方や配慮について話し合う</li><li><strong>関係機関との連携</strong>：医療機関、障害者就業・生活支援センターなどとの連絡調整</li></ul>
+<p>本人と月1回以上対面で面談を行うことが基本とされ、企業への訪問も定期的に行います。</p>
+<h2 id="sec-5">利用料</h2>
+<p>利用者負担はサービス費用の1割が原則で、本人と配偶者の所得に応じた負担上限月額があります。</p>
+<div class="blog-table-wrap"><table class="blog-table"><thead><tr><th scope="col">世帯の区分</th><th scope="col">負担上限月額</th></tr></thead><tbody><tr><th scope="row">生活保護受給世帯</th><td>0円</td></tr><tr><th scope="row">市町村民税非課税世帯</th><td>0円</td></tr><tr><th scope="row">市町村民税課税世帯（所得割16万円未満）</th><td>9,300円</td></tr><tr><th scope="row">上記以外</th><td>37,200円</td></tr></tbody></table></div>
+<p>就職して給料を得るようになると、市町村民税が課税され、自己負担が発生する場合があります。利用を始める前に、負担額の目安を確認しておきましょう。</p>
+<h2 id="sec-6">ほかの定着支援との違い</h2>
+<p>就職後の定着を支える仕組みは、就労定着支援以外にもあります。</p>
+<div class="blog-table-wrap"><table class="blog-table"><thead><tr><th scope="col">支援</th><th scope="col">実施するところ</th><th scope="col">特徴</th></tr></thead><tbody><tr><th scope="row">就労定着支援</th><td>就労定着支援事業所（障害福祉サービス）</td><td>就職後6か月経過後から最長3年。生活面を含めて支援</td></tr><tr><th scope="row">職場適応援助者（ジョブコーチ）</th><td>地域障害者職業センター、福祉施設、企業など</td><td>職場に出向き、仕事の進め方や職場環境の調整を集中的に支援</td></tr><tr><th scope="row">障害者就業・生活支援センター</th><td>都道府県が指定した法人</td><td>就業と生活の両面から、期間の定めなく相談に応じる</td></tr></tbody></table></div>
+<p>就労定着支援の利用が終わった後は、障害者就業・生活支援センターなどへ支援を引き継ぐのが一般的です。</p>
+<h2 id="sec-7">事業所選びで確認したいこと</h2>
+<ol class="blog-olist"><li><strong>面談の場所と時間</strong>：仕事帰りや休日に面談できるか、オンラインに対応しているか</li><li><strong>職場訪問の方針</strong>：企業への訪問の頻度、障害を開示していない場合の対応</li><li><strong>定着の実績</strong>：支援した方の定着状況</li><li><strong>終了後の引き継ぎ</strong>：3年後にどこへ支援を引き継ぐか</li></ol>
+<p>就労定着支援の基本報酬は、支援した方の就労定着率が高いほど高くなる仕組みです。定着の実績は、事業所を選ぶときの参考になります。</p>
+<h2 id="sec-8">まとめ</h2>
+<p>就労定着支援は、障害のある方が一般企業などに就職した後、6か月経過後から最長3年間、生活面と職場面の両方から定着を支えるサービスです。就職前に利用していた事業所の支援（就職後6か月まで）から引き継ぐ形で利用します。</p>
+<p>就職を目指す段階から、就職後の支援まで見通して事業所を選ぶことが、長く働き続けるための大切な準備になります。就職に向けた準備については「<a href="../../blog/shuro-iko-shien/">就労移行支援とは</a>」で解説しています。</p>
+<div class="blog-box blog-box--info"><p class="blog-box__title">就労移行とあわせて、ホームページで伝えるなら</p><p>就労移行支援と就労定着支援を一緒に行っている場合、1つのサイトでページを分けて見せる方法があります。費用と更新方法は、<a href="../../comparisons/shuro-iko-comparison.html">就労移行支援向けホームページ制作会社比較</a>で確認してみてください。</p>
+<ul class="blog-list"><li><strong><a href="../../comparisons/shuro-iko-comparison.html">就労移行支援向けホームページ制作会社比較を見る ›</a></strong></li></ul></div>
+</div>
+<section class="blog-faq" id="faq"><h2>よくある質問</h2><details class="blog-faq__item"><summary>職場に支援員が来ることを、会社に知られたくない場合はどうなりますか？</summary><div class="blog-faq__a"><p>就労定着支援では、本人の同意のもとで企業との連絡・調整を行います。企業に障害を開示していない場合（クローズ就労）は、職場訪問を行わず、本人との面談を中心に支援する方法もあります。どのような支援を望むかを事業所と相談してください。</p></div></details><details class="blog-faq__item"><summary>3年が過ぎた後に困りごとが出たらどうすればよいですか？</summary><div class="blog-faq__a"><p>就労定着支援の終了後は、障害者就業・生活支援センターなどに支援を引き継ぐのが一般的です。利用終了の前に、事業所が引き継ぎ先と連携してくれることが多いので、早めに相談しておきましょう。</p></div></details><details class="blog-faq__item"><summary>就労継続支援A型から一般企業に就職した場合も使えますか？</summary><div class="blog-faq__a"><p>使えます。就労移行支援だけでなく、就労継続支援A型・B型、生活介護、自立訓練を利用して一般就労した方も対象です。</p></div></details></section>
+<section class="blog-sources"><h2>参考資料・出典</h2><ul><li><a href="https://www.pref.saitama.lg.jp/b0605/shien/teichaku/teichaku.html" target="_blank" rel="noopener">埼玉県「就労定着支援について」</a></li><li><a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/service/naiyou.html" target="_blank" rel="noopener">厚生労働省「障害福祉サービスについて」</a></li></ul><p class="blog-sources__note">制度・料金・統計は改定される場合があります。最新の内容は各出典の公式情報でご確認ください。</p></section>
+<aside class="blog-cta"><p class="blog-cta__title">業種別にホームページ制作会社を比較する</p><p>料金・対応範囲・公開後のサポートを、公式情報をもとに整理しています。</p><ul><li><a href="../../comparisons/welfare-comparison.html">福祉事業所向けホームページ制作会社比較 ›</a></li><li><a href="../../comparisons/group-home-comparison.html">障害者グループホーム向けホームページ制作会社比較 ›</a></li><li><a href="../../comparisons/b-type-comparison.html">就労継続支援B型向けホームページ制作会社比較 ›</a></li><li><a href="../../comparisons/shuro-iko-comparison.html">就労移行支援向けホームページ制作会社比較 ›</a></li><li><a href="../../comparisons/houkago-day-comparison.html">放課後等デイサービス向けホームページ制作会社比較 ›</a></li><li><a href="../../comparisons/jihatsu-comparison.html">児童発達支援向けホームページ制作会社比較 ›</a></li><li><a href="../../comparisons/a-type-comparison.html">就労継続支援A型向けホームページ制作会社比較 ›</a></li><li><a href="../../comparisons/seikatsu-kaigo-comparison.html">生活介護向けホームページ制作会社比較 ›</a></li><li><a href="../../comparisons/soudan-shien-comparison.html">相談支援事業所向けホームページ制作会社比較 ›</a></li></ul></aside>
+</article>
+<section class="blog-related"><h2 class="blog-related__title">あわせて読みたい</h2><div class="blog-grid"><a class="blog-card blog-card--fukushi-kiso" href="../../blog/shuro-iko-shien/">
+<span class="blog-card__thumb"><img src="../../assets/images/blog/shuro-iko-shien-sm.jpg" alt="" width="600" height="315" loading="lazy" decoding="async"></span>
+<span class="blog-card__body">
+<span class="blog-cat blog-cat--fukushi-kiso">福祉の基礎知識</span>
+<h3 class="blog-card__title">就労移行支援とは？対象者・利用期間2年・利用の流れと、就労定着支援・就労選択支援との関係</h3>
+<p class="blog-card__desc">一般企業への就職を目指す障害のある方が利用する就労移行支援について、対象者（原則65歳未満）、標準利用期間2年、訓練内容、利用料、利用開始までの流れ、就職後の就労定着支援や2027年4月から原則利用となる就労選択支援との関係を解説します。</p>
+<span class="blog-card__foot"><span class="blog-card__meta"><time datetime="2026-11-13">2026年11月13日</time>更新</span><span class="blog-card__more">記事を読む<span aria-hidden="true"> →</span></span></span>
+</span>
+</a>
+<a class="blog-card blog-card--fukushi-kiso" href="../../blog/a-type-b-type-difference/">
+<span class="blog-card__thumb"><img src="../../assets/images/blog/a-type-b-type-difference-sm.jpg" alt="" width="600" height="315" loading="lazy" decoding="async"></span>
+<span class="blog-card__body">
+<span class="blog-cat blog-cat--fukushi-kiso">福祉の基礎知識</span>
+<h3 class="blog-card__title">就労継続支援A型とB型の違いとは？対象者・給与（工賃）・働き方を比較表で解説</h3>
+<p class="blog-card__desc">就労継続支援A型とB型の違いを、雇用契約の有無、対象者、賃金・工賃、利用期間、年齢などの観点から比較表で解説。就労移行支援や2025年10月開始の就労選択支援との関係、事業所ホームページで伝えるべきポイントも紹介します。</p>
+<span class="blog-card__foot"><span class="blog-card__meta"><time datetime="2026-06-18">2026年6月18日</time>更新</span><span class="blog-card__more">記事を読む<span aria-hidden="true"> →</span></span></span>
+</span>
+</a>
+<a class="blog-card blog-card--fukushi-kiso" href="../../blog/jiritsu-kunren/">
+<span class="blog-card__thumb"><img src="../../assets/images/blog/jiritsu-kunren-sm.jpg" alt="" width="600" height="315" loading="lazy" decoding="async"></span>
+<span class="blog-card__body">
+<span class="blog-cat blog-cat--fukushi-kiso">福祉の基礎知識</span>
+<h3 class="blog-card__title">自立訓練（機能訓練・生活訓練）とは？違い・対象者・利用期間と宿泊型自立訓練をわかりやすく解説</h3>
+<p class="blog-card__desc">障害のある方が地域で自立した生活を送るための自立訓練について、機能訓練と生活訓練の違い、対象者、標準利用期間（1年6か月・2年）、訓練の内容、宿泊型自立訓練、利用料をわかりやすく解説します。</p>
+<span class="blog-card__foot"><span class="blog-card__meta"><time datetime="2026-11-25">2026年11月25日</time>更新</span><span class="blog-card__more">記事を読む<span aria-hidden="true"> →</span></span></span>
+</span>
+</a></div></section>
+</div>
+</main>
+
+<footer class="site-footer">
+<div class="container">
+<p class="site-footer__sitename">福祉ホームページ制作比較ガイド</p>
+<nav class="site-footer__nav" aria-label="フッターナビゲーション">
+<ul>
+<li><a href="../../">トップページ</a></li>
+<li><a href="../../#comparisons">比較記事一覧</a></li>
+<li><a href="../../blog/">お役立ち記事</a></li>
+<li><a href="../../blog/category/fukushi-kiso/">福祉の基礎知識</a></li>
+<li><a href="../../blog/category/security/">セキュリティ対策</a></li>
+<li><a href="../../blog/category/hp-seisaku/">ホームページ制作の基礎</a></li>
+<li><a href="../../blog/category/unei/">集客・採用・運用</a></li>
+<li><a href="../../about/">運営者情報・編集方針</a></li>
+</ul>
+</nav>
+<p class="site-footer__disclaimer">掲載情報は作成時点の公式情報をもとにしています。契約前に各社公式サイトで最新情報をご確認ください。</p>
+<p class="site-footer__disclosure">当サイトは、掲載企業の一社である福祉ITパートナーの関連会社が運営しています。</p>
+<p class="site-footer__copyright">&copy; 福祉ホームページ制作比較ガイド</p>
+</div>
+</footer>
+
+<script src="../../assets/js/main.js"></script>
+</body>
+</html>
