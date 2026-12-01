@@ -16,3 +16,6 @@
 - [ ] 障害者支援施設（入所）（slug: shien-shisetsu）
 - [ ] 地域活動支援センター（slug: chiiki-katsudo）
 - [ ] 同行援護・行動援護・移動支援（slug: ido-shien）
+- [ ] 就労選択支援（slug: shuro-sentaku）
+- [ ] 自立生活援助（slug: jiritsu-seikatsu）
+- [ ] 保育所等訪問支援（slug: hoiku-houmon）

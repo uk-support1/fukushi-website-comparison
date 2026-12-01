@@ -44,8 +44,9 @@
 
 ## 1. 準備
 
-1. main を最新にし、`compare/YYYYMMDD` ブランチを作る。
-2. `docs/comparison-queue.md` の最初の未着手の業種を選ぶ。
+0. 新しいセッションで始まった場合、作業ディレクトリにリポジトリが無ければ `add_repo`（owner: uk-support1、repo: fukushi-website-comparison、access: push）で追加して clone する。
+1. 作業の最初に `git fetch origin main` して main を最新にする。今日（日本時間）すでに「比較記事を追加」のコミットが main にあれば（`git log origin/main --since="<今日の0時 JST>" --oneline` で確認）、何もせず終了する（1日1本）。
+2. `docs/comparison-queue.md` の最初の未着手の業種を選び、`compare/YYYYMMDD-<slug>` ブランチを main から作る。未着手の業種が残り3つ以下のときは、先に新しい業種を5つ追加する（障害福祉・障害児支援の種別で、公式サイトで3社以上確認できる見込みのもの。既存の比較記事と同じ業種は追加しない）。追加は記事と同じプルリクエストに含めてよい。
 3. 既存の比較記事（`comparisons/*.html`）と `assets/data/comparisons.json`、`assets/js/company-data.js`、`docs/directory-maintenance.md` を読み、構成と情報の扱い方を把握する。
 
 ## 2. 掲載会社の選定と確認
@@ -94,16 +95,16 @@
 ## 6. 公開
 
 1. コミットメッセージは日本語で「比較記事を追加：<業種>向けホームページ制作会社比較」。
-2. push してプルリクエストを作成し（本文に掲載会社・確認日・出典URL・確認結果を日本語で書く）、マージする（運営者から確認なしでのマージ・公開の許可あり）。
+2. `compare/YYYYMMDD-<slug>` を push してプルリクエストを作成し（本文に掲載会社・確認日・出典URL・確認結果を日本語で書く）、マージする（運営者から確認なしでのマージ・公開の許可あり）。操作の方法と、マージで競合したときの直し方は、`docs/daily-article-task.md` の「GitHub の操作」と同じ（`gh api` を使う）。
 3. 本番URLが表示されることを確認する。GitHub Pages の公開処理がタイムアウトで失敗していたら、該当の実行を再実行する。
 
 ### プルリクエスト用のツールがない場合
 
-GitHub のプルリクエスト作成・マージのツール（mcp__github__*）が使えない環境では、次の方法で公開する（運営者の許可あり）。
+`gh api` も使えない環境では、次の方法で公開する（運営者の許可あり）。
 
-1. `compare/YYYYMMDD` ブランチを push して記録を残す（失敗しても続行してよい）。
+1. `compare/YYYYMMDD-<slug>` ブランチを push して記録を残す（失敗しても続行してよい）。
 2. `git fetch origin main && git checkout main && git reset --hard origin/main` で最新の main にする。
-3. `git merge --no-ff compare/YYYYMMDD -m "<コミットメッセージと同じ内容>"` でマージする。
+3. `git merge --no-ff compare/YYYYMMDD-<slug> -m "<コミットメッセージと同じ内容>"` でマージする。
 4. `node scripts/build-blog.cjs` と `node scripts/check-links.cjs .` をもう一度実行し、生成物に差分があればコミットする。
 5. `git push origin main` で公開する。push が拒否された場合は無理に回避せず、状況を報告して終了する。
 

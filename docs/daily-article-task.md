@@ -10,11 +10,19 @@
 
 ## 1. 準備
 
-1. リポジトリ uk-support1/fukushi-website-comparison の main を最新にし、`daily/YYYYMMDD`（日本時間の今日）ブランチを main から作る。
+0. 新しいセッションで始まった場合、作業ディレクトリにリポジトリが無ければ `add_repo`（owner: uk-support1、repo: fukushi-website-comparison、access: push）で追加して clone する。
+1. リポジトリ uk-support1/fukushi-website-comparison の main を最新にする（作業の最初に必ず `git fetch origin main`）。テーマ（手順3）を選んだあと、`daily/YYYYMMDD-<スラッグ>`（YYYYMMDDは日本時間の今日）ブランチを main から作る。
 2. `docs/blog-writing-guide.md`（書式・編集方針・予約投稿・カバー画像）を読む。
 3. `docs/blog-topic-queue.md` の最初の未着手（`- [ ]`）テーマを選ぶ。
 4. `content/blog/` の既存記事と、`docs/partner-blog-topics.md`（福祉ITパートナーのブログ一覧）を確認し、テーマ・切り口・タイトルが重なる場合はそのテーマを「- [x]（重複のため見送り）」にして次のテーマにする。
    - 可能なら https://fukushi-it-partner.com/sitemap.xml から一覧を取り直して `docs/partner-blog-topics.md` を更新する。
+
+### 1日に複数本を作る運用（運営者の指示：配信を増やす）
+
+- この作業は1日に2回（朝と午後）起動する。各回は新しいセッションで始まるため、**毎回、最初に最新の main を取得してから `docs/blog-topic-queue.md` を読み**、最初の未着手テーマを選ぶ（先の回が公開済みのテーマを選ばない）。
+- 今日（日本時間）すでに「お役立ち記事を追加」のコミットが main に2本以上あれば（`git log origin/main --since="<今日の0時 JST>" --oneline` で確認）、何もせず終了する。
+- 公開の直前にもう一度 `git fetch origin main` し、選んだテーマが他の回で `- [x]` になっていたら、作業を破棄して次のテーマに替える。
+- 未着手テーマが残り5本以下のときは、記事を作る前に新テーマを8本追加する（福祉の基礎知識・セキュリティ・ホームページ制作・集客／採用／運用をまんべんなく。既存記事や `docs/partner-blog-topics.md` と重ならず、公的機関の一次情報で確認できるテーマだけ）。追加は記事と同じプルリクエストに含めてよい。
 
 ## 2. 調査
 
@@ -66,17 +74,34 @@
 ## 5. 公開
 
 1. コミットメッセージは日本語で「お役立ち記事を追加：<タイトル>」。
-2. `daily/YYYYMMDD` を push し、main へのプルリクエストを作成（本文に記事タイトル、出典、確認結果を日本語で書く）。
-3. プルリクエストをマージする（運営者から「確認なしでマージしてよい」と許可を得ている）。
+2. `daily/YYYYMMDD-<スラッグ>` を push し、main へのプルリクエストを作成（本文に記事タイトル、出典、確認結果を日本語で書く）。
+3. プルリクエストをマージする（運営者から「確認なしでマージしてよい」と許可を得ている）。操作の方法は、次の「GitHub の操作」に従う。
 4. 数分後に https://fukushi-hp-hikaku.com/blog/<スラッグ>/ が表示されることを確認する。GitHub Pages の公開処理がタイムアウトで失敗していたら、Actions の該当実行を再実行する。
+
+### GitHub の操作（`gh api` を使う）
+
+GitHub MCP（`mcp__github__*`）は廃止された。プルリクエストの作成とマージは `gh api`（REST）で行う。`gh pr` などの `gh` のコマンドは使えない。
+
+```
+gh api repos/uk-support1/fukushi-website-comparison/pulls -X POST -f title='…' -f head='<ブランチ>' -f base=main -f body='…'
+gh api repos/uk-support1/fukushi-website-comparison/pulls/<番号>/merge -X PUT -f merge_method=merge
+```
+
+`<番号>` は、作成時の返り値の `number`。マージで「merge conflicts」と出たら（予約投稿の自動公開や、他の回が main を進めたとき）、次のように直す。
+
+1. `git fetch origin main && git merge origin/main`
+2. 競合するのは生成物（`blog/`、`index.html`、`sitemap.xml` など）だけのことが多い。`git checkout --theirs <ファイル>` で取り込んでから `node scripts/build-blog.cjs` で作り直し、`git add -A` してコミットし、push して、もう一度マージする。
+3. 原稿（`content/blog/*.md`、`docs/*.md`、`assets/data/*.json`）が競合したら、双方の内容を残して手で直す。
+
+`gh` が使えない（`command not found`）ときは、次の「プルリクエスト用のツールがない場合」に従う。
 
 ### プルリクエスト用のツールがない場合
 
-GitHub のプルリクエスト作成・マージのツール（mcp__github__*）が使えない環境では、次の方法で公開する（運営者の許可あり）。
+`gh api` も使えない環境では、次の方法で公開する（運営者の許可あり）。
 
-1. `daily/YYYYMMDD` ブランチを push して記録を残す（失敗しても続行してよい）。
+1. `daily/YYYYMMDD-<スラッグ>` ブランチを push して記録を残す（失敗しても続行してよい）。
 2. `git fetch origin main && git checkout main && git reset --hard origin/main` で最新の main にする。
-3. `git merge --no-ff daily/YYYYMMDD -m "<コミットメッセージと同じ内容>"` でマージする。
+3. `git merge --no-ff daily/YYYYMMDD-<スラッグ> -m "<コミットメッセージと同じ内容>"` でマージする。
 4. `node scripts/build-blog.cjs` と `node scripts/check-links.cjs .` をもう一度実行し、生成物に差分があればコミットする。
 5. `git push origin main` で公開する。push が拒否された場合は無理に回避せず、状況を報告して終了する。
 
