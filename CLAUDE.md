@@ -14,6 +14,7 @@
 - B型の比較ページと検索ページの再生成：`node scripts/build-directory.cjs`
 - カバー画像の生成：`node scripts/make-blog-covers.cjs`
 - リンク切れの確認：`node scripts/check-links.cjs .`
+- プルリクエストの作成・マージ：`gh api`（REST）。GitHub MCP は廃止。方法とマージ競合の直し方は `docs/daily-article-task.md` の「GitHub の操作」
 - お役立ち記事の比較記事への誘導の確認：`node scripts/check-blog-cta.cjs`
 - 検索まわりの検証：`node scripts/check-directory.cjs`（Playwright が必要）
 
