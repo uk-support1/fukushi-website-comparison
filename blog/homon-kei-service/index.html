@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Admin analytics exclusion: must run before gtag.js (?analytics=off / ?analytics=on) -->
+<script>
+(function(){
+  var ID='G-KNYX0KWWLY',K='ga_exclude',m=null,err=false,note=null;
+  function hasCk(){try{return /(?:^|;\s*)ga_exclude=1(?:;|$)/.test(document.cookie)}catch(e){return false}}
+  function hasLs(){try{return localStorage.getItem(K)==='1'}catch(e){return false}}
+  function isOn(){return hasCk()||hasLs()}
+  function put(v){
+    try{document.cookie=K+'='+(v?'1':'')+'; Path=/; SameSite=Lax; Max-Age='+(v?34560000:0)+(location.protocol==='https:'?'; Secure':'')}catch(e){}
+    try{if(v)localStorage.setItem(K,'1');else localStorage.removeItem(K)}catch(e){}
+  }
+  var q=location.search;
+  if(q.length>1){
+    var parts=q.slice(1).split('&'),keep=[];
+    for(var i=0;i<parts.length;i++){
+      var kv=parts[i].split('='),key=kv[0];
+      try{key=decodeURIComponent(key)}catch(e){}
+      var val=kv.slice(1).join('=');
+      if(key==='analytics'&&(val==='off'||val==='on'))m=val;else keep.push(parts[i]);
+    }
+    if(m){
+      put(m==='off');
+      err=m==='off'?!isOn():isOn();
+      note=err?'設定を保存できませんでした。ブラウザのCookie設定をご確認ください':m==='off'?'このブラウザはアクセス解析から除外されました':'アクセス解析の除外設定を解除しました';
+      try{history.replaceState(history.state,'',location.pathname+(keep.length?'?'+keep.join('&'):'')+location.hash)}catch(e){}
+    }
+  }
+  if(isOn()){window['ga-disable-'+ID]=true;if(!m)put(true)}
+  else if(m==='off'){window['ga-disable-'+ID]=true}
+  if(note){
+    var show=function(){
+      var d=document.createElement('div');
+      d.setAttribute('role','status');
+      d.textContent=note;
+      d.style.cssText='position:fixed;left:50%;bottom:20px;transform:translateX(-50%);max-width:calc(100% - 32px);padding:10px 16px;border-radius:6px;color:#fff;font:13px/1.6 sans-serif;z-index:2147483647;pointer-events:none;box-shadow:0 2px 8px rgba(0,0,0,.25);background:'+(err?'#b3401f':'#1e493c');
+      document.body.appendChild(d);
+      setTimeout(function(){if(d.parentNode)d.parentNode.removeChild(d)},4000);
+    };
+    if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',show);else show();
+  }
+})();
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KNYX0KWWLY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-KNYX0KWWLY');
+</script>
+
+<title>障害福祉の訪問系サービス5種類の違い｜居宅介護・重度訪問介護・同行援護・行動援護・重度障害者等包括支援｜福祉ホームページ制作比較ガイド</title>
+<meta name="description" content="障害のある方の自宅や外出先で支援を行う訪問系サービス5種類（居宅介護、重度訪問介護、同行援護、行動援護、重度障害者等包括支援）の違いを、対象者・支援内容・障害支援区分の条件で比較表にまとめて解説します。">
+<link rel="canonical" href="https://fukushi-hp-hikaku.com/blog/homon-kei-service/">
+
+<meta property="og:site_name" content="福祉ホームページ制作比較ガイド">
+<meta property="og:type" content="article">
+<meta property="og:title" content="障害福祉の訪問系サービス5種類の違い｜居宅介護・重度訪問介護・同行援護・行動援護・重度障害者等包括支援｜福祉ホームページ制作比較ガイド">
+<meta property="og:description" content="障害のある方の自宅や外出先で支援を行う訪問系サービス5種類（居宅介護、重度訪問介護、同行援護、行動援護、重度障害者等包括支援）の違いを、対象者・支援内容・障害支援区分の条件で比較表にまとめて解説します。">
+<meta property="og:url" content="https://fukushi-hp-hikaku.com/blog/homon-kei-service/">
+<meta property="og:image" content="https://fukushi-hp-hikaku.com/assets/images/blog/homon-kei-service.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-12-02">
+<meta property="article:modified_time" content="2026-12-02">
+<meta property="article:section" content="福祉の基礎知識">
+<link rel="icon" href="../../favicon.ico?v=3" sizes="any">
+<link rel="icon" type="image/png" sizes="16x16" href="../../favicon-v3-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../../favicon-v3-32x32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="../../favicon-v3-48x48.png">
+<link rel="apple-touch-icon" href="../../apple-touch-icon-v3.png">
+<link rel="icon" type="image/png" sizes="192x192" href="https://fukushi-hp-hikaku.com/favicon-v3-192x192.png">
+<link rel="manifest" href="../../site.webmanifest">
+<meta name="theme-color" content="#1e493c">
+
+<link rel="stylesheet" href="../../assets/css/base.css">
+<link rel="stylesheet" href="../../assets/css/blog.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "障害福祉の訪問系サービス5種類の違い｜居宅介護・重度訪問介護・同行援護・行動援護・重度障害者等包括支援",
+  "description": "障害のある方の自宅や外出先で支援を行う訪問系サービス5種類（居宅介護、重度訪問介護、同行援護、行動援護、重度障害者等包括支援）の違いを、対象者・支援内容・障害支援区分の条件で比較表にまとめて解説します。",
+  "mainEntityOfPage": "https://fukushi-hp-hikaku.com/blog/homon-kei-service/",
+  "url": "https://fukushi-hp-hikaku.com/blog/homon-kei-service/",
+  "datePublished": "2026-12-02",
+  "dateModified": "2026-12-02",
+  "articleSection": "福祉の基礎知識",
+  "inLanguage": "ja",
+  "author": {
+    "@type": "Organization",
+    "name": "福祉ホームページ制作比較ガイド編集部",
+    "url": "https://fukushi-hp-hikaku.com/about/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "福祉ホームページ制作比較ガイド",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://fukushi-hp-hikaku.com/favicon-v3-512x512.png"
+    }
+  },
+  "image": "https://fukushi-hp-hikaku.com/assets/images/blog/homon-kei-service.jpg"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ホーム",
+      "item": "https://fukushi-hp-hikaku.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "お役立ち記事",
+      "item": "https://fukushi-hp-hikaku.com/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "福祉の基礎知識",
+      "item": "https://fukushi-hp-hikaku.com/blog/category/fukushi-kiso/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "障害福祉の訪問系サービス5種類の違い｜居宅介護・重度訪問介護・同行援護・行動援護・重度障害者等包括支援",
+      "item": "https://fukushi-hp-hikaku.com/blog/homon-kei-service/"
+    }
+  ]
+}
+</script>
+</head>
+<body class="blog-page">
+
+<header class="site-header">
+<div class="container site-header__inner">
+<a class="site-header__logo" href="../../">
+<span class="site-header__logo-icon"><img src="../../assets/images/brand/logo.png" alt=""></span>
+<span class="site-header__logo-text">福祉ホームページ制作比較ガイド</span>
+</a>
+
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="global-nav" aria-label="メニューを開閉">
+<span class="nav-toggle__bar"></span>
+<span class="nav-toggle__bar"></span>
+<span class="nav-toggle__bar"></span>
+</button>
+
+<nav class="global-nav" id="global-nav">
+<ul class="global-nav__list">
+<li class="global-nav__item"><a class="global-nav__link" href="../../#comparisons">比較記事</a></li>
+<li class="global-nav__item"><a class="global-nav__link" href="../../blog/">お役立ち記事</a></li>
+<li class="global-nav__item"><a class="global-nav__link" href="../../#criteria">比較基準</a></li>
+<li class="global-nav__item"><a class="global-nav__link" href="../../about/">運営者情報</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<main>
+<div class="container blog-container">
+<nav class="blog-breadcrumb" aria-label="パンくずリスト"><ol><li><a href="../../">ホーム</a></li><li><a href="../../blog/">お役立ち記事</a></li><li><a href="../../blog/category/fukushi-kiso/">福祉の基礎知識</a></li><li aria-current="page">障害福祉の訪問系サービス5種類の違い｜居宅介護・重度訪問介護・同行援護・行動援護・重度障害者等包括支援</li></ol></nav>
+<article class="blog-article">
+<header class="blog-article__head">
+<a class="blog-cat blog-cat--fukushi-kiso" href="../../blog/category/fukushi-kiso/">福祉の基礎知識</a>
+<h1 class="blog-article__title">障害福祉の訪問系サービス5種類の違い｜居宅介護・重度訪問介護・同行援護・行動援護・重度障害者等包括支援</h1>
+<p class="blog-article__meta">
+<span>公開日 <time datetime="2026-12-02">2026年12月2日</time></span>
+
+<span>読了目安 約5分</span>
+<span>執筆・編集 <a href="../../about/">福祉ホームページ制作比較ガイド編集部</a></span>
+</p>
+<figure class="blog-article__cover"><img src="../../assets/images/blog/homon-kei-service.jpg" alt="" width="1200" height="630" fetchpriority="high"></figure>
+<p class="blog-article__lead">障害福祉サービスには、ヘルパーが自宅を訪問したり、外出に同行したりする「訪問系サービス」があります。名前が似ていて違いがわかりにくいため、対象者と支援内容の違いを整理しました。</p>
+</header>
+<div class="blog-summary"><p class="blog-summary__title">この記事でわかること</p><ul><li>訪問系サービス5種類の対象者と支援内容</li><li>必要な障害支援区分などの条件の違い</li><li>外出の支援に使えるサービスの選び方</li><li>利用料と、事業所を選ぶときのポイント</li></ul></div>
+<nav class="blog-toc" aria-label="目次"><p class="blog-toc__title">目次</p><ol><li><a href="#sec-1">訪問系サービスの全体像</a></li><li><a href="#sec-2">居宅介護（ホームヘルプ）</a></li><li><a href="#sec-3">重度訪問介護</a></li><li><a href="#sec-4">同行援護</a></li><li><a href="#sec-5">行動援護</a></li><li><a href="#sec-6">重度障害者等包括支援</a></li><li><a href="#sec-7">利用料</a></li><li><a href="#sec-8">事業所を選ぶときのポイント</a></li><li><a href="#sec-9">まとめ</a></li></ol></nav>
+<div class="blog-body">
+<h2 id="sec-1">訪問系サービスの全体像</h2>
+<p>訪問系サービスは、障害者総合支援法の「介護給付」に含まれるサービスで、ヘルパー（居宅介護従業者など）が自宅や外出先で支援を行います。</p>
+<div class="blog-table-wrap"><table class="blog-table"><thead><tr><th scope="col">サービス</th><th scope="col">主な対象者</th><th scope="col">主な支援内容</th><th scope="col">障害支援区分の目安</th></tr></thead><tbody><tr><th scope="row">居宅介護</th><td>障害のある方全般</td><td>自宅での身体介護、家事援助、通院等の介助</td><td>区分1以上</td></tr><tr><th scope="row">重度訪問介護</th><td>重度の肢体不自由、重度の知的障害・精神障害で常に介護が必要な方</td><td>自宅での長時間の介護と見守り、外出時の介護</td><td>区分4以上＋状態の条件</td></tr><tr><th scope="row">同行援護</th><td>視覚障害により移動が著しく困難な方</td><td>外出時の同行、移動の援護、代筆・代読などの情報提供</td><td>原則不要（身体介護を伴う場合は区分2以上）</td></tr><tr><th scope="row">行動援護</th><td>知的障害・精神障害により行動上著しい困難がある方</td><td>外出時の危険回避、移動中の介護</td><td>区分3以上＋行動関連項目の条件</td></tr><tr><th scope="row">重度障害者等包括支援</th><td>介護の必要性がとても高い方</td><td>居宅介護などの複数のサービスを包括的に提供</td><td>区分6＋状態の条件</td></tr></tbody></table></div>
+<p>※障害児の場合は、区分に相当する心身の状態で判断されます。</p>
+<div class="blog-box blog-box--point"><p class="blog-box__title">訪問系の事業所こそ、ホームページが「入口」になります</p><p>訪問系のサービスは、対応地域や受付時間を探す人が多く、ホームページでの案内が重要です。制作会社の選び方は<a href="../../comparisons/welfare-comparison.html">福祉事業所向けの比較記事</a>で確認できます。</p>
+<ul class="blog-list"><li><strong><a href="../../comparisons/welfare-comparison.html">福祉事業所向けホームページ制作会社比較を見る ›</a></strong></li></ul></div>
+<h2 id="sec-2">居宅介護（ホームヘルプ）</h2>
+<p>もっとも基本的な訪問系サービスです。ヘルパーが自宅を訪問し、次のような支援を行います。</p>
+<ul class="blog-list"><li><strong>身体介護</strong>：入浴、排せつ、食事、着替えなどの介助</li><li><strong>家事援助</strong>：調理、洗濯、掃除、生活必需品の買い物など</li><li><strong>通院等介助</strong>：通院や役所での手続きなどへの付き添い</li><li><strong>通院等乗降介助</strong>：ヘルパーが運転する車への乗り降りの介助</li></ul>
+<p>対象は障害支援区分1以上の方です。通院等介助で身体介護を伴う場合は、区分2以上で、歩行や移動などに一定の支援が必要と認定されていることが条件になります。</p>
+<h2 id="sec-3">重度訪問介護</h2>
+<p>重度の障害があり、常に介護が必要な方に、<strong>長時間にわたって</strong>介護と見守りを行うサービスです。身体介護や家事援助に加え、日常生活全般の見守り、外出時の移動中の介護なども含め、総合的に支援します。</p>
+<p>対象は障害支援区分4以上で、二肢以上に麻痺などがあり歩行・移乗・排せつに支援が必要な方、または行動上著しい困難がある方（行動関連項目の点数が一定以上）です。一人暮らしの重度障害のある方の地域生活を支える、重要なサービスです。</p>
+<div class="blog-box blog-box--info"><p class="blog-box__title">入院中の支援</p><p>重度訪問介護を利用している方が入院した場合、病院の中でも、意思疎通の支援などのために重度訪問介護のヘルパーが付き添える仕組みがあります。対象となる障害支援区分の範囲は報酬改定で見直されているため、最新の条件は市町村に確認してください。</p></div>
+<h2 id="sec-4">同行援護</h2>
+<p>視覚障害により移動に著しい困難がある方の外出に同行し、次のような支援を行います。</p>
+<ul class="blog-list"><li>移動の援護（歩行の誘導、危険の回避）</li><li>外出先での代筆・代読などの情報提供</li><li>排せつや食事の介護（身体介護を伴う場合）</li></ul>
+<p>対象かどうかは、視力・視野などの状態を評価する「同行援護アセスメント調査票」で判断します。身体介護を伴わない場合は、障害支援区分の認定は必要ありません。買い物、通院、余暇活動など、外出の目的は幅広く認められています（通勤や営業活動など経済活動にかかる外出、通年かつ長期にわたる外出は対象外）。</p>
+<h2 id="sec-5">行動援護</h2>
+<p>知的障害・精神障害により行動上著しい困難がある方が外出するときに、危険を回避するための支援を行います。</p>
+<ul class="blog-list"><li><strong>予防的対応</strong>：初めての場所で不安定にならないよう、事前に予定や目的地を説明する</li><li><strong>制御的対応</strong>：パニックや危険な行動が起きたときに、落ち着けるよう対応する</li><li><strong>身体介護的対応</strong>：排せつや食事などの介助</li></ul>
+<p>対象は障害支援区分3以上で、行動上の困難さを示す「行動関連項目」の点数が一定以上の方です。強度行動障害のある方の支援に関する研修を修了したヘルパーが担当します。</p>
+<h2 id="sec-6">重度障害者等包括支援</h2>
+<p>介護の必要性がとても高い方に、居宅介護、重度訪問介護、短期入所、生活介護などのサービスを<strong>包括的に</strong>提供するサービスです。障害支援区分6で、意思疎通に著しい困難があり、人工呼吸器による呼吸管理を行っている方や、強度行動障害のある方などが対象です。</p>
+<h2 id="sec-7">利用料</h2>
+<p>利用者負担はサービス費用の1割が原則で、本人と配偶者の所得に応じた負担上限月額があります（多くの方は0円または9,300円が上限）。詳しくは「障害福祉サービスの利用者負担と上限額」で解説しています。</p>
+<h2 id="sec-8">事業所を選ぶときのポイント</h2>
+<ol class="blog-olist"><li><strong>対応できるサービスの種類</strong>：居宅介護と重度訪問介護、同行援護など、複数のサービスに対応しているか</li><li><strong>対応できる時間帯</strong>：早朝・夜間・土日、長時間の支援に対応できるか</li><li><strong>ヘルパーの体制</strong>：同じヘルパーに来てもらえるか、男性・女性ヘルパーの希望に応じられるか</li><li><strong>研修の状況</strong>：同行援護従業者養成研修、行動援護従業者養成研修などの修了者がいるか</li><li><strong>緊急時の対応</strong>：急な予定変更や体調不良のときの連絡体制</li></ol>
+<h2 id="sec-9">まとめ</h2>
+<p>訪問系サービスは、自宅での介護を中心とする居宅介護、長時間の介護と見守りを行う重度訪問介護、視覚障害のある方の外出を支える同行援護、行動上の困難がある方の外出を支える行動援護、複数のサービスを包括的に提供する重度障害者等包括支援の5種類です。</p>
+<p>それぞれ対象となる障害や障害支援区分の条件が異なります。どのサービスが使えるかは、相談支援専門員や市町村の窓口に相談しましょう。障害支援区分については「障害支援区分とは」で解説しています。</p>
+<div class="blog-box blog-box--info"><p class="blog-box__title">対応地域と受付時間を、探している人に届けるために</p><p>ヘルパーの採用情報や、対応できる地域・時間帯は変わりやすい情報です。更新を続けやすい制作会社かどうかを、<a href="../../comparisons/welfare-comparison.html">福祉事業所向けホームページ制作会社比較</a>の「公開後の更新・サポート」で確認してみてください。</p>
+<ul class="blog-list"><li><strong><a href="../../comparisons/welfare-comparison.html">福祉事業所向けホームページ制作会社比較を見る ›</a></strong></li></ul></div>
+</div>
+<section class="blog-faq" id="faq"><h2>よくある質問</h2><details class="blog-faq__item"><summary>買い物や趣味の外出に付き添ってもらえますか？</summary><div class="blog-faq__a"><p>視覚障害のある方は同行援護、知的障害・精神障害により行動上の困難がある方は行動援護、重度の障害がある方は重度訪問介護で外出の支援を受けられる場合があります。これらの対象にならない方は、市町村の地域生活支援事業である「移動支援」を利用できることがあります。</p></div></details><details class="blog-faq__item"><summary>家族の分の家事もお願いできますか？</summary><div class="blog-faq__a"><p>居宅介護の家事援助は、利用者本人の日常生活に必要な家事が対象です。家族の食事の準備や、家族が使う部屋の掃除などは原則として対象外です。</p></div></details><details class="blog-faq__item"><summary>介護保険のヘルパーとどちらを使いますか？</summary><div class="blog-faq__a"><p>65歳以上の方や、40歳以上で特定疾病に該当する方は、原則として介護保険のサービスが優先されます。ただし、介護保険にない障害福祉独自のサービス（同行援護、行動援護など）や、介護保険だけでは必要な支援量が足りない場合は、障害福祉サービスを併せて利用できることがあります。</p></div></details></section>
+<section class="blog-sources"><h2>参考資料・出典</h2><ul><li><a href="https://www.wam.go.jp/content/wamnet/sppub/syogai/handbook/service/c078-p02-02-Shogai-01.html" target="_blank" rel="noopener">WAM NET「障害福祉サービスの内容：居宅介護」</a></li><li><a href="https://www.wam.go.jp/content/wamnet/sppub/syogai/handbook/service/c078-p02-02-Shogai-08.html" target="_blank" rel="noopener">WAM NET「障害福祉サービスの内容：重度訪問介護」</a></li><li><a href="https://www.wam.go.jp/content/wamnet/sppub/syogai/handbook/service/c078-p02-02-Shogai-03.html" target="_blank" rel="noopener">WAM NET「障害福祉サービスの内容：同行援護」</a></li><li><a href="https://www.wam.go.jp/content/wamnet/sppub/syogai/handbook/service/c078-p02-02-Shogai-04.html" target="_blank" rel="noopener">WAM NET「障害福祉サービスの内容：行動援護」</a></li><li><a href="https://www.wam.go.jp/content/wamnet/sppub/syogai/handbook/service/c078-p02-02-Shogai-14.html" target="_blank" rel="noopener">WAM NET「障害福祉サービスの内容：重度障害者等包括支援」</a></li></ul><p class="blog-sources__note">制度・料金・統計は改定される場合があります。最新の内容は各出典の公式情報でご確認ください。</p></section>
+<aside class="blog-cta"><p class="blog-cta__title">業種別にホームページ制作会社を比較する</p><p>料金・対応範囲・公開後のサポートを、公式情報をもとに整理しています。</p><ul><li><a href="../../comparisons/welfare-comparison.html">福祉事業所向けホームページ制作会社比較 ›</a></li><li><a href="../../comparisons/group-home-comparison.html">障害者グループホーム向けホームページ制作会社比較 ›</a></li><li><a href="../../comparisons/b-type-comparison.html">就労継続支援B型向けホームページ制作会社比較 ›</a></li><li><a href="../../comparisons/shuro-iko-comparison.html">就労移行支援向けホームページ制作会社比較 ›</a></li><li><a href="../../comparisons/houkago-day-comparison.html">放課後等デイサービス向けホームページ制作会社比較 ›</a></li><li><a href="../../comparisons/jihatsu-comparison.html">児童発達支援向けホームページ制作会社比較 ›</a></li><li><a href="../../comparisons/a-type-comparison.html">就労継続支援A型向けホームページ制作会社比較 ›</a></li><li><a href="../../comparisons/seikatsu-kaigo-comparison.html">生活介護向けホームページ制作会社比較 ›</a></li><li><a href="../../comparisons/soudan-shien-comparison.html">相談支援事業所向けホームページ制作会社比較 ›</a></li></ul></aside>
+</article>
+<section class="blog-related"><h2 class="blog-related__title">あわせて読みたい</h2><div class="blog-grid"><a class="blog-card blog-card--fukushi-kiso" href="../../blog/shogai-fukushi-service-list/">
+<span class="blog-card__thumb"><img src="../../assets/images/blog/shogai-fukushi-service-list-sm.jpg" alt="" width="600" height="315" loading="lazy" decoding="async"></span>
+<span class="blog-card__body">
+<span class="blog-cat blog-cat--fukushi-kiso">福祉の基礎知識</span>
+<h3 class="blog-card__title">障害福祉サービスの種類一覧｜介護給付・訓練等給付・障害児支援の違いをわかりやすく解説</h3>
+<p class="blog-card__desc">障害者総合支援法と児童福祉法にもとづく障害福祉サービスの種類を一覧で整理。介護給付・訓練等給付・相談支援・障害児通所支援の違いや、2025年10月に始まった就労選択支援まで、事業所運営者向けにわかりやすく解説します。</p>
+<span class="blog-card__foot"><span class="blog-card__meta"><time datetime="2026-07-17">2026年7月17日</time>更新</span><span class="blog-card__more">記事を読む<span aria-hidden="true"> →</span></span></span>
+</span>
+</a>
+<a class="blog-card blog-card--fukushi-kiso" href="../../blog/shuro-teichaku-shien/">
+<span class="blog-card__thumb"><img src="../../assets/images/blog/shuro-teichaku-shien-sm.jpg" alt="" width="600" height="315" loading="lazy" decoding="async"></span>
+<span class="blog-card__body">
+<span class="blog-cat blog-cat--fukushi-kiso">福祉の基礎知識</span>
+<h3 class="blog-card__title">就労定着支援とは？就職後6か月から最長3年、受けられる支援と利用の条件・費用</h3>
+<p class="blog-card__desc">障害のある方が就職した後、職場に定着できるよう支える就労定着支援について、対象者、利用できる期間（就職後6か月経過後から最長3年）、支援内容、利用料、ジョブコーチや障害者就業・生活支援センターとの違いを解説します。</p>
+<span class="blog-card__foot"><span class="blog-card__meta"><time datetime="2026-11-29">2026年11月29日</time>更新</span><span class="blog-card__more">記事を読む<span aria-hidden="true"> →</span></span></span>
+</span>
+</a>
+<a class="blog-card blog-card--fukushi-kiso" href="../../blog/jiritsu-kunren/">
+<span class="blog-card__thumb"><img src="../../assets/images/blog/jiritsu-kunren-sm.jpg" alt="" width="600" height="315" loading="lazy" decoding="async"></span>
+<span class="blog-card__body">
+<span class="blog-cat blog-cat--fukushi-kiso">福祉の基礎知識</span>
+<h3 class="blog-card__title">自立訓練（機能訓練・生活訓練）とは？違い・対象者・利用期間と宿泊型自立訓練をわかりやすく解説</h3>
+<p class="blog-card__desc">障害のある方が地域で自立した生活を送るための自立訓練について、機能訓練と生活訓練の違い、対象者、標準利用期間（1年6か月・2年）、訓練の内容、宿泊型自立訓練、利用料をわかりやすく解説します。</p>
+<span class="blog-card__foot"><span class="blog-card__meta"><time datetime="2026-11-25">2026年11月25日</time>更新</span><span class="blog-card__more">記事を読む<span aria-hidden="true"> →</span></span></span>
+</span>
+</a></div></section>
+</div>
+</main>
+
+<footer class="site-footer">
+<div class="container">
+<p class="site-footer__sitename">福祉ホームページ制作比較ガイド</p>
+<nav class="site-footer__nav" aria-label="フッターナビゲーション">
+<ul>
+<li><a href="../../">トップページ</a></li>
+<li><a href="../../#comparisons">比較記事一覧</a></li>
+<li><a href="../../blog/">お役立ち記事</a></li>
+<li><a href="../../blog/category/fukushi-kiso/">福祉の基礎知識</a></li>
+<li><a href="../../blog/category/security/">セキュリティ対策</a></li>
+<li><a href="../../blog/category/hp-seisaku/">ホームページ制作の基礎</a></li>
+<li><a href="../../blog/category/unei/">集客・採用・運用</a></li>
+<li><a href="../../about/">運営者情報・編集方針</a></li>
+</ul>
+</nav>
+<p class="site-footer__disclaimer">掲載情報は作成時点の公式情報をもとにしています。契約前に各社公式サイトで最新情報をご確認ください。</p>
+<p class="site-footer__disclosure">当サイトは、掲載企業の一社である福祉ITパートナーの関連会社が運営しています。</p>
+<p class="site-footer__copyright">&copy; 福祉ホームページ制作比較ガイド</p>
+</div>
+</footer>
+
+<script src="../../assets/js/main.js"></script>
+</body>
+</html>
