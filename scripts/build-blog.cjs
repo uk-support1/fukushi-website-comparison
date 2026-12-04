@@ -339,7 +339,7 @@ function renderPost(p, posts) {
   const tocHtml = toc.length >= 3 ? `<nav class="blog-toc" aria-label="目次"><p class="blog-toc__title">目次</p><ol>${toc.map(t => `<li><a href="#${t.id}">${inline(t.text, prefix).replace(/<\/?a[^>]*>/g, '')}</a></li>`).join('')}</ol></nav>` : '';
   const faq = p.faq && p.faq.length ? `<section class="blog-faq" id="faq"><h2>よくある質問</h2>${p.faq.map(f => `<details class="blog-faq__item"><summary>${esc(f.q)}</summary><div class="blog-faq__a">${markdown(f.a, prefix).html}</div></details>`).join('')}</section>` : '';
   const sources = p.sources && p.sources.length ? `<section class="blog-sources"><h2>参考資料・出典</h2><ul>${p.sources.map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a>${s.note ? `<span>（${esc(s.note)}）</span>` : ''}</li>`).join('')}</ul><p class="blog-sources__note">制度・料金・統計は改定される場合があります。最新の内容は各出典の公式情報でご確認ください。</p></section>` : '';
-  const cta = `<aside class="blog-cta"><p class="blog-cta__title">業種別にホームページ制作会社を比較する</p><p>料金・対応範囲・公開後のサポートを、公式情報をもとに整理しています。</p><ul>${COMPARISONS.map(x => `<li><a href="${prefix}${x.href}">${x.title} ›</a></li>`).join('')}</ul></aside>`;
+  const cta = `<aside class="blog-cta"><p class="blog-cta__title">業種別にホームページ制作会社を比較する</p><p>料金・対応範囲・公開後のサポートを、公式情報をもとに整理しています。</p><ul>${COMPARISONS.filter(x => x.blogCta !== false).map(x => `<li><a href="${prefix}${x.href}">${x.title} ›</a></li>`).join('')}</ul></aside>`;
 
   const schema = [
     {
