@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Admin analytics exclusion: must run before gtag.js (?analytics=off / ?analytics=on) -->
+<script>
+(function(){
+  var ID='G-KNYX0KWWLY',K='ga_exclude',m=null,err=false,note=null;
+  function hasCk(){try{return /(?:^|;\s*)ga_exclude=1(?:;|$)/.test(document.cookie)}catch(e){return false}}
+  function hasLs(){try{return localStorage.getItem(K)==='1'}catch(e){return false}}
+  function isOn(){return hasCk()||hasLs()}
+  function put(v){
+    try{document.cookie=K+'='+(v?'1':'')+'; Path=/; SameSite=Lax; Max-Age='+(v?34560000:0)+(location.protocol==='https:'?'; Secure':'')}catch(e){}
+    try{if(v)localStorage.setItem(K,'1');else localStorage.removeItem(K)}catch(e){}
+  }
+  var q=location.search;
+  if(q.length>1){
+    var parts=q.slice(1).split('&'),keep=[];
+    for(var i=0;i<parts.length;i++){
+      var kv=parts[i].split('='),key=kv[0];
+      try{key=decodeURIComponent(key)}catch(e){}
+      var val=kv.slice(1).join('=');
+      if(key==='analytics'&&(val==='off'||val==='on'))m=val;else keep.push(parts[i]);
+    }
+    if(m){
+      put(m==='off');
+      err=m==='off'?!isOn():isOn();
+      note=err?'設定を保存できませんでした。ブラウザのCookie設定をご確認ください':m==='off'?'このブラウザはアクセス解析から除外されました':'アクセス解析の除外設定を解除しました';
+      try{history.replaceState(history.state,'',location.pathname+(keep.length?'?'+keep.join('&'):'')+location.hash)}catch(e){}
+    }
+  }
+  if(isOn()){window['ga-disable-'+ID]=true;if(!m)put(true)}
+  else if(m==='off'){window['ga-disable-'+ID]=true}
+  if(note){
+    var show=function(){
+      var d=document.createElement('div');
+      d.setAttribute('role','status');
+      d.textContent=note;
+      d.style.cssText='position:fixed;left:50%;bottom:20px;transform:translateX(-50%);max-width:calc(100% - 32px);padding:10px 16px;border-radius:6px;color:#fff;font:13px/1.6 sans-serif;z-index:2147483647;pointer-events:none;box-shadow:0 2px 8px rgba(0,0,0,.25);background:'+(err?'#b3401f':'#1e493c');
+      document.body.appendChild(d);
+      setTimeout(function(){if(d.parentNode)d.parentNode.removeChild(d)},4000);
+    };
+    if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',show);else show();
+  }
+})();
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KNYX0KWWLY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-KNYX0KWWLY');
+</script>
+
+<title>障害福祉サービス受給者証の取り方｜申請から利用開始までの流れ・必要書類・期間の目安｜福祉ホームページ制作比較ガイド</title>
+<meta name="description" content="障害福祉サービスを利用するために必要な「受給者証」の取り方を解説。市町村への相談・申請、認定調査、障害支援区分の認定、サービス等利用計画案、支給決定、事業所との契約まで、利用開始までの流れと必要書類、期間の目安をまとめました。">
+<link rel="canonical" href="https://fukushi-hp-hikaku.com/blog/jukyushasho/">
+
+<meta property="og:site_name" content="福祉ホームページ制作比較ガイド">
+<meta property="og:type" content="article">
+<meta property="og:title" content="障害福祉サービス受給者証の取り方｜申請から利用開始までの流れ・必要書類・期間の目安｜福祉ホームページ制作比較ガイド">
+<meta property="og:description" content="障害福祉サービスを利用するために必要な「受給者証」の取り方を解説。市町村への相談・申請、認定調査、障害支援区分の認定、サービス等利用計画案、支給決定、事業所との契約まで、利用開始までの流れと必要書類、期間の目安をまとめました。">
+<meta property="og:url" content="https://fukushi-hp-hikaku.com/blog/jukyushasho/">
+<meta property="og:image" content="https://fukushi-hp-hikaku.com/assets/images/blog/jukyushasho.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-12-05">
+<meta property="article:modified_time" content="2026-12-05">
+<meta property="article:section" content="福祉の基礎知識">
+<link rel="icon" href="../../favicon.ico?v=3" sizes="any">
+<link rel="icon" type="image/png" sizes="16x16" href="../../favicon-v3-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../../favicon-v3-32x32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="../../favicon-v3-48x48.png">
+<link rel="apple-touch-icon" href="../../apple-touch-icon-v3.png">
+<link rel="icon" type="image/png" sizes="192x192" href="https://fukushi-hp-hikaku.com/favicon-v3-192x192.png">
+<link rel="manifest" href="../../site.webmanifest">
+<meta name="theme-color" content="#1e493c">
+
+<link rel="stylesheet" href="../../assets/css/base.css">
+<link rel="stylesheet" href="../../assets/css/blog.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "障害福祉サービス受給者証の取り方｜申請から利用開始までの流れ・必要書類・期間の目安",
+  "description": "障害福祉サービスを利用するために必要な「受給者証」の取り方を解説。市町村への相談・申請、認定調査、障害支援区分の認定、サービス等利用計画案、支給決定、事業所との契約まで、利用開始までの流れと必要書類、期間の目安をまとめました。",
+  "mainEntityOfPage": "https://fukushi-hp-hikaku.com/blog/jukyushasho/",
+  "url": "https://fukushi-hp-hikaku.com/blog/jukyushasho/",
+  "datePublished": "2026-12-05",
+  "dateModified": "2026-12-05",
+  "articleSection": "福祉の基礎知識",
+  "inLanguage": "ja",
+  "author": {
+    "@type": "Organization",
+    "name": "福祉ホームページ制作比較ガイド編集部",
+    "url": "https://fukushi-hp-hikaku.com/about/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "福祉ホームページ制作比較ガイド",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://fukushi-hp-hikaku.com/favicon-v3-512x512.png"
+    }
+  },
+  "image": "https://fukushi-hp-hikaku.com/assets/images/blog/jukyushasho.jpg"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ホーム",
+      "item": "https://fukushi-hp-hikaku.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "お役立ち記事",
+      "item": "https://fukushi-hp-hikaku.com/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "福祉の基礎知識",
+      "item": "https://fukushi-hp-hikaku.com/blog/category/fukushi-kiso/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "障害福祉サービス受給者証の取り方｜申請から利用開始までの流れ・必要書類・期間の目安",
+      "item": "https://fukushi-hp-hikaku.com/blog/jukyushasho/"
+    }
+  ]
+}
+</script>
+</head>
+<body class="blog-page">
+
+<header class="site-header">
+<div class="container site-header__inner">
+<a class="site-header__logo" href="../../">
+<span class="site-header__logo-icon"><img src="../../assets/images/brand/logo.png" alt=""></span>
+<span class="site-header__logo-text">福祉ホームページ制作比較ガイド</span>
+</a>
+
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="global-nav" aria-label="メニューを開閉">
+<span class="nav-toggle__bar"></span>
+<span class="nav-toggle__bar"></span>
+<span class="nav-toggle__bar"></span>
+</button>
+
+<nav class="global-nav" id="global-nav">
+<ul class="global-nav__list">
+<li class="global-nav__item"><a class="global-nav__link" href="../../#comparisons">比較記事</a></li>
+<li class="global-nav__item"><a class="global-nav__link" href="../../blog/">お役立ち記事</a></li>
+<li class="global-nav__item"><a class="global-nav__link" href="../../#criteria">比較基準</a></li>
+<li class="global-nav__item"><a class="global-nav__link" href="../../about/">運営者情報</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<main>
+<div class="container blog-container">
+<nav class="blog-breadcrumb" aria-label="パンくずリスト"><ol><li><a href="../../">ホーム</a></li><li><a href="../../blog/">お役立ち記事</a></li><li><a href="../../blog/category/fukushi-kiso/">福祉の基礎知識</a></li><li aria-current="page">障害福祉サービス受給者証の取り方｜申請から利用開始までの流れ・必要書類・期間の目安</li></ol></nav>
+<article class="blog-article">
+<header class="blog-article__head">
+<a class="blog-cat blog-cat--fukushi-kiso" href="../../blog/category/fukushi-kiso/">福祉の基礎知識</a>
+<h1 class="blog-article__title">障害福祉サービス受給者証の取り方｜申請から利用開始までの流れ・必要書類・期間の目安</h1>
+<p class="blog-article__meta">
+<span>公開日 <time datetime="2026-12-05">2026年12月5日</time></span>
+
+<span>読了目安 約4分</span>
+<span>執筆・編集 <a href="../../about/">福祉ホームページ制作比較ガイド編集部</a></span>
+</p>
+<figure class="blog-article__cover"><img src="../../assets/images/blog/jukyushasho.jpg" alt="" width="1200" height="630" fetchpriority="high"></figure>
+<p class="blog-article__lead">障害福祉サービスを使うには、市町村から「受給者証」の交付を受ける必要があります。「どこに行けばいいの？」「どのくらい時間がかかるの？」という疑問に答えるため、申請から利用開始までの流れを順番に整理しました。</p>
+</header>
+<div class="blog-summary"><p class="blog-summary__title">この記事でわかること</p><ul><li>受給者証とは何か、なぜ必要か</li><li>申請から利用開始までの7つのステップ</li><li>必要書類と、期間の目安</li><li>障害児の場合と、暫定支給決定のしくみ</li></ul></div>
+<nav class="blog-toc" aria-label="目次"><p class="blog-toc__title">目次</p><ol><li><a href="#sec-1">受給者証とは</a></li><li><a href="#sec-2">申請から利用開始までの流れ</a></li><li><a href="#sec-3">必要書類</a></li><li><a href="#sec-4">期間の目安</a></li><li><a href="#sec-5">暫定支給決定とは</a></li><li><a href="#sec-6">障害児の場合</a></li><li><a href="#sec-7">事業所の立場から</a></li><li><a href="#sec-8">まとめ</a></li></ol></nav>
+<div class="blog-body">
+<h2 id="sec-1">受給者証とは</h2>
+<p>受給者証は、市町村が障害福祉サービスの利用を認めたことを証明するものです。障害者総合支援法のサービスでは「障害福祉サービス受給者証」、児童福祉法の通所支援（児童発達支援、放課後等デイサービスなど）では「通所受給者証」が交付されます。</p>
+<p>受給者証には、次のような内容が記載されています。</p>
+<ul class="blog-list"><li>利用できるサービスの種類</li><li>1か月あたりに利用できる量（支給量。日数や時間数）</li><li>支給決定の有効期間</li><li>障害支援区分（介護給付を利用する場合）</li><li>利用者負担の上限月額</li></ul>
+<p>事業所と契約するときに受給者証を提示し、事業所はその内容にもとづいてサービスを提供します。</p>
+<div class="blog-box blog-box--point"><p class="blog-box__title">受給者証の手続きを、ホームページで先回りして案内できます</p><p>「受給者証がなくても相談できるか」は、多くの人が最初に気になる点です。こうした案内をわかりやすく載せられる制作会社は、<a href="../../comparisons/welfare-comparison.html">福祉事業所向けの比較記事</a>で探せます。</p>
+<ul class="blog-list"><li><strong><a href="../../comparisons/welfare-comparison.html">福祉事業所向けホームページ制作会社比較を見る ›</a></strong></li></ul></div>
+<h2 id="sec-2">申請から利用開始までの流れ</h2>
+<div class="blog-table-wrap"><table class="blog-table"><thead><tr><th scope="col">ステップ</th><th scope="col">内容</th><th scope="col">主な関係者</th></tr></thead><tbody><tr><th scope="row">1. 相談</th><td>市町村の窓口や相談支援事業所に、困りごとや利用したいサービスを相談</td><td>市町村、相談支援事業所</td></tr><tr><th scope="row">2. 申請</th><td>市町村の障害福祉担当窓口に、サービスの利用を申請</td><td>本人・家族</td></tr><tr><th scope="row">3. 認定調査</th><td>市町村の調査員などが本人と面談し、心身の状態や生活の状況を調査</td><td>市町村</td></tr><tr><th scope="row">4. 障害支援区分の認定</th><td>介護給付を利用する場合、調査結果と医師意見書をもとに区分を判定</td><td>市町村、審査会</td></tr><tr><th scope="row">5. サービス等利用計画案の提出</th><td>相談支援専門員が作成（本人が作るセルフプランも可）</td><td>相談支援事業所</td></tr><tr><th scope="row">6. 支給決定・受給者証の交付</th><td>市町村が利用できるサービスと量を決定し、受給者証を交付</td><td>市町村</td></tr><tr><th scope="row">7. 事業所と契約・利用開始</th><td>利用する事業所と契約し、個別支援計画をもとに利用を開始</td><td>事業所</td></tr></tbody></table></div>
+<p>訓練等給付（就労移行支援、就労継続支援、自立訓練、グループホームなど）だけを利用する場合は、原則として障害支援区分の認定（ステップ4）は不要です。ただし、グループホームで入浴・排せつ・食事の介護を受ける場合などは区分の認定が必要です。</p>
+<p>障害支援区分の判定の仕組みは「障害支援区分とは」、サービス等利用計画については「<a href="../../blog/keikaku-soudan-shien/">計画相談支援とは</a>」で解説しています。</p>
+<h2 id="sec-3">必要書類</h2>
+<p>申請に必要な書類は市町村によって異なりますが、一般的には次のようなものです。</p>
+<ul class="blog-list"><li>申請書（窓口で入手、または市町村のホームページからダウンロード）</li><li>障害者手帳（持っている場合）、または医師の診断書・意見書</li><li>マイナンバーが確認できる書類と本人確認書類</li><li>所得の状況がわかる書類（利用者負担の上限額を決めるため。市町村が確認できる場合は不要なことも）</li><li>印鑑（必要な場合）</li></ul>
+<div class="blog-box blog-box--check"><p class="blog-box__title">窓口に行く前に電話で確認を</p><p>必要書類や手続きの順番は市町村によって異なります。窓口に行く前に電話で、持参する書類と、相談支援事業所の紹介が受けられるかを確認しておくとスムーズです。</p></div>
+<h2 id="sec-4">期間の目安</h2>
+<p>申請から受給者証が届くまでの期間は、市町村や利用するサービスによって異なりますが、<strong>1〜2か月程度</strong>かかることが一般的です。障害支援区分の認定が必要な場合は、医師意見書の取得や審査会の開催時期によって、さらに時間がかかることがあります。</p>
+<p>利用したい時期が決まっている場合（卒業後の4月から通いたい、退院後すぐに利用したいなど）は、<strong>2〜3か月前には相談を始める</strong>と安心です。</p>
+<h2 id="sec-5">暫定支給決定とは</h2>
+<p>就労移行支援、就労継続支援A型、自立訓練などでは、本格的な支給決定の前に、一定期間（原則2か月以内）実際にサービスを利用してみる「<strong>暫定支給決定</strong>」が行われることがあります。暫定期間中に、本人の利用の意思や、サービスが本人に合っているかを確認したうえで、本支給決定を行います。</p>
+<h2 id="sec-6">障害児の場合</h2>
+<p>児童発達支援や放課後等デイサービスを利用する場合は、児童福祉法にもとづいて「通所受給者証」を申請します。</p>
+<ul class="blog-list"><li>申請者は保護者</li><li>障害支援区分の認定は行わず、市町村が5領域11項目の調査などで支援の必要性を判断する</li><li>障害児相談支援事業所が「障害児支援利用計画案」を作成する（セルフプランも可）</li><li>医師の診断書がなくても、市町村が支援の必要性を認めれば利用できることがある</li></ul>
+<h2 id="sec-7">事業所の立場から</h2>
+<p>利用を検討している方の多くは、受給者証を取る前の段階で事業所を探し始めます。事業所のホームページに「受給者証をお持ちでない方もご相談ください」「申請の流れをご案内します」と書いておくと、最初の問い合わせのハードルを下げられます。利用開始までの流れを図や番号付きで掲載するのも効果的です。</p>
+<h2 id="sec-8">まとめ</h2>
+<p>障害福祉サービスを利用するには、市町村に申請して受給者証の交付を受ける必要があります。相談、申請、認定調査、（介護給付の場合は）障害支援区分の認定、サービス等利用計画案の提出、支給決定という流れで、一般的に1〜2か月程度かかります。</p>
+<p>利用したい時期が決まっている場合は早めに相談を始め、相談支援専門員と一緒に手続きを進めましょう。利用料の上限額については「障害福祉サービスの利用者負担と上限額」をご覧ください。</p>
+<div class="blog-box blog-box--info"><p class="blog-box__title">利用までの流れを、ホームページで先に伝えておくと安心されます</p><p>見学から受給者証の申請、契約までの流れをホームページに載せておくと、問い合わせの不安が減ります。流れを分かりやすく載せられる会社を、<a href="../../comparisons/welfare-comparison.html">福祉事業所向けホームページ制作会社比較</a>の費用と特徴から探してみましょう。</p>
+<ul class="blog-list"><li><strong><a href="../../comparisons/welfare-comparison.html">福祉事業所向けホームページ制作会社比較を見る ›</a></strong></li></ul></div>
+</div>
+<section class="blog-faq" id="faq"><h2>よくある質問</h2><details class="blog-faq__item"><summary>障害者手帳がなくても受給者証はもらえますか？</summary><div class="blog-faq__a"><p>もらえる場合があります。障害者手帳がなくても、医師の診断書や意見書などで障害があることが確認できれば、支給決定を受けられることがあります。特に、発達障害や精神障害、難病の方は、手帳がなくても利用できるケースがあります。市町村の窓口で確認してください。</p></div></details><details class="blog-faq__item"><summary>受給者証に有効期限はありますか？</summary><div class="blog-faq__a"><p>あります。支給決定の有効期間はサービスによって異なり、期限が近づくと更新の手続きが必要です。障害支援区分にも有効期間があります。期限が切れるとサービスを利用できなくなるため、更新の時期は相談支援専門員と一緒に確認しておきましょう。</p></div></details><details class="blog-faq__item"><summary>引っ越した場合はどうなりますか？</summary><div class="blog-faq__a"><p>受給者証は市町村ごとに発行されるため、別の市町村に引っ越した場合は、転入先の市町村で改めて申請が必要です。転出前に、転出元と転入先の両方の窓口に相談しておくと、手続きがスムーズです。</p></div></details></section>
+<section class="blog-sources"><h2>参考資料・出典</h2><ul><li><a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/service/naiyou.html" target="_blank" rel="noopener">厚生労働省「障害福祉サービスについて」</a></li><li><a href="https://www.wam.go.jp/content/wamnet/sppub/syogai/handbook/service/c078-p02-02-Shogai-26.html" target="_blank" rel="noopener">WAM NET「障害福祉サービスの内容：サービス利用支援」</a></li><li><a href="https://www.wam.go.jp/sfkohyoout/" target="_blank" rel="noopener">WAM NET「障害福祉サービス等情報検索」</a></li></ul><p class="blog-sources__note">制度・料金・統計は改定される場合があります。最新の内容は各出典の公式情報でご確認ください。</p></section>
+<aside class="blog-cta"><p class="blog-cta__title">業種別にホームページ制作会社を比較する</p><p>料金・対応範囲・公開後のサポートを、公式情報をもとに整理しています。</p><ul><li><a href="../../comparisons/welfare-comparison.html">福祉事業所向けホームページ制作会社比較 ›</a></li><li><a href="../../comparisons/group-home-comparison.html">障害者グループホーム向けホームページ制作会社比較 ›</a></li><li><a href="../../comparisons/b-type-comparison.html">就労継続支援B型向けホームページ制作会社比較 ›</a></li><li><a href="../../comparisons/shuro-iko-comparison.html">就労移行支援向けホームページ制作会社比較 ›</a></li><li><a href="../../comparisons/houkago-day-comparison.html">放課後等デイサービス向けホームページ制作会社比較 ›</a></li><li><a href="../../comparisons/jihatsu-comparison.html">児童発達支援向けホームページ制作会社比較 ›</a></li><li><a href="../../comparisons/a-type-comparison.html">就労継続支援A型向けホームページ制作会社比較 ›</a></li><li><a href="../../comparisons/seikatsu-kaigo-comparison.html">生活介護向けホームページ制作会社比較 ›</a></li><li><a href="../../comparisons/soudan-shien-comparison.html">相談支援事業所向けホームページ制作会社比較 ›</a></li></ul></aside>
+</article>
+<section class="blog-related"><h2 class="blog-related__title">あわせて読みたい</h2><div class="blog-grid"><a class="blog-card blog-card--fukushi-kiso" href="../../blog/keikaku-soudan-shien/">
+<span class="blog-card__thumb"><img src="../../assets/images/blog/keikaku-soudan-shien-sm.jpg" alt="" width="600" height="315" loading="lazy" decoding="async"></span>
+<span class="blog-card__body">
+<span class="blog-cat blog-cat--fukushi-kiso">福祉の基礎知識</span>
+<h3 class="blog-card__title">計画相談支援とは？相談支援専門員の役割・サービス等利用計画・モニタリング・セルフプランをわかりやすく解説</h3>
+<p class="blog-card__desc">障害福祉サービスを利用するときに必要な「サービス等利用計画」と、それを作成する計画相談支援について解説。相談支援専門員の役割、サービス利用支援と継続サービス利用支援（モニタリング）の違い、利用者負担、セルフプランとの違いを整理します。</p>
+<span class="blog-card__foot"><span class="blog-card__meta"><time datetime="2026-11-17">2026年11月17日</time>更新</span><span class="blog-card__more">記事を読む<span aria-hidden="true"> →</span></span></span>
+</span>
+</a>
+<a class="blog-card blog-card--fukushi-kiso" href="../../blog/homon-kei-service/">
+<span class="blog-card__thumb"><img src="../../assets/images/blog/homon-kei-service-sm.jpg" alt="" width="600" height="315" loading="lazy" decoding="async"></span>
+<span class="blog-card__body">
+<span class="blog-cat blog-cat--fukushi-kiso">福祉の基礎知識</span>
+<h3 class="blog-card__title">障害福祉の訪問系サービス5種類の違い｜居宅介護・重度訪問介護・同行援護・行動援護・重度障害者等包括支援</h3>
+<p class="blog-card__desc">障害のある方の自宅や外出先で支援を行う訪問系サービス5種類（居宅介護、重度訪問介護、同行援護、行動援護、重度障害者等包括支援）の違いを、対象者・支援内容・障害支援区分の条件で比較表にまとめて解説します。</p>
+<span class="blog-card__foot"><span class="blog-card__meta"><time datetime="2026-12-02">2026年12月2日</time>更新</span><span class="blog-card__more">記事を読む<span aria-hidden="true"> →</span></span></span>
+</span>
+</a>
+<a class="blog-card blog-card--fukushi-kiso" href="../../blog/shuro-teichaku-shien/">
+<span class="blog-card__thumb"><img src="../../assets/images/blog/shuro-teichaku-shien-sm.jpg" alt="" width="600" height="315" loading="lazy" decoding="async"></span>
+<span class="blog-card__body">
+<span class="blog-cat blog-cat--fukushi-kiso">福祉の基礎知識</span>
+<h3 class="blog-card__title">就労定着支援とは？就職後6か月から最長3年、受けられる支援と利用の条件・費用</h3>
+<p class="blog-card__desc">障害のある方が就職した後、職場に定着できるよう支える就労定着支援について、対象者、利用できる期間（就職後6か月経過後から最長3年）、支援内容、利用料、ジョブコーチや障害者就業・生活支援センターとの違いを解説します。</p>
+<span class="blog-card__foot"><span class="blog-card__meta"><time datetime="2026-11-29">2026年11月29日</time>更新</span><span class="blog-card__more">記事を読む<span aria-hidden="true"> →</span></span></span>
+</span>
+</a></div></section>
+</div>
+</main>
+
+<footer class="site-footer">
+<div class="container">
+<p class="site-footer__sitename">福祉ホームページ制作比較ガイド</p>
+<nav class="site-footer__nav" aria-label="フッターナビゲーション">
+<ul>
+<li><a href="../../">トップページ</a></li>
+<li><a href="../../#comparisons">比較記事一覧</a></li>
+<li><a href="../../blog/">お役立ち記事</a></li>
+<li><a href="../../blog/category/fukushi-kiso/">福祉の基礎知識</a></li>
+<li><a href="../../blog/category/security/">セキュリティ対策</a></li>
+<li><a href="../../blog/category/hp-seisaku/">ホームページ制作の基礎</a></li>
+<li><a href="../../blog/category/unei/">集客・採用・運用</a></li>
+<li><a href="../../about/">運営者情報・編集方針</a></li>
+</ul>
+</nav>
+<p class="site-footer__disclaimer">掲載情報は作成時点の公式情報をもとにしています。契約前に各社公式サイトで最新情報をご確認ください。</p>
+<p class="site-footer__disclosure">当サイトは、掲載企業の一社である福祉ITパートナーの関連会社が運営しています。</p>
+<p class="site-footer__copyright">&copy; 福祉ホームページ制作比較ガイド</p>
+</div>
+</footer>
+
+<script src="../../assets/js/main.js"></script>
+</body>
+</html>
