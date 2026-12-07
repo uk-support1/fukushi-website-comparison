@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Admin analytics exclusion: must run before gtag.js (?analytics=off / ?analytics=on) -->
+<script>
+(function(){
+  var ID='G-KNYX0KWWLY',K='ga_exclude',m=null,err=false,note=null;
+  function hasCk(){try{return /(?:^|;\s*)ga_exclude=1(?:;|$)/.test(document.cookie)}catch(e){return false}}
+  function hasLs(){try{return localStorage.getItem(K)==='1'}catch(e){return false}}
+  function isOn(){return hasCk()||hasLs()}
+  function put(v){
+    try{document.cookie=K+'='+(v?'1':'')+'; Path=/; SameSite=Lax; Max-Age='+(v?34560000:0)+(location.protocol==='https:'?'; Secure':'')}catch(e){}
+    try{if(v)localStorage.setItem(K,'1');else localStorage.removeItem(K)}catch(e){}
+  }
+  var q=location.search;
+  if(q.length>1){
+    var parts=q.slice(1).split('&'),keep=[];
+    for(var i=0;i<parts.length;i++){
+      var kv=parts[i].split('='),key=kv[0];
+      try{key=decodeURIComponent(key)}catch(e){}
+      var val=kv.slice(1).join('=');
+      if(key==='analytics'&&(val==='off'||val==='on'))m=val;else keep.push(parts[i]);
+    }
+    if(m){
+      put(m==='off');
+      err=m==='off'?!isOn():isOn();
+      note=err?'設定を保存できませんでした。ブラウザのCookie設定をご確認ください':m==='off'?'このブラウザはアクセス解析から除外されました':'アクセス解析の除外設定を解除しました';
+      try{history.replaceState(history.state,'',location.pathname+(keep.length?'?'+keep.join('&'):'')+location.hash)}catch(e){}
+    }
+  }
+  if(isOn()){window['ga-disable-'+ID]=true;if(!m)put(true)}
+  else if(m==='off'){window['ga-disable-'+ID]=true}
+  if(note){
+    var show=function(){
+      var d=document.createElement('div');
+      d.setAttribute('role','status');
+      d.textContent=note;
+      d.style.cssText='position:fixed;left:50%;bottom:20px;transform:translateX(-50%);max-width:calc(100% - 32px);padding:10px 16px;border-radius:6px;color:#fff;font:13px/1.6 sans-serif;z-index:2147483647;pointer-events:none;box-shadow:0 2px 8px rgba(0,0,0,.25);background:'+(err?'#b3401f':'#1e493c');
+      document.body.appendChild(d);
+      setTimeout(function(){if(d.parentNode)d.parentNode.removeChild(d)},4000);
+    };
+    if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',show);else show();
+  }
+})();
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KNYX0KWWLY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-KNYX0KWWLY');
+</script>
+
+<title>障害福祉事業所の求人サイト・求人の出し先6つを比較（2026年版）｜福祉ホームページ制作比較ガイド</title>
+<meta name="description" content="障害福祉事業所の職員採用に使う求人の出し先6つ（ハローワーク・福祉人材センター・Indeed・engage・ウェルミージョブ・ジョブメドレー）を、採用1名あたりの費用、費用が発生するタイミング、障害福祉の職種への対応で比較。生活支援員を1名採用した場合の費用例も。">
+<link rel="canonical" href="https://fukushi-hp-hikaku.com/comparisons/kyujin-site-comparison.html">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="障害福祉事業所の求人サイト・求人の出し先6つを比較（2026年版）">
+<meta property="og:description" content="障害福祉事業所の職員採用に使う求人の出し先6つ（ハローワーク・福祉人材センター・Indeed・engage・ウェルミージョブ・ジョブメドレー）を、採用1名あたりの費用、費用が発生するタイミング、障害福祉の職種への対応で比較。生活支援員を1名採用した場合の費用例も。">
+<meta property="og:url" content="https://fukushi-hp-hikaku.com/comparisons/kyujin-site-comparison.html">
+<meta property="og:site_name" content="福祉ホームページ制作比較ガイド">
+<meta property="og:image" content="https://fukushi-hp-hikaku.com/assets/images/comparisons/kyujin-site/card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="障害福祉事業所の求人サイト・求人の出し先6つを比較（2026年版）">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "headline": "障害福祉事業所の求人サイト・求人の出し先6つを比較（2026年版）",
+  "url": "https://fukushi-hp-hikaku.com/comparisons/kyujin-site-comparison.html",
+  "datePublished": "2026-12-07",
+  "dateModified": "2026-12-07",
+  "image": "https://fukushi-hp-hikaku.com/assets/images/comparisons/kyujin-site/card.jpg",
+  "publisher": {
+    "@type": "Organization",
+    "name": "福祉ホームページ制作比較ガイド"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://fukushi-hp-hikaku.com/" },
+    { "@type": "ListItem", "position": 2, "name": "求人サイト・求人の出し先比較", "item": "https://fukushi-hp-hikaku.com/comparisons/kyujin-site-comparison.html" }
+  ]
+}
+</script>
+
+<link rel="icon" href="../favicon.ico?v=3" sizes="any">
+<link rel="icon" type="image/png" sizes="16x16" href="../favicon-v3-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-v3-32x32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="../favicon-v3-48x48.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon-v3.png">
+<link rel="icon" type="image/png" sizes="192x192" href="https://fukushi-hp-hikaku.com/favicon-v3-192x192.png">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="theme-color" content="#1e493c">
+
+<link rel="stylesheet" href="../assets/css/base.css">
+<link rel="stylesheet" href="../assets/css/comparison.css">
+<link rel="stylesheet" href="../assets/css/theme-bright.css">
+</head>
+<body class="cw-page cw-theme-bright">
+
+<header class="site-header">
+<div class="container site-header__inner">
+<a class="site-header__logo" href="../">
+<span class="site-header__logo-icon"><img src="../assets/images/brand/logo.png" alt=""></span>
+<span class="site-header__logo-text">福祉ホームページ制作比較ガイド</span>
+</a>
+
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="global-nav">
+<span class="nav-toggle__bar"></span>
+<span class="nav-toggle__bar"></span>
+<span class="nav-toggle__bar"></span>
+</button>
+
+<nav class="global-nav" id="global-nav">
+<ul class="global-nav__list">
+<li class="global-nav__item"><a class="global-nav__link" href="../#comparisons">比較記事</a></li>
+<li class="global-nav__item"><a class="global-nav__link" href="../blog/">お役立ち記事</a></li>
+<li class="global-nav__item"><a class="global-nav__link" href="../#criteria">比較基準</a></li>
+<li class="global-nav__item"><a class="global-nav__link" href="../about/">運営者情報</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<main>
+
+  <!-- ===== ヒーロー ===== -->
+  <section class="cwb-hero">
+    <div class="container">
+      <div class="cwb-hero-inner">
+        <div>
+          <p class="cwb-hero-tag">採用支援の比較</p>
+          <h1>障害福祉事業所の職員採用<br>求人サイト・求人の出し先6つを比較（2026年版）</h1>
+          <p class="cwb-hero-lead">「いつ、いくらかかるか」と「障害福祉の職種で届くか」で比較</p>
+          <p class="cwb-hero-note">2026年12月7日時点の公式情報・公的機関の情報をもとに比較</p>
+          <a href="#compare-table" class="btn">まず比較表を見る</a>
+        </div>
+        <div class="cwb-hero-visual">
+          <ul class="cwb-hero-stats">
+            <li><strong>0円</strong>ハローワーク・福祉人材センターは無料</li>
+            <li><strong>0円～</strong>Indeed・engageは無料で掲載できる</li>
+            <li><strong>6.6万円～</strong>採用が決まったときだけ払う成功報酬型</li>
+            <li><strong>5つ</strong>障害福祉の求人で伝えたいこと</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 導入文・目次 ===== -->
+  <section class="cw-section cw-section--tight">
+    <div class="container">
+      <div class="cw-wrap">
+        <p>生活支援員、世話人、児童指導員、サービス管理責任者。障害福祉の事業所では、職種ごとに求められる経験や資格が違い、求人を「どこに出すか」で応募の集まり方も費用も大きく変わります。無料で出せる公的な窓口もあれば、<strong>採用が決まったときだけ費用がかかる求人サイト</strong>、<strong>見てもらった分だけ費用がかかる求人サイト</strong>もあります。</p>
+        <p>この記事では、障害福祉事業所がよく使う6つの求人の出し先（ハローワーク・福祉人材センター・Indeed・engage・ウェルミージョブ・ジョブメドレー）について、公式サイトと公的機関のページで確認できた費用と仕組みを比べます。</p>
+        <p>掲載順は、<strong>採用1名あたり・掲載にかかる費用の安い順</strong>です（同じ0円の場合は、公的な窓口を先にしています）。どれか1つを「おすすめNo.1」とする比較ではありません。事業所の状況に合わせて、組み合わせて使うことを前提にしています。</p>
+
+        <h2 class="cw-toc-title">目次</h2>
+        <div class="cw-toc-box">
+          <nav class="cw-toc" aria-label="目次">
+            <a href="#compare-table"><span class="num">1．</span><span class="label">6つの求人の出し先の比較表</span><span class="arrow">›</span></a>
+            <a href="#by-purpose"><span class="num">2．</span><span class="label">事業所の状況別に選ぶ</span><span class="arrow">›</span></a>
+            <a href="#companies"><span class="num">3．</span><span class="label">6つの費用・特徴</span><span class="arrow">›</span></a>
+            <a href="#detail-compare"><span class="num">4．</span><span class="label">費用を詳しく比較（1名採用したらいくら？）</span><span class="arrow">›</span></a>
+            <a href="#how-to-choose"><span class="num">5．</span><span class="label">障害福祉の求人で伝えたい5つのこと</span><span class="arrow">›</span></a>
+            <a href="#summary"><span class="num">6．</span><span class="label">まとめ｜無料の窓口を土台に、職種ごとに足す</span><span class="arrow">›</span></a>
+            <a href="#faq"><span class="num">7．</span><span class="label">よくある質問</span><span class="arrow">›</span></a>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 1．比較表 ===== -->
+  <section class="cw-section cw-section--tight" id="compare-table">
+    <div class="container">
+      <div class="cw-wrap-wide">
+        <div class="cwb-chapter">
+          <h2>1．6つの求人の出し先の比較表</h2>
+          <p class="cwb-chapter-sub">費用・費用が発生するタイミング・障害福祉への対応</p>
+        </div>
+        <p class="cw-section-lead">金額は税込相当です（税別表示のものは10％を加えた額）。◎○△は、下の凡例の基準で、公式サイト・公的機関のページの記載にもとづいて評価しています。</p>
+        <p class="cw-matrix-hint">← 左右にスライドして比較できます →</p>
+        <div class="cw-matrix-wrap">
+          <table class="cw-matrix-table">
+            <thead>
+              <tr>
+                <th scope="col"><span class="cw-matrix-sub">項目</span></th>
+                <th scope="col"><span class="cw-matrix-name">ハローワーク</span><span class="cw-matrix-type">公的・全業種</span></th>
+                <th scope="col"><span class="cw-matrix-name">福祉人材センター</span><span class="cw-matrix-type">公的・福祉専門</span></th>
+                <th scope="col"><span class="cw-matrix-name">Indeed</span><span class="cw-matrix-type">民間・クリック課金型</span></th>
+                <th scope="col"><span class="cw-matrix-name">engage</span><span class="cw-matrix-type">民間・無料掲載型</span></th>
+                <th scope="col"><span class="cw-matrix-name">ウェルミージョブ</span><span class="cw-matrix-type">民間・成功報酬型</span></th>
+                <th scope="col"><span class="cw-matrix-name">ジョブメドレー</span><span class="cw-matrix-type">民間・成功報酬型</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">採用1名・掲載にかかる費用<span class="cw-matrix-sub">税込相当・最も安い場合</span></th>
+                <td class="cw-matrix-price cw-matrix-best"><span class="cw-price-total">0円</span><span class="cw-price-break">サービスはすべて無料</span></td>
+                <td class="cw-matrix-price cw-matrix-best"><span class="cw-price-total">0円</span><span class="cw-price-break">無料職業紹介（厚生労働大臣の許可）</span></td>
+                <td class="cw-matrix-price"><span class="cw-price-total">0円～</span><span class="cw-price-break">無料掲載あり。スポンサー求人はクリック課金（予算は自分で設定）</span></td>
+                <td class="cw-matrix-price"><span class="cw-price-total">0円～</span><span class="cw-price-break">掲載・採用は無料。有料オプションは料金の掲載なし</span></td>
+                <td class="cw-matrix-price"><span class="cw-price-total">66,000円～</span><span class="cw-price-break">採用1名6万円～（税別）。職種・資格・雇用形態で変わる</span></td>
+                <td class="cw-matrix-price"><span class="cw-price-total">72,000円～</span><span class="cw-price-break">採用1名7.2万円～（税込）。職種・雇用形態で変わる</span></td>
+              </tr>
+              <tr>
+                <th scope="row">費用が発生するタイミング</th>
+                <td class="cw-matrix-text">発生しない</td>
+                <td class="cw-matrix-text">発生しない</td>
+                <td class="cw-matrix-text">スポンサー求人が<strong>クリックされたとき</strong>（採用の成否は問わない）</td>
+                <td class="cw-matrix-text">有料オプションを買ったとき</td>
+                <td class="cw-matrix-text"><strong>採用が決まったとき</strong>だけ</td>
+                <td class="cw-matrix-text"><strong>入職が決まったとき</strong>だけ</td>
+              </tr>
+              <tr>
+                <th scope="row">障害福祉の職種への対応</th>
+                <td class="cw-matrix-eval"><span class="cw-matrix-symbol">△</span><span class="cw-eval-note">全業種の窓口（福祉専門ではない）</span></td>
+                <td class="cw-matrix-eval cw-matrix-best"><span class="cw-matrix-symbol">◎</span><span class="cw-eval-note">社会福祉の人材に特化した公的な窓口</span></td>
+                <td class="cw-matrix-eval"><span class="cw-matrix-symbol">△</span><span class="cw-eval-note">全業種の求人サイト</span></td>
+                <td class="cw-matrix-eval"><span class="cw-matrix-symbol">△</span><span class="cw-eval-note">全業種の求人サービス</span></td>
+                <td class="cw-matrix-eval cw-matrix-best"><span class="cw-matrix-symbol">◎</span><span class="cw-eval-note">生活支援員・世話人・サビ管・児発管などの料金を公表</span></td>
+                <td class="cw-matrix-eval cw-matrix-best"><span class="cw-matrix-symbol">◎</span><span class="cw-eval-note">生活支援員・世話人・サビ管・児発管などの職種で探せる</span></td>
+              </tr>
+              <tr>
+                <th scope="row">応募を増やす仕組み・支援</th>
+                <td class="cw-matrix-eval cw-matrix-best"><span class="cw-matrix-symbol">◎</span><span class="cw-eval-note">職業紹介、求人の出し方の相談、面接会など（無料）</span></td>
+                <td class="cw-matrix-eval cw-matrix-best"><span class="cw-matrix-symbol">◎</span><span class="cw-eval-note">求職者とのあっせん（無料職業紹介）</span></td>
+                <td class="cw-matrix-eval"><span class="cw-matrix-symbol">○</span><span class="cw-eval-note">無料掲載。表示を増やすのは有料のスポンサー求人</span></td>
+                <td class="cw-matrix-eval"><span class="cw-matrix-symbol">○</span><span class="cw-eval-note">採用ページ作成・応募者管理が無料。表示の強化は有料</span></td>
+                <td class="cw-matrix-eval cw-matrix-best"><span class="cw-matrix-symbol">◎</span><span class="cw-eval-note">スカウトは無制限・無料。専任スタッフに相談できる</span></td>
+                <td class="cw-matrix-eval cw-matrix-best"><span class="cw-matrix-symbol">◎</span><span class="cw-eval-note">スカウトを毎月200通まで無料で送れる</span></td>
+              </tr>
+              <tr>
+                <th scope="row">こんな事業所に</th>
+                <td class="cw-matrix-text">費用をかけずに、地域の求職者に広く知らせたい</td>
+                <td class="cw-matrix-text">福祉の仕事を探している人に、無料で届けたい</td>
+                <td class="cw-matrix-text">まず無料で出し、必要なときだけ予算を決めて表示を増やしたい</td>
+                <td class="cw-matrix-text">無料で自社の採用ページを持ち、応募をまとめて管理したい</td>
+                <td class="cw-matrix-text">採用できなければ費用をかけたくない。スカウトも使いたい</td>
+                <td class="cw-matrix-text">採用できなければ費用をかけたくない。医療・介護の資格者にも届けたい</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="cw-legend">
+          <span><strong>◎</strong>障害福祉の職種：福祉専門で、障害福祉の職種を扱うと確認できる／応募の仕組み：紹介・あっせん・スカウトなどが無料の範囲に含まれる</span>
+          <span><strong>○</strong>掲載と応募の管理が中心で、表示を増やすのは有料</span>
+          <span><strong>△</strong>全業種向け（福祉専門ではない）・公式サイトに記載なし</span>
+        </div>
+
+        <div class="cw-note">
+          <p>※◎○△は、各サービスの公式サイト・公的機関のページの記載にもとづく、当サイト編集部の評価です（確認日は2026年12月7日）。どのサービスにも同じ基準を使っています。△は「使えない」という意味ではありません。全業種向けのサービスでも、障害福祉の求人は出せます。</p>
+          <p>※ウェルミージョブの金額は、同社の媒体資料（2026年12月1日付の料金表、税別）によるものです。ジョブメドレーの金額は、同社の事業者向けページの「最安値は1名あたり7.2万円（税込）から」という記載によるもので、職種ごとの料金表は資料請求で案内されています。</p>
+          <p>※福祉人材センターは、各都道府県の社会福祉協議会が運営しています。受付の方法やサービスの細かな内容は、都道府県によって異なります。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 2．目的別 ===== -->
+  <section class="cw-section" id="by-purpose">
+    <div class="container">
+      <div class="cw-wrap-wide">
+        <div class="cwb-chapter">
+          <h2>2．事業所の状況別に選ぶ</h2>
+          <p class="cwb-chapter-sub">「予算」と「急ぎ具合」と「職種」で候補が変わる</p>
+        </div>
+      </div>
+      <div class="cw-wrap-wide">
+        <div class="cw-pick-grid">
+          <div class="cw-purpose-card">
+            <span class="cw-purpose-label">採用の費用をかけられない</span>
+            <div class="cw-purpose-recommend">
+              <span class="cw-purpose-recommend-label">候補：</span>
+              <span class="cw-purpose-links">
+                <a class="cw-purpose-btn" href="#hellowork">ハローワーク</a>
+                <a class="cw-purpose-btn" href="#jinzai-center">福祉人材センター</a>
+                <a class="cw-purpose-btn" href="#engage">engage</a>
+              </span>
+            </div>
+            <p class="cw-purpose-desc">3つとも無料で求人を出せます。公的な2つは窓口で相談でき、engageは自社の採用ページと応募者の管理まで無料です。同じ内容の求人を、3か所に出しておくこともできます。</p>
+          </div>
+          <div class="cw-purpose-card">
+            <span class="cw-purpose-label">採用できたときだけ費用を払いたい</span>
+            <div class="cw-purpose-recommend">
+              <span class="cw-purpose-recommend-label">候補：</span>
+              <span class="cw-purpose-links">
+                <a class="cw-purpose-btn" href="#wellmejob">ウェルミージョブ</a>
+                <a class="cw-purpose-btn" href="#jobmedley">ジョブメドレー</a>
+              </span>
+            </div>
+            <p class="cw-purpose-desc">どちらも、掲載料や初期費用はかからず、採用（入職）が決まったときに費用がかかります。早く辞めた場合の返金の決まりもあります。職種によって金額が大きく変わるので、事前に料金表を取り寄せましょう。</p>
+          </div>
+          <div class="cw-purpose-card">
+            <span class="cw-purpose-label">予算を決めて、すぐに見てもらう回数を増やしたい</span>
+            <div class="cw-purpose-recommend">
+              <span class="cw-purpose-recommend-label">候補：</span>
+              <span class="cw-purpose-links">
+                <a class="cw-purpose-btn" href="#indeed">Indeed</a>
+              </span>
+            </div>
+            <p class="cw-purpose-desc">スポンサー求人は、求人がクリックされた分だけ費用がかかる仕組みで、予算は自分で決めます。採用できなくても費用は発生するので、少ない予算で試し、応募の数を見ながら調整するのが安心です。</p>
+          </div>
+          <div class="cw-purpose-card">
+            <span class="cw-purpose-label">サビ管・児発管など、資格や経験が必要な職種を探したい</span>
+            <div class="cw-purpose-recommend">
+              <span class="cw-purpose-recommend-label">候補：</span>
+              <span class="cw-purpose-links">
+                <a class="cw-purpose-btn" href="#jinzai-center">福祉人材センター</a>
+                <a class="cw-purpose-btn" href="#wellmejob">ウェルミージョブ</a>
+                <a class="cw-purpose-btn" href="#jobmedley">ジョブメドレー</a>
+              </span>
+            </div>
+            <p class="cw-purpose-desc">福祉の仕事を探している人が集まる出し先です。成功報酬型の2つは、資格や経験で求職者を絞ってスカウトを送れます。ただし、サビ管・児発管は成功報酬の金額も高めです（ウェルミージョブは常勤で税別36万円）。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 3．各サービスの費用・特徴 ===== -->
+  <section class="cw-section cw-section--tight" id="companies">
+    <div class="container">
+      <div class="cw-wrap-wide">
+        <div class="cwb-chapter">
+          <h2>3．6つの費用・特徴</h2>
+          <p class="cwb-chapter-sub">良い点と注意点を、同じ基準で整理</p>
+        </div>
+      </div>
+
+      <div class="cw-wrap">
+        <!-- ハローワーク -->
+        <div class="cw-company" id="hellowork">
+          <span class="cw-company-type">公的・全業種</span>
+          <h2>ハローワーク（公共職業安定所）</h2>
+          <p class="cw-company-lead">国（厚生労働省）の職業紹介の窓口です。求人は、事業所の所在地を管轄するハローワークで受け付けられ、ハローワークの端末と「ハローワークインターネットサービス」で公開されます。</p>
+
+          <div class="cw-spec-grid cw-spec-grid--price">
+            <div class="cw-spec-item cw-spec-item--main">
+              <span class="cw-spec-label">採用1名・掲載にかかる費用</span>
+              <span class="cw-spec-value cw-spec-value--main">0円</span>
+            </div>
+            <div class="cw-spec-item">
+              <span class="cw-spec-label">公式の表示</span>
+              <span class="cw-spec-value cw-spec-value--sub">「ハローワーク（公共職業安定所）が行うサービスはすべて無料です」</span>
+            </div>
+            <div class="cw-spec-item">
+              <span class="cw-spec-label">主な支援</span>
+              <span class="cw-spec-value cw-spec-value--sub">求人の公開、求人の出し方の相談、面接会・説明会、助成金の案内</span>
+            </div>
+          </div>
+
+          <h3>良い点</h3>
+          <ul>
+            <li>求人の公開から職業紹介まで、すべて無料で使える</li>
+            <li>求人票の書き方を窓口で相談できる</li>
+            <li>地域で仕事を探している人に届きやすい</li>
+          </ul>
+
+          <h3>注意点</h3>
+          <ul>
+            <li>全業種の窓口なので、福祉の仕事を探している人だけが見るわけではない</li>
+            <li>求人票は決まった書式で、事業所の雰囲気は伝えにくい（自社のホームページの採用ページと組み合わせたい）</li>
+          </ul>
+
+          <div class="cw-btn-row">
+            <a href="https://www.hellowork.mhlw.go.jp/enterprise/ent_service.html" class="btn btn--outline" target="_blank" rel="noopener noreferrer">ハローワークの事業主向けページを見る ↗</a>
+          </div>
+        </div>
+
+        <!-- 福祉人材センター -->
+        <div class="cw-company" id="jinzai-center">
+          <span class="cw-company-type">公的・福祉専門</span>
+          <h2>福祉人材センター（福祉のお仕事）</h2>
+          <p class="cw-company-lead">社会福祉法にもとづき、各都道府県の社会福祉協議会が運営する、福祉の人材確保のための窓口です。厚生労働大臣の許可を受けて無料職業紹介を行っており、ホームページ「福祉のお仕事」で求人の登録ができます。</p>
+
+          <div class="cw-spec-grid cw-spec-grid--price">
+            <div class="cw-spec-item cw-spec-item--main">
+              <span class="cw-spec-label">採用1名・掲載にかかる費用</span>
+              <span class="cw-spec-value cw-spec-value--main">0円</span>
+            </div>
+            <div class="cw-spec-item">
+              <span class="cw-spec-label">公的な説明</span>
+              <span class="cw-spec-value cw-spec-value--sub">求職者・事業所の双方に「就職のあっせんを無料で行う」（茨城県の案内）</span>
+            </div>
+            <div class="cw-spec-item">
+              <span class="cw-spec-label">求人の登録</span>
+              <span class="cw-spec-value cw-spec-value--sub">「福祉のお仕事」の事業所マイページから</span>
+            </div>
+          </div>
+
+          <h3>良い点</h3>
+          <ul>
+            <li>福祉の仕事を探している人に、無料で届けられる</li>
+            <li>福祉の人材確保のための窓口が、職業紹介（あっせん）を行う</li>
+          </ul>
+
+          <h3>注意点</h3>
+          <ul>
+            <li>受付の方法や、就職フェアなどのサービスの内容は都道府県ごとに違うため、地元のセンターに確認が必要</li>
+            <li>民間の求人サイトのようなスカウト機能は、今回の確認範囲では見当たらなかった</li>
+          </ul>
+
+          <div class="cw-btn-row">
+            <a href="https://www.mhlw.go.jp/content/12000000/000598867.pdf" class="btn btn--outline" target="_blank" rel="noopener noreferrer">福祉人材センターの案内（厚生労働省）を見る ↗</a>
+          </div>
+        </div>
+
+        <!-- Indeed -->
+        <div class="cw-company" id="indeed">
+          <span class="cw-company-type">民間・クリック課金型</span>
+          <h2>Indeed（インディード）</h2>
+          <p class="cw-company-lead">全業種の求人を検索できる求人サイトです。求人は無料で掲載でき、より多く表示させたいときに有料の「スポンサー求人」を使います。</p>
+
+          <div class="cw-spec-grid cw-spec-grid--price">
+            <div class="cw-spec-item cw-spec-item--main">
+              <span class="cw-spec-label">採用1名・掲載にかかる費用</span>
+              <span class="cw-spec-value cw-spec-value--main">0円～</span>
+            </div>
+            <div class="cw-spec-item">
+              <span class="cw-spec-label">有料の場合</span>
+              <span class="cw-spec-value cw-spec-value--sub">スポンサー求人がクリックされた分だけ（クリック課金）。予算は自分で設定</span>
+            </div>
+            <div class="cw-spec-item">
+              <span class="cw-spec-label">成功報酬</span>
+              <span class="cw-spec-value cw-spec-value--sub">直接掲載の求人からの採用には、成功報酬はかからない</span>
+            </div>
+          </div>
+          <div class="cw-note">
+            <p>公式の説明では、たとえばクリック単価200円で100回クリックされた場合、翌月に2万円が請求される例が示されています（クリック単価は求人ごとに自動で調整されます）。最低の予算額は、確認したページには書かれていませんでした。</p>
+          </div>
+
+          <h3>良い点</h3>
+          <ul>
+            <li>無料で掲載でき、予算をかけたいときだけ有料にできる</li>
+            <li>予算を自分で決められるので、使いすぎを防ぎやすい</li>
+          </ul>
+
+          <h3>注意点</h3>
+          <ul>
+            <li>スポンサー求人は、採用できなくてもクリックの分だけ費用がかかる</li>
+            <li>全業種の求人と並ぶため、職種名や仕事内容を分かりやすく書く工夫が必要</li>
+          </ul>
+
+          <div class="cw-btn-row">
+            <a href="https://jp.indeed.com/hire/c/info/indeeds-pricing-model" class="btn btn--outline" target="_blank" rel="noopener noreferrer">Indeedの料金の仕組みを見る ↗</a>
+          </div>
+        </div>
+
+        <!-- engage -->
+        <div class="cw-company" id="engage">
+          <span class="cw-company-type">民間・無料掲載型</span>
+          <h2>engage（エンゲージ）</h2>
+          <p class="cw-company-lead">自社の採用ページづくり、求人の掲載、応募者の管理を無料で使える採用サービスです。公式サイトでは「80万社が導入済み」とされています。</p>
+
+          <div class="cw-spec-grid cw-spec-grid--price">
+            <div class="cw-spec-item cw-spec-item--main">
+              <span class="cw-spec-label">採用1名・掲載にかかる費用</span>
+              <span class="cw-spec-value cw-spec-value--main">0円～</span>
+            </div>
+            <div class="cw-spec-item">
+              <span class="cw-spec-label">無料の範囲</span>
+              <span class="cw-spec-value cw-spec-value--sub">求人掲載は上限なし。何名採用しても料金はかからない。情報の更新も無料</span>
+            </div>
+            <div class="cw-spec-item">
+              <span class="cw-spec-label">有料オプション</span>
+              <span class="cw-spec-value cw-spec-value--sub">エンゲージプレミアム（チケットは1年間有効）。料金は公式ページに記載なし</span>
+            </div>
+          </div>
+
+          <h3>良い点</h3>
+          <ul>
+            <li>自社の採用ページを無料で作れ、応募者の管理もまとめてできる</li>
+            <li>採用人数が増えても、無料の範囲なら費用は変わらない</li>
+          </ul>
+
+          <h3>注意点</h3>
+          <ul>
+            <li>全業種向けのサービスで、福祉専門ではない</li>
+            <li>表示を強化する有料オプションの料金は、確認したページでは分からなかった（問い合わせが必要）</li>
+          </ul>
+
+          <div class="cw-btn-row">
+            <a href="https://en-gage.net/company/page" class="btn btn--outline" target="_blank" rel="noopener noreferrer">engageの公式サイトを見る ↗</a>
+          </div>
+        </div>
+
+        <!-- ウェルミージョブ -->
+        <div class="cw-company" id="wellmejob">
+          <span class="cw-company-type">民間・成功報酬型</span>
+          <h2>ウェルミージョブ（株式会社エス・エム・エス）</h2>
+          <p class="cw-company-lead">介護・医療・障害福祉・保育の採用に特化した求人サイトです。掲載料や初期費用はかからず、採用が決まったときだけ費用がかかります。同社の媒体資料では、累計会員数200万人（2026年9月時点）とされています。</p>
+
+          <div class="cw-spec-grid cw-spec-grid--price">
+            <div class="cw-spec-item cw-spec-item--main">
+              <span class="cw-spec-label">採用1名・掲載にかかる費用</span>
+              <span class="cw-spec-value cw-spec-value--main">66,000円～</span>
+            </div>
+            <div class="cw-spec-item">
+              <span class="cw-spec-label">障害福祉の職種の例（税別→税込相当）</span>
+              <span class="cw-spec-value cw-spec-value--sub">生活支援員（介護福祉士・常勤）32万円→352,000円／サビ管・相談支援専門員（常勤）36万円→396,000円</span>
+            </div>
+            <div class="cw-spec-item">
+              <span class="cw-spec-label">早く辞めた場合の返金</span>
+              <span class="cw-spec-value cw-spec-value--sub">入職3日以内100％／4〜14日70％／15〜30日50％</span>
+            </div>
+          </div>
+          <div class="cw-note">
+            <p>金額は、職種×資格×雇用形態で決まります（週32時間未満のパートは、常勤より低い金額）。上の金額は、同社の媒体資料（Ver.1.7、2026年12月1日付の料金表、税別）によるものです。</p>
+          </div>
+
+          <h3>良い点</h3>
+          <ul>
+            <li>採用が決まるまで費用がかからない</li>
+            <li>生活支援員・世話人・就労支援員・相談支援専門員・サビ管・児発管・児童指導員など、障害福祉の職種ごとに料金が公表されている</li>
+            <li>スカウトは無制限・無料で送れ、求人の作成は専任スタッフに無料で相談できる</li>
+          </ul>
+
+          <h3>注意点</h3>
+          <ul>
+            <li>資格のある常勤職は、1名あたり30万円を超えることがある</li>
+            <li>応募者への連絡や選考は、事業所が自分で行う</li>
+          </ul>
+
+          <div class="cw-btn-row">
+            <a href="https://www.business.kaigojob.com/wp-content/uploads/2025/07/wellmejob_mediaguide.pdf" class="btn btn--outline" target="_blank" rel="noopener noreferrer">ウェルミージョブの媒体資料（PDF）を見る ↗</a>
+          </div>
+        </div>
+
+        <!-- ジョブメドレー -->
+        <div class="cw-company" id="jobmedley">
+          <span class="cw-company-type">民間・成功報酬型</span>
+          <h2>ジョブメドレー（株式会社メドレー）</h2>
+          <p class="cw-company-lead">医療・介護・福祉・保育の求人サイトです。掲載費用・初期費用は0円で、入職が決まったときだけ費用がかかります。公式サイトでは、総会員数342万人以上（2026年10月時点）とされています。</p>
+
+          <div class="cw-spec-grid cw-spec-grid--price">
+            <div class="cw-spec-item cw-spec-item--main">
+              <span class="cw-spec-label">採用1名・掲載にかかる費用</span>
+              <span class="cw-spec-value cw-spec-value--main">72,000円～</span>
+            </div>
+            <div class="cw-spec-item">
+              <span class="cw-spec-label">公式の表示</span>
+              <span class="cw-spec-value cw-spec-value--sub">「最安値は1名あたり7.2万円（税込）から。職種・雇用形態によって異なります」</span>
+            </div>
+            <div class="cw-spec-item">
+              <span class="cw-spec-label">早く辞めた場合の返金</span>
+              <span class="cw-spec-value cw-spec-value--sub">入職3日以内90％／4〜14日70％／15〜30日50％</span>
+            </div>
+          </div>
+
+          <h3>良い点</h3>
+          <ul>
+            <li>採用が決まるまで費用がかからない</li>
+            <li>生活支援員・世話人・サビ管・児発管など、障害福祉の職種で求職者が探せる</li>
+            <li>スカウトを毎月200通まで無料で送れる</li>
+          </ul>
+
+          <h3>注意点</h3>
+          <ul>
+            <li>職種ごとの料金は公式サイトに載っておらず、料金表の取り寄せが必要</li>
+            <li>医療・介護の求人が中心のサイトのため、障害福祉の仕事の魅力は求人の中で具体的に書く必要がある</li>
+          </ul>
+
+          <div class="cw-btn-row">
+            <a href="https://employer.job-medley.com/services/job-medley" class="btn btn--outline" target="_blank" rel="noopener noreferrer">ジョブメドレーの事業者向けページを見る ↗</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 4．費用を詳しく比較 ===== -->
+  <section class="cw-section cw-section--tight" id="detail-compare">
+    <div class="container">
+      <div class="cw-wrap-wide">
+        <div class="cwb-chapter">
+          <h2>4．費用を詳しく比較（1名採用したらいくら？）</h2>
+          <p class="cwb-chapter-sub">費用の「かかり方」の違いを、同じ条件で並べる</p>
+        </div>
+        <p class="cw-section-lead">例として、<strong>介護福祉士の資格をもつ生活支援員を、常勤で1名採用する</strong>場合を考えます。金額は、公式に確認できたものだけを載せています。</p>
+
+        <p class="cw-matrix-hint">← 左右にスライドして比較できます →</p>
+        <div class="cw-matrix-wrap">
+          <table class="cw-matrix-table">
+            <thead>
+              <tr>
+                <th scope="col">出し先</th>
+                <th scope="col">生活支援員（常勤）1名の費用</th>
+                <th scope="col">採用できなかったとき</th>
+                <th scope="col">早く辞めたとき</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">ハローワーク</th>
+                <td class="cw-matrix-text">0円</td>
+                <td class="cw-matrix-text">0円</td>
+                <td class="cw-matrix-text">費用はかかっていない</td>
+              </tr>
+              <tr>
+                <th scope="row">福祉人材センター</th>
+                <td class="cw-matrix-text">0円</td>
+                <td class="cw-matrix-text">0円</td>
+                <td class="cw-matrix-text">費用はかかっていない</td>
+              </tr>
+              <tr>
+                <th scope="row">Indeed（無料掲載のみ）</th>
+                <td class="cw-matrix-text">0円</td>
+                <td class="cw-matrix-text">0円</td>
+                <td class="cw-matrix-text">費用はかかっていない</td>
+              </tr>
+              <tr>
+                <th scope="row">Indeed（スポンサー求人）</th>
+                <td class="cw-matrix-text">クリック数×クリック単価（予算の範囲内）</td>
+                <td class="cw-matrix-text">クリックの分はかかる</td>
+                <td class="cw-matrix-text">返金の仕組みなし（採用に対する費用ではないため）</td>
+              </tr>
+              <tr>
+                <th scope="row">engage（無料の範囲）</th>
+                <td class="cw-matrix-text">0円</td>
+                <td class="cw-matrix-text">0円</td>
+                <td class="cw-matrix-text">費用はかかっていない</td>
+              </tr>
+              <tr>
+                <th scope="row">ウェルミージョブ</th>
+                <td class="cw-matrix-text">352,000円（税別32万円）</td>
+                <td class="cw-matrix-text">0円</td>
+                <td class="cw-matrix-text">30日以内なら50〜100％返金</td>
+              </tr>
+              <tr>
+                <th scope="row">ジョブメドレー</th>
+                <td class="cw-matrix-text">72,000円～（職種別の金額は料金表で確認）</td>
+                <td class="cw-matrix-text">0円</td>
+                <td class="cw-matrix-text">30日以内なら50〜90％返金</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 class="cw-subhead">数字から読み取れること</h3>
+        <ul>
+          <li><strong>無料の出し先は3つ以上あります</strong>。まずは無料の出し先に求人を出し、応募の集まり方を見てから、有料のサービスを足すと、費用を抑えやすくなります。</li>
+          <li><strong>成功報酬型は「採用できたら払う」ので、損はしにくい</strong>一方、資格のある常勤職では1名あたり30万円を超えることがあります。年間で何名採用する予定かを考えて、予算を決めましょう。</li>
+          <li><strong>クリック課金型は、採用できなくても費用がかかります</strong>。その代わり、予算の上限を自分で決められます。少額から始め、応募1件あたりにいくらかかったかを記録すると、続けるかどうかを判断しやすくなります。</li>
+        </ul>
+        <p>なお、ウェルミージョブの媒体資料では、人材紹介会社の手数料は「年収の20〜30％」と説明されています。人材紹介会社の比較は、別の記事で取り上げる予定です。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 5．障害福祉の求人で伝えたいこと ===== -->
+  <section class="cw-section" id="how-to-choose">
+    <div class="container">
+      <div class="cw-wrap-wide">
+        <div class="cwb-chapter">
+          <h2>5．障害福祉の求人で伝えたい5つのこと</h2>
+          <p class="cwb-chapter-sub">どこに出しても、応募が集まる求人の中身は同じ</p>
+        </div>
+      </div>
+      <div class="cw-wrap-wide">
+        <p class="cw-section-lead">障害福祉の仕事は、事業の種類によって1日の流れも、求められる経験も大きく違います。求職者が「自分にできそうか」を判断できるよう、次の5つを求人に書いておきましょう。</p>
+
+        <div class="cw-guide-grid">
+          <div class="cw-guide-card">
+            <h3>1．職種名と、事業の種類</h3>
+            <p>「スタッフ募集」ではなく、生活支援員・世話人・児童指導員など、正しい職種名で書きます。あわせて、就労継続支援B型・グループホーム・放課後等デイサービスなど、事業の種類も書くと、仕事の中身が伝わります。</p>
+            <p>事業の種類は「<a href="../blog/shogai-fukushi-service-list/">障害福祉サービスの種類一覧</a>」で整理しています。</p>
+          </div>
+          <div class="cw-guide-card">
+            <h3>2．1日の流れと、支援の内容</h3>
+            <p>作業の支援、送迎、入浴や食事の支援、記録の作成など、実際に行う仕事を具体的に書きます。未経験の方は「何をするのか分からない」ことが応募をためらう一番の理由になりがちです。</p>
+          </div>
+          <div class="cw-guide-card">
+            <h3>3．勤務の時間と、夜勤・宿直の有無</h3>
+            <p>グループホームの夜勤・宿直、日中の事業所の送迎の時間など、勤務の形は事業の種類で違います。求人票では、業務内容・賃金・労働時間などの労働条件をはっきり示すことが求められます（職業安定法）。</p>
+          </div>
+          <div class="cw-guide-card">
+            <h3>4．資格・経験の条件と、入職後の研修</h3>
+            <p>無資格・未経験でも応募できるか、資格の取得を支援するかを書きます。サービス管理責任者・児童発達支援管理責任者は、実務経験と研修の修了が必要な職種です。</p>
+            <p>要件は「<a href="../blog/sabikan-jihatsukan/">サビ管・児発管とは</a>」で解説しています。</p>
+          </div>
+          <div class="cw-guide-card">
+            <h3>5．事業所の雰囲気（写真・職員の声）</h3>
+            <p>求人サイトの限られた欄だけでは、事業所の雰囲気は伝わりにくいものです。自社のホームページに採用ページを用意し、求人からリンクすると、応募前の不安を減らせます。利用者さんが写る写真は、必ず同意を得てから使いましょう。</p>
+            <p>採用ページの作り方は「<a href="../blog/recruit-website/">採用につながるホームページ</a>」で解説しています。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 6．まとめ ===== -->
+  <section class="cw-section cw-section--tight" id="summary">
+    <div class="container">
+      <div class="cw-wrap-wide">
+        <div class="cwb-chapter">
+          <h2>6．まとめ｜無料の窓口を土台に、職種ごとに足す</h2>
+        </div>
+      </div>
+      <div class="cw-wrap">
+        <p>障害福祉事業所の求人は、<strong>無料で出せる窓口が複数ある</strong>ことが大きな特徴です。まずは無料の出し先に求人を出し、応募が足りない職種や、急いで採用したい職種だけ、有料のサービスを足すと、費用を抑えながら採用の機会を広げられます。</p>
+        <ul>
+          <li>費用をかけずに広く知らせたい → ハローワーク・福祉人材センター・engage（いずれも0円）</li>
+          <li>予算を決めて表示を増やしたい → Indeed のスポンサー求人（クリック課金）</li>
+          <li>採用できたときだけ払いたい → ウェルミージョブ（66,000円～）・ジョブメドレー（72,000円～）</li>
+        </ul>
+        <p>有料のサービスを使うときは、<strong>職種ごとの料金、費用が発生する条件、早く辞めた場合の返金</strong>を、申し込む前に書面で確認しましょう。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 7．よくある質問 ===== -->
+  <section class="cw-section cw-section--tight" id="faq">
+    <div class="container">
+      <div class="cw-wrap">
+        <h2 class="cw-faq-title">7．よくある質問</h2>
+        <details class="cw-faq-item">
+          <summary>無料の求人の出し先だけで、採用はできますか？</summary>
+          <div class="cw-faq-a">
+            <p>できる場合もあります。ハローワーク・福祉人材センター・engageは、いずれも無料で求人を出せます。応募が集まらない場合は、求人の中身（職種名・仕事内容・勤務の条件・写真）を見直したうえで、有料のサービスを足すかどうかを考えるのがおすすめです。</p>
+          </div>
+        </details>
+        <details class="cw-faq-item">
+          <summary>成功報酬型で採用した人が、すぐに辞めてしまったら？</summary>
+          <div class="cw-faq-a">
+            <p>今回確認した2つには返金の決まりがあります。ウェルミージョブは入職から3日以内100％・4〜14日70％・15〜30日50％、ジョブメドレーは3日以内90％・4〜14日70％・15〜30日50％です（いずれも公式の資料・ページによる）。細かな条件は、申し込み前に確認しましょう。</p>
+          </div>
+        </details>
+        <details class="cw-faq-item">
+          <summary>同じ求人を、複数の出し先に出してもよいですか？</summary>
+          <div class="cw-faq-a">
+            <p>出せます。ただし、出し先ごとに内容がずれないよう、元になる求人の文章を1つ用意しておくと管理が楽です。採用が決まったら、すべての出し先で募集を止めるのを忘れないようにしましょう。成功報酬型では、どの出し先からの応募で採用したかが費用に関わります。</p>
+          </div>
+        </details>
+        <details class="cw-faq-item">
+          <summary>求人サイトがあれば、自社のホームページの採用ページはいりませんか？</summary>
+          <div class="cw-faq-a">
+            <p>求人を見た人が、応募の前に事業所のホームページを確認することもあります。そのときに職員の声や1日の流れが載っていると、応募の後押しになります。詳しくは「<a href="../blog/recruit-website/">採用につながるホームページ</a>」をご覧ください。</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 本記事の比較について（開示） ===== -->
+  <section class="cw-disclosure">
+    <div class="container">
+      <div class="cw-wrap">
+        <h2>本記事の比較について</h2>
+        <div class="cw-disclosure-box">
+          <p>本記事は、各サービスの公式サイトと公的機関のページで公開されている情報をもとに、求人の費用と仕組みを比較しています。確認日は2026年12月7日です。</p>
+          <p>金額は税込相当に統一し、税別表示のものは10％を加えた額で計算しています。掲載順は、採用1名・掲載にかかる費用の安い順で、同じ0円の場合は公的な窓口を先にしています。</p>
+          <p>当サイトは、ホームページ制作会社の福祉ITパートナーの関連会社が運営しています。同社は求人サイト・職業紹介のサービスを提供していないため、本記事には掲載していません。掲載した各サービスから、広告費・紹介料は受け取っていません。</p>
+          <p>掲載したのは、障害福祉事業所がよく使う求人の出し先の一部で、すべてを網羅したものではありません。料金やサービス内容は変更される場合があります。最新の情報は、各サービスの公式サイトで直接ご確認ください。</p>
+          <p>主な出典：<a href="https://www.mhlw.go.jp/stf/newpage_28848.html" target="_blank" rel="noopener noreferrer">厚生労働省（ハローワークのサービスは無料）</a>／<a href="https://www.hellowork.mhlw.go.jp/enterprise/ent_service.html" target="_blank" rel="noopener noreferrer">ハローワークインターネットサービス（事業主の方へ）</a>／<a href="https://www.mhlw.go.jp/content/12000000/000598867.pdf" target="_blank" rel="noopener noreferrer">厚生労働省（福祉人材センターの案内）</a>／<a href="https://www.pref.ibaraki.jp/hokenfukushi/chofuku/jigyo/kaigo/documents/fukusijinzaisenta-.pdf" target="_blank" rel="noopener noreferrer">茨城県（福祉人材センターの案内）</a>／<a href="https://jp.indeed.com/hire/c/info/indeeds-pricing-model" target="_blank" rel="noopener noreferrer">Indeed 料金の仕組み</a>／<a href="https://en-gage.net/company/page" target="_blank" rel="noopener noreferrer">engage</a>／<a href="https://www.business.kaigojob.com/wp-content/uploads/2025/07/wellmejob_mediaguide.pdf" target="_blank" rel="noopener noreferrer">ウェルミージョブ 媒体資料</a>／<a href="https://employer.job-medley.com/services/job-medley" target="_blank" rel="noopener noreferrer">ジョブメドレー 事業者向けページ</a>／<a href="https://job-medley.com/tips/?p=38968" target="_blank" rel="noopener noreferrer">ジョブメドレー（職種の一覧）</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+
+
+
+<footer class="site-footer">
+<div class="container">
+<p class="site-footer__sitename">福祉ホームページ制作比較ガイド</p>
+<nav class="site-footer__nav" aria-label="フッターナビゲーション">
+<ul>
+<li><a href="../">トップページ</a></li>
+<li><a href="../#comparisons">比較記事一覧</a></li>
+<li><a href="../blog/">お役立ち記事</a></li>
+<li><a href="../#criteria">比較基準</a></li>
+<li><a href="../about/">運営者情報・編集方針</a></li>
+</ul>
+</nav>
+<p class="site-footer__disclaimer">掲載情報は作成時点の公式情報をもとにしています。契約前に各社公式サイトで最新情報をご確認ください。</p>
+<p class="site-footer__disclosure">当サイトは、掲載企業の一社である福祉ITパートナーの関連会社が運営しています。</p>
+<p class="site-footer__copyright">&copy; 福祉ホームページ制作比較ガイド</p>
+</div>
+</footer>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

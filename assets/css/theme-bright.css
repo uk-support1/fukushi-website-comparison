@@ -1,0 +1,228 @@
+/* UTF-8 */
+/* ==========================================================================
+   明るく華やかなテーマ（採用・集客・情報発信の比較記事）
+   使い方：<body class="cw-page cw-theme-bright"> と、comparison.css の後に読み込む。
+   ヘッダー・フッターはサイト共通の色のまま、本文（main）だけ色を差し替える。
+   ========================================================================== */
+.cw-theme-bright main {
+  --color-green: #b4235a;
+  --color-green-dark: #8e1846;
+  --color-green-light: #ffeaf1;
+  --color-blue: #d9480f;
+  --color-blue-light: #fff0e3;
+  --color-border: #f5dbe3;
+  --color-bg-soft: #fff7f2;
+  --cwb-grad: linear-gradient(120deg, #ff6f91 0%, #ff9671 45%, #ffc75f 100%);
+  --cwb-grad-soft: linear-gradient(120deg, #fff0f4 0%, #fff4ea 50%, #fffbe8 100%);
+}
+
+/* ---- ページ上部 ---- */
+.cwb-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 56px 0 48px;
+  background: var(--cwb-grad);
+  color: #fff;
+}
+
+.cwb-hero::before,
+.cwb-hero::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.18);
+  pointer-events: none;
+}
+
+.cwb-hero::before {
+  width: 420px;
+  height: 420px;
+  right: -120px;
+  top: -160px;
+}
+
+.cwb-hero::after {
+  width: 260px;
+  height: 260px;
+  left: -90px;
+  bottom: -140px;
+}
+
+.cwb-hero-inner {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: 32px;
+  align-items: center;
+}
+
+.cwb-hero-tag {
+  display: inline-block;
+  margin: 0 0 14px;
+  padding: 4px 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.95);
+  color: #b4235a;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.cwb-hero h1 {
+  margin: 0 0 12px;
+  font-size: clamp(1.45rem, 1rem + 2vw, 2.3rem);
+  line-height: 1.45;
+  color: #fff;
+  text-shadow: 0 2px 10px rgba(150, 30, 60, 0.25);
+}
+
+.cwb-hero-lead {
+  margin: 0 0 8px;
+  font-weight: 700;
+  font-size: 1.02rem;
+}
+
+.cwb-hero-note {
+  margin: 0 0 22px;
+  font-size: 0.82rem;
+  opacity: 0.95;
+}
+
+.cwb-hero .btn {
+  background: #fff;
+  color: #b4235a;
+  font-weight: 800;
+  box-shadow: 0 6px 18px rgba(150, 30, 60, 0.25);
+}
+
+.cwb-hero .btn:hover {
+  background: #fff6f8;
+}
+
+.cwb-hero-visual img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(150, 30, 60, 0.25);
+}
+
+/* 画像が届くまでの、数字で見せる飾りカード */
+.cwb-hero-stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cwb-hero-stats li {
+  padding: 16px 14px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.92);
+  color: #5a2a3a;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  box-shadow: 0 6px 16px rgba(150, 30, 60, 0.15);
+}
+
+.cwb-hero-stats strong {
+  display: block;
+  color: #b4235a;
+  font-size: 1.35rem;
+  line-height: 1.3;
+}
+
+/* ---- 章の見出し（画像なし版） ---- */
+.cwb-chapter {
+  position: relative;
+  overflow: hidden;
+  margin: 0 0 24px;
+  padding: 26px 28px;
+  border-radius: 20px;
+  background: var(--cwb-grad);
+}
+
+.cwb-chapter::after {
+  content: "";
+  position: absolute;
+  right: -40px;
+  top: -60px;
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.cwb-chapter h2 {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  color: #fff;
+  font-size: clamp(1.15rem, 0.9rem + 0.9vw, 1.5rem);
+  line-height: 1.4;
+  text-shadow: 0 2px 8px rgba(150, 30, 60, 0.25);
+}
+
+.cwb-chapter .cwb-chapter-sub {
+  position: relative;
+  z-index: 1;
+  margin: 6px 0 0;
+  color: #fff;
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+
+/* ---- 本文の部品の色づけ ---- */
+.cw-theme-bright .cw-purpose-card {
+  border-top: 5px solid #ff9671;
+  border-radius: 16px;
+}
+
+.cw-theme-bright .cw-purpose-card:nth-child(3n+2) {
+  border-top-color: #ff6f91;
+}
+
+.cw-theme-bright .cw-purpose-card:nth-child(3n) {
+  border-top-color: #ffc75f;
+}
+
+.cw-theme-bright .cw-company {
+  border-radius: 20px;
+  border-top: 6px solid transparent;
+  border-image: var(--cwb-grad) 1;
+  border-image-slice: 1 0 0 0;
+}
+
+.cw-theme-bright .cw-company-type {
+  background: var(--cwb-grad-soft);
+}
+
+.cw-theme-bright .cw-guide-card {
+  border-left-color: #ff9671;
+}
+
+.cw-theme-bright .cw-toc-box {
+  background: var(--cwb-grad-soft);
+}
+
+.cw-theme-bright .btn--primary {
+  background: var(--cwb-grad);
+}
+
+@media (max-width: 860px) {
+  .cwb-hero {
+    padding: 36px 0 32px;
+  }
+
+  .cwb-hero-inner {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .cwb-chapter {
+    padding: 20px 18px;
+  }
+}
