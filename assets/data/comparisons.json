@@ -129,5 +129,19 @@
       "sub": "料金と、料金に含まれる範囲"
     },
     "blogCta": false
+  },
+  {
+    "slug": "kyujin-site",
+    "file": "comparisons/kyujin-site-comparison.html",
+    "title": "障害福祉事業所の求人サイト・求人の出し先比較",
+    "cardTitle": "求人サイト・求人の出し先",
+    "desc": "ハローワーク・福祉人材センター・Indeed・engage・ウェルミージョブ・ジョブメドレーを、採用1名あたりの費用と、費用が発生するタイミングで比較。",
+    "companies": 6,
+    "infoDate": "2026年12月時点",
+    "cover": {
+      "catch": "職員採用／求人の出し先比較",
+      "sub": "採用1名あたりの費用と仕組み"
+    },
+    "blogCta": false
   }
 ]
