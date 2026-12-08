@@ -143,5 +143,19 @@
       "sub": "採用1名あたりの費用と仕組み"
     },
     "blogCta": false
+  },
+  {
+    "slug": "shukyaku-keisaisaki",
+    "file": "comparisons/shukyaku-keisaisaki-comparison.html",
+    "title": "障害福祉事業所の利用者集客｜掲載先・方法の比較",
+    "cardTitle": "利用者集客の掲載先",
+    "desc": "情報公表システム・Googleビジネスプロフィール・関係機関への周知・自社ホームページ・LITALICO発達ナビ・LITALICO仕事ナビを、費用と届く相手で比較。",
+    "companies": 6,
+    "infoDate": "2026年12月時点",
+    "cover": {
+      "catch": "利用者集客／掲載先・方法の比較",
+      "sub": "費用と、誰に届くか"
+    },
+    "blogCta": false
   }
 ]
