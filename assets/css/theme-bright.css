@@ -226,3 +226,34 @@
     padding: 20px 18px;
   }
 }
+
+/* ---- 画像つきの部品 ---- */
+.cwb-hero-stats--row {
+  position: relative;
+  z-index: 1;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin-top: 28px;
+}
+
+.cwb-chapter-banner {
+  margin: 0 0 24px;
+  border-radius: 20px;
+  background: #fdf8f1;
+  border: 3px solid #ffd6c4;
+}
+
+.cwb-chapter-banner .cw-banner-scrim {
+  background: linear-gradient(90deg, rgba(253, 248, 241, 0.96) 0%, rgba(253, 248, 241, 0.7) 40%, rgba(253, 248, 241, 0) 62%);
+}
+
+@media (max-width: 860px) {
+  .cwb-hero-stats--row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-top: 20px;
+  }
+
+  .cwb-hero-visual img {
+    max-width: 420px;
+    margin: 0 auto;
+  }
+}
