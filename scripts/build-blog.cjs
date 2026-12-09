@@ -476,7 +476,7 @@ function compareCard(c) {
   return `<a class="card article-card article-card--visual" data-category="${c.slug}" href="${c.file}">
 <span class="article-card__thumb"><img src="assets/images/comparisons/${c.slug}/card-sm.jpg" alt="" width="600" height="315" loading="lazy" decoding="async"></span>
 <span class="article-card__body">
-<span class="article-card__chips"><span class="article-card__chip">${c.companies}社を比較</span><span class="article-card__chip article-card__chip--sub">${esc(c.infoDate)}の公式情報</span></span>
+<span class="article-card__chips"><span class="article-card__chip">${esc(c.countLabel || `${c.companies}社を比較`)}</span><span class="article-card__chip article-card__chip--sub">${esc(c.infoDate)}の公式情報</span></span>
 <h3 class="article-card__title">${esc(c.cardTitle)}</h3>
 <p class="article-card__desc">${esc(c.desc)}</p>
 <span class="article-card__link">比較を見る<span aria-hidden="true"> →</span></span>

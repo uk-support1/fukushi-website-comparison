@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Admin analytics exclusion: must run before gtag.js (?analytics=off / ?analytics=on) -->
+<script>
+(function(){
+  var ID='G-KNYX0KWWLY',K='ga_exclude',m=null,err=false,note=null;
+  function hasCk(){try{return /(?:^|;\s*)ga_exclude=1(?:;|$)/.test(document.cookie)}catch(e){return false}}
+  function hasLs(){try{return localStorage.getItem(K)==='1'}catch(e){return false}}
+  function isOn(){return hasCk()||hasLs()}
+  function put(v){
+    try{document.cookie=K+'='+(v?'1':'')+'; Path=/; SameSite=Lax; Max-Age='+(v?34560000:0)+(location.protocol==='https:'?'; Secure':'')}catch(e){}
+    try{if(v)localStorage.setItem(K,'1');else localStorage.removeItem(K)}catch(e){}
+  }
+  var q=location.search;
+  if(q.length>1){
+    var parts=q.slice(1).split('&'),keep=[];
+    for(var i=0;i<parts.length;i++){
+      var kv=parts[i].split('='),key=kv[0];
+      try{key=decodeURIComponent(key)}catch(e){}
+      var val=kv.slice(1).join('=');
+      if(key==='analytics'&&(val==='off'||val==='on'))m=val;else keep.push(parts[i]);
+    }
+    if(m){
+      put(m==='off');
+      err=m==='off'?!isOn():isOn();
+      note=err?'設定を保存できませんでした。ブラウザのCookie設定をご確認ください':m==='off'?'このブラウザはアクセス解析から除外されました':'アクセス解析の除外設定を解除しました';
+      try{history.replaceState(history.state,'',location.pathname+(keep.length?'?'+keep.join('&'):'')+location.hash)}catch(e){}
+    }
+  }
+  if(isOn()){window['ga-disable-'+ID]=true;if(!m)put(true)}
+  else if(m==='off'){window['ga-disable-'+ID]=true}
+  if(note){
+    var show=function(){
+      var d=document.createElement('div');
+      d.setAttribute('role','status');
+      d.textContent=note;
+      d.style.cssText='position:fixed;left:50%;bottom:20px;transform:translateX(-50%);max-width:calc(100% - 32px);padding:10px 16px;border-radius:6px;color:#fff;font:13px/1.6 sans-serif;z-index:2147483647;pointer-events:none;box-shadow:0 2px 8px rgba(0,0,0,.25);background:'+(err?'#b3401f':'#1e493c');
+      document.body.appendChild(d);
+      setTimeout(function(){if(d.parentNode)d.parentNode.removeChild(d)},4000);
+    };
+    if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',show);else show();
+  }
+})();
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KNYX0KWWLY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-KNYX0KWWLY');
+</script>
+
+<title>障害支援区分とは？区分1〜6の目安・認定調査80項目・判定の流れと有効期間｜福祉ホームページ制作比較ガイド</title>
+<meta name="description" content="障害福祉サービスの介護給付を利用するときに必要な障害支援区分について、区分1〜6の意味、80項目の認定調査の内容、一次判定・二次判定の流れ、有効期間、区分によって利用できるサービスの違い、調査を受けるときのポイントを解説します。">
+<link rel="canonical" href="https://fukushi-hp-hikaku.com/blog/shogai-shien-kubun/">
+
+<meta property="og:site_name" content="福祉ホームページ制作比較ガイド">
+<meta property="og:type" content="article">
+<meta property="og:title" content="障害支援区分とは？区分1〜6の目安・認定調査80項目・判定の流れと有効期間｜福祉ホームページ制作比較ガイド">
+<meta property="og:description" content="障害福祉サービスの介護給付を利用するときに必要な障害支援区分について、区分1〜6の意味、80項目の認定調査の内容、一次判定・二次判定の流れ、有効期間、区分によって利用できるサービスの違い、調査を受けるときのポイントを解説します。">
+<meta property="og:url" content="https://fukushi-hp-hikaku.com/blog/shogai-shien-kubun/">
+<meta property="og:image" content="https://fukushi-hp-hikaku.com/assets/images/blog/shogai-shien-kubun.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-12-09">
+<meta property="article:modified_time" content="2026-12-09">
+<meta property="article:section" content="福祉の基礎知識">
+<link rel="icon" href="../../favicon.ico?v=3" sizes="any">
+<link rel="icon" type="image/png" sizes="16x16" href="../../favicon-v3-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../../favicon-v3-32x32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="../../favicon-v3-48x48.png">
+<link rel="apple-touch-icon" href="../../apple-touch-icon-v3.png">
+<link rel="icon" type="image/png" sizes="192x192" href="https://fukushi-hp-hikaku.com/favicon-v3-192x192.png">
+<link rel="manifest" href="../../site.webmanifest">
+<meta name="theme-color" content="#1e493c">
+
+<link rel="stylesheet" href="../../assets/css/base.css">
+<link rel="stylesheet" href="../../assets/css/blog.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "障害支援区分とは？区分1〜6の目安・認定調査80項目・判定の流れと有効期間",
+  "description": "障害福祉サービスの介護給付を利用するときに必要な障害支援区分について、区分1〜6の意味、80項目の認定調査の内容、一次判定・二次判定の流れ、有効期間、区分によって利用できるサービスの違い、調査を受けるときのポイントを解説します。",
+  "mainEntityOfPage": "https://fukushi-hp-hikaku.com/blog/shogai-shien-kubun/",
+  "url": "https://fukushi-hp-hikaku.com/blog/shogai-shien-kubun/",
+  "datePublished": "2026-12-09",
+  "dateModified": "2026-12-09",
+  "articleSection": "福祉の基礎知識",
+  "inLanguage": "ja",
+  "author": {
+    "@type": "Organization",
+    "name": "福祉ホームページ制作比較ガイド編集部",
+    "url": "https://fukushi-hp-hikaku.com/about/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "福祉ホームページ制作比較ガイド",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://fukushi-hp-hikaku.com/favicon-v3-512x512.png"
+    }
+  },
+  "image": "https://fukushi-hp-hikaku.com/assets/images/blog/shogai-shien-kubun.jpg"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ホーム",
+      "item": "https://fukushi-hp-hikaku.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "お役立ち記事",
+      "item": "https://fukushi-hp-hikaku.com/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "福祉の基礎知識",
+      "item": "https://fukushi-hp-hikaku.com/blog/category/fukushi-kiso/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "障害支援区分とは？区分1〜6の目安・認定調査80項目・判定の流れと有効期間",
+      "item": "https://fukushi-hp-hikaku.com/blog/shogai-shien-kubun/"
+    }
+  ]
+}
+</script>
+</head>
+<body class="blog-page">
+
+<header class="site-header">
+<div class="container site-header__inner">
+<a class="site-header__logo" href="../../">
+<span class="site-header__logo-icon"><img src="../../assets/images/brand/logo.png" alt=""></span>
+<span class="site-header__logo-text">福祉ホームページ制作比較ガイド</span>
+</a>
+
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="global-nav" aria-label="メニューを開閉">
+<span class="nav-toggle__bar"></span>
+<span class="nav-toggle__bar"></span>
+<span class="nav-toggle__bar"></span>
+</button>
+
+<nav class="global-nav" id="global-nav">
+<ul class="global-nav__list">
+<li class="global-nav__item"><a class="global-nav__link" href="../../#comparisons">比較記事</a></li>
+<li class="global-nav__item"><a class="global-nav__link" href="../../blog/">お役立ち記事</a></li>
+<li class="global-nav__item"><a class="global-nav__link" href="../../#criteria">比較基準</a></li>
+<li class="global-nav__item"><a class="global-nav__link" href="../../about/">運営者情報</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<main>
+<div class="container blog-container">
+<nav class="blog-breadcrumb" aria-label="パンくずリスト"><ol><li><a href="../../">ホーム</a></li><li><a href="../../blog/">お役立ち記事</a></li><li><a href="../../blog/category/fukushi-kiso/">福祉の基礎知識</a></li><li aria-current="page">障害支援区分とは？区分1〜6の目安・認定調査80項目・判定の流れと有効期間</li></ol></nav>
+<article class="blog-article">
+<header class="blog-article__head">
+<a class="blog-cat blog-cat--fukushi-kiso" href="../../blog/category/fukushi-kiso/">福祉の基礎知識</a>
+<h1 class="blog-article__title">障害支援区分とは？区分1〜6の目安・認定調査80項目・判定の流れと有効期間</h1>
+<p class="blog-article__meta">
+<span>公開日 <time datetime="2026-12-09">2026年12月9日</time></span>
+
+<span>読了目安 約4分</span>
+<span>執筆・編集 <a href="../../about/">福祉ホームページ制作比較ガイド編集部</a></span>
+</p>
+<figure class="blog-article__cover"><img src="../../assets/images/blog/shogai-shien-kubun.jpg" alt="" width="1200" height="630" fetchpriority="high"></figure>
+<p class="blog-article__lead">障害支援区分は、障害のある方に必要な支援の度合いを6段階で示すものです。生活介護や重度訪問介護、施設入所支援など、利用できるサービスや支給量に関わる大切な指標です。</p>
+</header>
+<div class="blog-summary"><p class="blog-summary__title">この記事でわかること</p><ul><li>障害支援区分の意味と、区分1〜6の考え方</li><li>認定調査80項目の内容</li><li>一次判定・二次判定から認定までの流れ</li><li>区分によって利用できるサービスと、調査を受けるときのポイント</li></ul></div>
+<nav class="blog-toc" aria-label="目次"><p class="blog-toc__title">目次</p><ol><li><a href="#sec-1">障害支援区分とは</a></li><li><a href="#sec-2">区分によって利用できるサービスの例</a></li><li><a href="#sec-3">認定調査80項目の内容</a></li><li><a href="#sec-4">判定から認定までの流れ</a></li><li><a href="#sec-5">有効期間</a></li><li><a href="#sec-6">認定調査を受けるときのポイント</a></li><li><a href="#sec-7">まとめ</a></li></ol></nav>
+<div class="blog-body">
+<h2 id="sec-1">障害支援区分とは</h2>
+<p>障害支援区分は、障害の特性や心身の状態に応じて、<strong>必要とされる標準的な支援の度合い</strong>を総合的に示すものです。障害者総合支援法にもとづき、市町村が認定します。</p>
+<p>区分は「非該当」と「区分1〜区分6」に分かれ、数字が大きいほど必要な支援の度合いが高いことを示します。2014年4月に、それまでの「障害程度区分」から現在の「障害支援区分」に改められ、知的障害や精神障害、発達障害の特性がより反映されるようになりました。</p>
+<div class="blog-box blog-box--point"><p class="blog-box__title">区分の説明は、ホームページで先に伝えると相談につながります</p><p>「区分がわからない」と迷う人は多く、ホームページの案内が相談のきっかけになります。そうした案内を載せやすい制作会社は、<a href="../../comparisons/welfare-comparison.html">福祉事業所向けの比較記事</a>で探せます。</p>
+<ul class="blog-list"><li><strong><a href="../../comparisons/welfare-comparison.html">福祉事業所向けホームページ制作会社比較を見る ›</a></strong></li></ul></div>
+<h2 id="sec-2">区分によって利用できるサービスの例</h2>
+<p>障害支援区分は、主に介護給付のサービスを利用するときに必要です。サービスによって、対象となる区分が決まっています。</p>
+<div class="blog-table-wrap"><table class="blog-table"><thead><tr><th scope="col">サービス</th><th scope="col">対象となる区分の例</th></tr></thead><tbody><tr><th scope="row">居宅介護、短期入所</th><td>区分1以上</td></tr><tr><th scope="row">生活介護（通所）</th><td>区分3以上（50歳以上は区分2以上）</td></tr><tr><th scope="row">行動援護</th><td>区分3以上＋行動関連項目の条件</td></tr><tr><th scope="row">施設入所支援</th><td>区分4以上（50歳以上は区分3以上）</td></tr><tr><th scope="row">重度訪問介護</th><td>区分4以上＋状態の条件</td></tr><tr><th scope="row">療養介護</th><td>区分5以上または区分6（疾患・状態による）</td></tr><tr><th scope="row">重度障害者等包括支援</th><td>区分6＋状態の条件</td></tr></tbody></table></div>
+<p>区分は、利用できるサービスの種類だけでなく、事業所が受け取る報酬の単価や、1か月に利用できるサービスの量（支給量）の目安にも関わります。</p>
+<h2 id="sec-3">認定調査80項目の内容</h2>
+<p>障害支援区分の判定は、市町村の認定調査員などが本人と面談して行う<strong>80項目の認定調査</strong>から始まります。</p>
+<div class="blog-table-wrap"><table class="blog-table"><thead><tr><th scope="col">分野</th><th scope="col">項目数</th><th scope="col">主な内容</th></tr></thead><tbody><tr><th scope="row">移動や動作等に関連する項目</th><td>12項目</td><td>寝返り、起き上がり、立ち上がり、歩行、移乗など</td></tr><tr><th scope="row">身の回りの世話や日常生活等に関連する項目</th><td>16項目</td><td>食事、入浴、排せつ、薬の管理、金銭の管理、調理、買い物など</td></tr><tr><th scope="row">意思疎通等に関連する項目</th><td>6項目</td><td>視力、聴力、コミュニケーション、説明の理解など</td></tr><tr><th scope="row">行動障害に関連する項目</th><td>34項目</td><td>被害的・拒否的、昼夜逆転、大声、こだわり、多動、自傷など</td></tr><tr><th scope="row">特別な医療に関連する項目</th><td>12項目</td><td>点滴、透析、たんの吸引、経管栄養など</td></tr></tbody></table></div>
+<p>このほか、調査票には、項目では表しきれない本人の状態を記載する「特記事項」があります。</p>
+<h2 id="sec-4">判定から認定までの流れ</h2>
+<ol class="blog-olist"><li><strong>申請</strong>：本人または家族が市町村に申請する</li><li><strong>認定調査</strong>：調査員が自宅などで本人・家族と面談し、80項目を調査する</li><li><strong>医師意見書</strong>：市町村が主治医に意見書の作成を依頼する</li><li><strong>一次判定</strong>：調査結果と医師意見書の一部の項目をもとに、コンピュータで判定する</li><li><strong>二次判定</strong>：市町村の審査会（医療・福祉の専門家で構成）が、一次判定の結果、特記事項、医師意見書をもとに審査・判定する</li><li><strong>認定・通知</strong>：市町村が区分を認定し、本人に通知する</li></ol>
+<h2 id="sec-5">有効期間</h2>
+<p>障害支援区分の有効期間は、原則として<strong>3年</strong>です。状態が変わりやすい場合などは、3か月〜3年の範囲で短く設定されることがあります。有効期間が終わる前に更新の申請が必要です。</p>
+<p>また、病気の進行や生活環境の変化などで状態が変わった場合は、有効期間の途中でも区分の変更を申請できます。</p>
+<h2 id="sec-6">認定調査を受けるときのポイント</h2>
+<p>認定調査は、本人の実際の生活の様子を正確に伝えることが大切です。</p>
+<ol class="blog-olist"><li><strong>「できる日」ではなく「普段の様子」を伝える</strong>：調査の日だけ調子がよい、緊張して普段と違う行動をとる、ということはよくあります</li><li><strong>困りごとのメモを用意する</strong>：夜間の様子、パニックの頻度、外出時の困りごとなど、家族や支援者が気づいていることを書き出しておく</li><li><strong>家族や支援者が同席する</strong>：本人だけでは伝えきれないことを補足してもらう</li><li><strong>主治医に生活の様子を伝えておく</strong>：医師意見書に日常生活の状況が反映されるよう、受診時に伝えておく</li></ol>
+<div class="blog-box blog-box--point"><p class="blog-box__title">行動障害は特に伝わりにくい</p><p>知的障害や精神障害、発達障害の方の行動上の困難は、短時間の面談では見えにくいことがあります。どのくらいの頻度で、どのような場面で、どの程度の支援が必要かを具体的に伝えましょう。</p></div>
+<h2 id="sec-7">まとめ</h2>
+<p>障害支援区分は、必要な支援の度合いを区分1〜6の6段階で示すもので、介護給付のサービスを利用するときに必要です。80項目の認定調査と医師意見書をもとに、コンピュータによる一次判定と審査会による二次判定を経て認定され、有効期間は原則3年です。</p>
+<p>調査では普段の生活の様子を具体的に伝えることが、本人に合った支援につながります。受給者証の申請の流れは「<a href="../../blog/jukyushasho/">障害福祉サービス受給者証の取り方</a>」で解説しています。</p>
+<div class="blog-box blog-box--info"><p class="blog-box__title">制度の説明を、わかりやすく載せられる依頼先を探すなら</p><p>難しい制度の説明は、文章作成を手伝ってくれる制作会社に頼むと進めやすくなります。文章や写真の相談に対応しているかは、<a href="../../comparisons/welfare-comparison.html">福祉事業所向けホームページ制作会社比較</a>の各社の特徴で確認できます。</p>
+<ul class="blog-list"><li><strong><a href="../../comparisons/welfare-comparison.html">福祉事業所向けホームページ制作会社比較を見る ›</a></strong></li></ul></div>
+</div>
+<section class="blog-faq" id="faq"><h2>よくある質問</h2><details class="blog-faq__item"><summary>認定された区分に納得できない場合はどうすればよいですか？</summary><div class="blog-faq__a"><p>都道府県に審査請求（不服申し立て）を行うことができます。また、状態が変化した場合は、有効期間の途中でも区分の変更を申請できます。まずは市町村の窓口や相談支援専門員に相談してください。</p></div></details><details class="blog-faq__item"><summary>障害支援区分と障害者手帳の等級は関係がありますか？</summary><div class="blog-faq__a"><p>直接の関係はありません。障害者手帳の等級は障害の程度を示すものですが、障害支援区分は日常生活でどの程度の支援が必要かを示すものです。手帳の等級が重くても区分が低い場合や、その逆の場合もあります。</p></div></details><details class="blog-faq__item"><summary>就労継続支援B型を使うのに区分は必要ですか？</summary><div class="blog-faq__a"><p>就労継続支援B型などの訓練等給付は、原則として障害支援区分の認定がなくても利用できます。ただし、グループホームで介護を受ける場合など、一部では区分の認定が必要になります。</p></div></details></section>
+<section class="blog-sources"><h2>参考資料・出典</h2><ul><li><a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/service/naiyou.html" target="_blank" rel="noopener">厚生労働省「障害福祉サービスについて」</a></li><li><a href="https://www.wam.go.jp/content/wamnet/sppub/syogai/handbook/service/c078-p02-02-Shogai-06.html" target="_blank" rel="noopener">WAM NET「障害福祉サービスの内容：生活介護」（区分による対象者の例）</a></li><li><a href="https://www.wam.go.jp/content/wamnet/sppub/syogai/handbook/service/c078-p02-02-Shogai-08.html" target="_blank" rel="noopener">WAM NET「障害福祉サービスの内容：重度訪問介護」（区分による対象者の例）</a></li></ul><p class="blog-sources__note">制度・料金・統計は改定される場合があります。最新の内容は各出典の公式情報でご確認ください。</p></section>
+<aside class="blog-cta"><p class="blog-cta__title">業種別にホームページ制作会社を比較する</p><p>料金・対応範囲・公開後のサポートを、公式情報をもとに整理しています。</p><ul><li><a href="../../comparisons/welfare-comparison.html">福祉事業所向けホームページ制作会社比較 ›</a></li><li><a href="../../comparisons/group-home-comparison.html">障害者グループホーム向けホームページ制作会社比較 ›</a></li><li><a href="../../comparisons/b-type-comparison.html">就労継続支援B型向けホームページ制作会社比較 ›</a></li><li><a href="../../comparisons/shuro-iko-comparison.html">就労移行支援向けホームページ制作会社比較 ›</a></li><li><a href="../../comparisons/houkago-day-comparison.html">放課後等デイサービス向けホームページ制作会社比較 ›</a></li><li><a href="../../comparisons/jihatsu-comparison.html">児童発達支援向けホームページ制作会社比較 ›</a></li><li><a href="../../comparisons/a-type-comparison.html">就労継続支援A型向けホームページ制作会社比較 ›</a></li><li><a href="../../comparisons/seikatsu-kaigo-comparison.html">生活介護向けホームページ制作会社比較 ›</a></li><li><a href="../../comparisons/soudan-shien-comparison.html">相談支援事業所向けホームページ制作会社比較 ›</a></li></ul></aside>
+</article>
+<section class="blog-related"><h2 class="blog-related__title">あわせて読みたい</h2><div class="blog-grid"><a class="blog-card blog-card--fukushi-kiso" href="../../blog/jukyushasho/">
+<span class="blog-card__thumb"><img src="../../assets/images/blog/jukyushasho-sm.jpg" alt="" width="600" height="315" loading="lazy" decoding="async"></span>
+<span class="blog-card__body">
+<span class="blog-cat blog-cat--fukushi-kiso">福祉の基礎知識</span>
+<h3 class="blog-card__title">障害福祉サービス受給者証の取り方｜申請から利用開始までの流れ・必要書類・期間の目安</h3>
+<p class="blog-card__desc">障害福祉サービスを利用するために必要な「受給者証」の取り方を解説。市町村への相談・申請、認定調査、障害支援区分の認定、サービス等利用計画案、支給決定、事業所との契約まで、利用開始までの流れと必要書類、期間の目安をまとめました。</p>
+<span class="blog-card__foot"><span class="blog-card__meta"><time datetime="2026-12-05">2026年12月5日</time>更新</span><span class="blog-card__more">記事を読む<span aria-hidden="true"> →</span></span></span>
+</span>
+</a>
+<a class="blog-card blog-card--fukushi-kiso" href="../../blog/homon-kei-service/">
+<span class="blog-card__thumb"><img src="../../assets/images/blog/homon-kei-service-sm.jpg" alt="" width="600" height="315" loading="lazy" decoding="async"></span>
+<span class="blog-card__body">
+<span class="blog-cat blog-cat--fukushi-kiso">福祉の基礎知識</span>
+<h3 class="blog-card__title">障害福祉の訪問系サービス5種類の違い｜居宅介護・重度訪問介護・同行援護・行動援護・重度障害者等包括支援</h3>
+<p class="blog-card__desc">障害のある方の自宅や外出先で支援を行う訪問系サービス5種類（居宅介護、重度訪問介護、同行援護、行動援護、重度障害者等包括支援）の違いを、対象者・支援内容・障害支援区分の条件で比較表にまとめて解説します。</p>
+<span class="blog-card__foot"><span class="blog-card__meta"><time datetime="2026-12-02">2026年12月2日</time>更新</span><span class="blog-card__more">記事を読む<span aria-hidden="true"> →</span></span></span>
+</span>
+</a>
+<a class="blog-card blog-card--fukushi-kiso" href="../../blog/seikatsu-kaigo/">
+<span class="blog-card__thumb"><img src="../../assets/images/blog/seikatsu-kaigo-sm.jpg" alt="" width="600" height="315" loading="lazy" decoding="async"></span>
+<span class="blog-card__body">
+<span class="blog-cat blog-cat--fukushi-kiso">福祉の基礎知識</span>
+<h3 class="blog-card__title">生活介護とは？対象者（障害支援区分）・支援内容・利用料と、2024年度改定の時間区分</h3>
+<p class="blog-card__desc">障害者総合支援法の生活介護について、対象となる障害支援区分（区分3以上、50歳以上は区分2以上）、日中の支援内容、利用料と実費、2024年度報酬改定で導入されたサービス提供時間ごとの基本報酬までわかりやすく解説します。</p>
+<span class="blog-card__foot"><span class="blog-card__meta"><time datetime="2026-11-10">2026年11月10日</time>更新</span><span class="blog-card__more">記事を読む<span aria-hidden="true"> →</span></span></span>
+</span>
+</a></div></section>
+</div>
+</main>
+
+<footer class="site-footer">
+<div class="container">
+<p class="site-footer__sitename">福祉ホームページ制作比較ガイド</p>
+<nav class="site-footer__nav" aria-label="フッターナビゲーション">
+<ul>
+<li><a href="../../">トップページ</a></li>
+<li><a href="../../#comparisons">比較記事一覧</a></li>
+<li><a href="../../blog/">お役立ち記事</a></li>
+<li><a href="../../blog/category/fukushi-kiso/">福祉の基礎知識</a></li>
+<li><a href="../../blog/category/security/">セキュリティ対策</a></li>
+<li><a href="../../blog/category/hp-seisaku/">ホームページ制作の基礎</a></li>
+<li><a href="../../blog/category/unei/">集客・採用・運用</a></li>
+<li><a href="../../about/">運営者情報・編集方針</a></li>
+</ul>
+</nav>
+<p class="site-footer__disclaimer">掲載情報は作成時点の公式情報をもとにしています。契約前に各社公式サイトで最新情報をご確認ください。</p>
+<p class="site-footer__disclosure">当サイトは、掲載企業の一社である福祉ITパートナーの関連会社が運営しています。</p>
+<p class="site-footer__copyright">&copy; 福祉ホームページ制作比較ガイド</p>
+</div>
+</footer>
+
+<script src="../../assets/js/main.js"></script>
+</body>
+</html>
