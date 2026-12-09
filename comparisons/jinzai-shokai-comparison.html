@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Admin analytics exclusion: must run before gtag.js (?analytics=off / ?analytics=on) -->
+<script>
+(function(){
+  var ID='G-KNYX0KWWLY',K='ga_exclude',m=null,err=false,note=null;
+  function hasCk(){try{return /(?:^|;\s*)ga_exclude=1(?:;|$)/.test(document.cookie)}catch(e){return false}}
+  function hasLs(){try{return localStorage.getItem(K)==='1'}catch(e){return false}}
+  function isOn(){return hasCk()||hasLs()}
+  function put(v){
+    try{document.cookie=K+'='+(v?'1':'')+'; Path=/; SameSite=Lax; Max-Age='+(v?34560000:0)+(location.protocol==='https:'?'; Secure':'')}catch(e){}
+    try{if(v)localStorage.setItem(K,'1');else localStorage.removeItem(K)}catch(e){}
+  }
+  var q=location.search;
+  if(q.length>1){
+    var parts=q.slice(1).split('&'),keep=[];
+    for(var i=0;i<parts.length;i++){
+      var kv=parts[i].split('='),key=kv[0];
+      try{key=decodeURIComponent(key)}catch(e){}
+      var val=kv.slice(1).join('=');
+      if(key==='analytics'&&(val==='off'||val==='on'))m=val;else keep.push(parts[i]);
+    }
+    if(m){
+      put(m==='off');
+      err=m==='off'?!isOn():isOn();
+      note=err?'設定を保存できませんでした。ブラウザのCookie設定をご確認ください':m==='off'?'このブラウザはアクセス解析から除外されました':'アクセス解析の除外設定を解除しました';
+      try{history.replaceState(history.state,'',location.pathname+(keep.length?'?'+keep.join('&'):'')+location.hash)}catch(e){}
+    }
+  }
+  if(isOn()){window['ga-disable-'+ID]=true;if(!m)put(true)}
+  else if(m==='off'){window['ga-disable-'+ID]=true}
+  if(note){
+    var show=function(){
+      var d=document.createElement('div');
+      d.setAttribute('role','status');
+      d.textContent=note;
+      d.style.cssText='position:fixed;left:50%;bottom:20px;transform:translateX(-50%);max-width:calc(100% - 32px);padding:10px 16px;border-radius:6px;color:#fff;font:13px/1.6 sans-serif;z-index:2147483647;pointer-events:none;box-shadow:0 2px 8px rgba(0,0,0,.25);background:'+(err?'#b3401f':'#1e493c');
+      document.body.appendChild(d);
+      setTimeout(function(){if(d.parentNode)d.parentNode.removeChild(d)},4000);
+    };
+    if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',show);else show();
+  }
+})();
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KNYX0KWWLY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-KNYX0KWWLY');
+</script>
+
+<title>介護・障害福祉の人材紹介｜紹介の受け方4つと手数料を国のデータで比較（2026年版）｜福祉ホームページ制作比較ガイド</title>
+<meta name="description" content="介護・障害福祉の事業所が人材を紹介してもらう4つの方法（ハローワーク・福祉人材センター・民間の人材紹介会社・紹介予定派遣）を、費用と仕組みで比較。介護の紹介手数料率の平均22.3％など、厚生労働省のデータで整理。">
+<link rel="canonical" href="https://fukushi-hp-hikaku.com/comparisons/jinzai-shokai-comparison.html">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="介護・障害福祉の人材紹介｜紹介の受け方4つと手数料を国のデータで比較（2026年版）">
+<meta property="og:description" content="介護・障害福祉の事業所が人材を紹介してもらう4つの方法（ハローワーク・福祉人材センター・民間の人材紹介会社・紹介予定派遣）を、費用と仕組みで比較。介護の紹介手数料率の平均22.3％など、厚生労働省のデータで整理。">
+<meta property="og:url" content="https://fukushi-hp-hikaku.com/comparisons/jinzai-shokai-comparison.html">
+<meta property="og:site_name" content="福祉ホームページ制作比較ガイド">
+<meta property="og:image" content="https://fukushi-hp-hikaku.com/assets/images/comparisons/jinzai-shokai/card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="介護・障害福祉の人材紹介｜紹介の受け方4つと手数料を国のデータで比較（2026年版）">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "headline": "介護・障害福祉の人材紹介｜紹介の受け方4つと手数料を国のデータで比較（2026年版）",
+  "url": "https://fukushi-hp-hikaku.com/comparisons/jinzai-shokai-comparison.html",
+  "datePublished": "2026-12-09",
+  "dateModified": "2026-12-09",
+  "image": "https://fukushi-hp-hikaku.com/assets/images/comparisons/jinzai-shokai/card.jpg",
+  "publisher": {
+    "@type": "Organization",
+    "name": "福祉ホームページ制作比較ガイド"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://fukushi-hp-hikaku.com/" },
+    { "@type": "ListItem", "position": 2, "name": "人材紹介の比較", "item": "https://fukushi-hp-hikaku.com/comparisons/jinzai-shokai-comparison.html" }
+  ]
+}
+</script>
+
+<link rel="icon" href="../favicon.ico?v=3" sizes="any">
+<link rel="icon" type="image/png" sizes="16x16" href="../favicon-v3-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-v3-32x32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="../favicon-v3-48x48.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon-v3.png">
+<link rel="icon" type="image/png" sizes="192x192" href="https://fukushi-hp-hikaku.com/favicon-v3-192x192.png">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="theme-color" content="#1e493c">
+
+<link rel="stylesheet" href="../assets/css/base.css">
+<link rel="stylesheet" href="../assets/css/comparison.css">
+<link rel="stylesheet" href="../assets/css/theme-bright.css">
+</head>
+<body class="cw-page cw-theme-bright">
+
+<header class="site-header">
+<div class="container site-header__inner">
+<a class="site-header__logo" href="../">
+<span class="site-header__logo-icon"><img src="../assets/images/brand/logo.png" alt=""></span>
+<span class="site-header__logo-text">福祉ホームページ制作比較ガイド</span>
+</a>
+
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="global-nav">
+<span class="nav-toggle__bar"></span>
+<span class="nav-toggle__bar"></span>
+<span class="nav-toggle__bar"></span>
+</button>
+
+<nav class="global-nav" id="global-nav">
+<ul class="global-nav__list">
+<li class="global-nav__item"><a class="global-nav__link" href="../#comparisons">比較記事</a></li>
+<li class="global-nav__item"><a class="global-nav__link" href="../blog/">お役立ち記事</a></li>
+<li class="global-nav__item"><a class="global-nav__link" href="../#criteria">比較基準</a></li>
+<li class="global-nav__item"><a class="global-nav__link" href="../about/">運営者情報</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<main>
+
+  <!-- ===== ヒーロー ===== -->
+  <section class="cwb-hero">
+    <div class="container">
+      <div class="cwb-hero-inner">
+        <div>
+          <p class="cwb-hero-tag">採用支援の比較</p>
+          <h1>介護・障害福祉の人材紹介<br>紹介の受け方4つと手数料を、国のデータで比較（2026年版）</h1>
+          <p class="cwb-hero-lead">無料の公的な紹介から、民間の人材紹介・紹介予定派遣まで、費用と仕組みを整理</p>
+          <p class="cwb-hero-note">2026年12月9日時点の厚生労働省などの公的情報をもとに比較</p>
+          <a href="#compare-table" class="btn">まず比較表を見る</a>
+        </div>
+        <div class="cwb-hero-visual">
+          <ul class="cwb-hero-stats">
+            <li><strong>22.3％</strong>介護の紹介手数料率の平均（令和6年度の実績）</li>
+            <li><strong>13.1％</strong>紹介で就職した介護職の、6か月以内の離職率の平均</li>
+            <li><strong>0円</strong>ハローワーク・福祉人材センターの紹介は無料</li>
+            <li><strong>2つ</strong>紹介会社を選ぶ前に見たい国の仕組み</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 導入文・目次 ===== -->
+  <section class="cw-section cw-section--tight">
+    <div class="container">
+      <div class="cw-wrap">
+        <p>サービス管理責任者、児童発達支援管理責任者、看護師など、資格や経験が必要な職種は、求人を出してもなかなか応募が来ないことがあります。そんなときに選択肢になるのが「人材紹介」です。ただ、民間の人材紹介は、1名の採用で数十万円から、条件によっては100万円を超える手数料がかかることもあります（厚生労働省の注意喚起による）。</p>
+        <p>この記事では、介護・障害福祉の事業所が<strong>人材を紹介してもらう4つの方法</strong>（ハローワーク・福祉人材センター・民間の人材紹介会社・紹介予定派遣）を、費用と仕組みで比べます。民間の人材紹介の手数料は、会社ごとの料金表ではなく、<strong>厚生労働省が公表している実績の平均</strong>をもとに整理しています。</p>
+        <p>掲載順は、<strong>費用の安い順</strong>です（同じ0円の場合は、全業種の窓口を先にしています）。特定の紹介会社をすすめる記事ではありません。紹介会社を選ぶときに使える、国の仕組みも紹介します。</p>
+        <p>求人サイトなど、求人を「出す」方法の比較は「<a href="kyujin-site-comparison.html">障害福祉事業所の求人サイト・求人の出し先比較</a>」をご覧ください。</p>
+
+        <h2 class="cw-toc-title">目次</h2>
+        <div class="cw-toc-box">
+          <nav class="cw-toc" aria-label="目次">
+            <a href="#compare-table"><span class="num">1．</span><span class="label">紹介の受け方4つの比較表</span><span class="arrow">›</span></a>
+            <a href="#by-purpose"><span class="num">2．</span><span class="label">事業所の状況別に選ぶ</span><span class="arrow">›</span></a>
+            <a href="#companies"><span class="num">3．</span><span class="label">4つの費用・特徴</span><span class="arrow">›</span></a>
+            <a href="#detail-compare"><span class="num">4．</span><span class="label">費用を詳しく比較（年収300万円の職員を採用したら？）</span><span class="arrow">›</span></a>
+            <a href="#how-to-choose"><span class="num">5．</span><span class="label">民間の紹介会社を選ぶ前に確認したい5つのこと</span><span class="arrow">›</span></a>
+            <a href="#summary"><span class="num">6．</span><span class="label">まとめ｜無料の紹介と、国のデータを使って選ぶ</span><span class="arrow">›</span></a>
+            <a href="#faq"><span class="num">7．</span><span class="label">よくある質問</span><span class="arrow">›</span></a>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 1．比較表 ===== -->
+  <section class="cw-section cw-section--tight" id="compare-table">
+    <div class="container">
+      <div class="cw-wrap-wide">
+        <div class="cw-banner cw-banner--overlay cw-chapter-banner cwb-chapter-banner">
+          <img src="../assets/images/comparisons/bright/chapter-compare.jpg" alt="職員2人が色とりどりのカードを並べて見比べているイラスト" width="1130" height="377" loading="lazy">
+          <div class="cw-banner-scrim"></div>
+          <div class="cw-banner-text">
+            <h2>1．紹介の受け方4つの比較表</h2>
+          </div>
+        </div>
+        <p class="cw-section-lead">金額・割合は、厚生労働省などの公的機関の公表資料で確認できたものです。民間の人材紹介の手数料率は、会社や契約によって違います。</p>
+        <p class="cw-matrix-hint">← 左右にスライドして比較できます →</p>
+        <div class="cw-matrix-wrap">
+          <table class="cw-matrix-table">
+            <thead>
+              <tr>
+                <th scope="col"><span class="cw-matrix-sub">項目</span></th>
+                <th scope="col"><span class="cw-matrix-name">ハローワーク</span><span class="cw-matrix-type">公的・全業種</span></th>
+                <th scope="col"><span class="cw-matrix-name">福祉人材センター</span><span class="cw-matrix-type">公的・福祉専門</span></th>
+                <th scope="col"><span class="cw-matrix-name">民間の人材紹介会社</span><span class="cw-matrix-type">有料職業紹介</span></th>
+                <th scope="col"><span class="cw-matrix-name">紹介予定派遣</span><span class="cw-matrix-type">派遣から直接雇用へ</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">紹介にかかる費用<span class="cw-matrix-sub">事業所が払うもの</span></th>
+                <td class="cw-matrix-price cw-matrix-best"><span class="cw-price-total">0円</span><span class="cw-price-break">サービスはすべて無料</span></td>
+                <td class="cw-matrix-price cw-matrix-best"><span class="cw-price-total">0円</span><span class="cw-price-break">無料職業紹介（厚生労働大臣の許可）</span></td>
+                <td class="cw-matrix-price"><span class="cw-price-total">年収の22.3％（平均）</span><span class="cw-price-break">介護の手数料率の実績平均（令和6年度）。会社・契約で異なる</span></td>
+                <td class="cw-matrix-price"><span class="cw-price-total">派遣料金＋紹介手数料</span><span class="cw-price-break">派遣期間中は派遣料金。直接雇用の際の手数料は派遣会社による</span></td>
+              </tr>
+              <tr>
+                <th scope="row">費用が発生するタイミング</th>
+                <td class="cw-matrix-text">発生しない</td>
+                <td class="cw-matrix-text">発生しない</td>
+                <td class="cw-matrix-text">紹介した人の<strong>採用が決まったとき</strong></td>
+                <td class="cw-matrix-text">派遣期間中（毎月）と、直接雇用に切り替えるとき</td>
+              </tr>
+              <tr>
+                <th scope="row">紹介の進め方</th>
+                <td class="cw-matrix-text">求人を出し、窓口が求職者を紹介する</td>
+                <td class="cw-matrix-text">求人を登録し、センターが福祉の仕事を探す人とあっせんする</td>
+                <td class="cw-matrix-text">紹介会社が条件に合う人を探し、面接を調整する</td>
+                <td class="cw-matrix-text">最長6か月の派遣で一緒に働いてから、直接雇用を決める</td>
+              </tr>
+              <tr>
+                <th scope="row">早く辞めたときの扱い</th>
+                <td class="cw-matrix-text">費用はかかっていない</td>
+                <td class="cw-matrix-text">費用はかかっていない</td>
+                <td class="cw-matrix-text">返戻金（返金）の有無・期間・割合は会社ごとに違う</td>
+                <td class="cw-matrix-text">直接雇用の前に、働きぶりを確かめられる</td>
+              </tr>
+              <tr>
+                <th scope="row">こんな事業所に</th>
+                <td class="cw-matrix-text">費用をかけずに、地域の求職者を紹介してほしい</td>
+                <td class="cw-matrix-text">福祉の仕事を探している人を、無料で紹介してほしい</td>
+                <td class="cw-matrix-text">資格や経験のある人を、急いで探したい</td>
+                <td class="cw-matrix-text">採用の前に、実際に一緒に働いて確かめたい</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="cw-note">
+          <p>※手数料率・離職率の平均は、厚生労働省「職業紹介事業者の手数料率・離職率について」の資料による、令和6年度の手数料率の実績（令和7年10月末時点のデータ）と、令和4年度に就職した人の6か月以内の離職率です。確認日は2026年12月9日です。</p>
+          <p>※紹介予定派遣の期間（最長6か月）は、厚生労働省「スタートアップ労働条件」のQ&amp;Aによります。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 2．目的別 ===== -->
+  <section class="cw-section" id="by-purpose">
+    <div class="container">
+      <div class="cw-wrap-wide">
+        <div class="cw-banner cw-banner--overlay cw-chapter-banner cwb-chapter-banner">
+          <img src="../assets/images/comparisons/bright/chapter-choose.jpg" alt="分かれ道の標識の前で、職員たちが地図を広げて相談しているイラスト" width="1130" height="377" loading="lazy">
+          <div class="cw-banner-scrim"></div>
+          <div class="cw-banner-text">
+            <h2>2．事業所の状況別に選ぶ</h2>
+          </div>
+        </div>
+      </div>
+      <div class="cw-wrap-wide">
+        <div class="cw-pick-grid">
+          <div class="cw-purpose-card">
+            <span class="cw-purpose-label">紹介の費用をかけられない</span>
+            <div class="cw-purpose-recommend">
+              <span class="cw-purpose-recommend-label">候補：</span>
+              <span class="cw-purpose-links">
+                <a class="cw-purpose-btn" href="#hellowork">ハローワーク</a>
+                <a class="cw-purpose-btn" href="#jinzai-center">福祉人材センター</a>
+              </span>
+            </div>
+            <p class="cw-purpose-desc">どちらも、紹介は無料です。福祉人材センターは福祉の仕事を探している人が集まる窓口で、就職フェアなどを開いている都道府県もあります。</p>
+          </div>
+          <div class="cw-purpose-card">
+            <span class="cw-purpose-label">サビ管・児発管・看護師などを急いで探したい</span>
+            <div class="cw-purpose-recommend">
+              <span class="cw-purpose-recommend-label">候補：</span>
+              <span class="cw-purpose-links">
+                <a class="cw-purpose-btn" href="#private">民間の人材紹介会社</a>
+              </span>
+            </div>
+            <p class="cw-purpose-desc">求職者を探して面接まで調整してもらえます。手数料は年収の2割台が平均で、1名で数十万円になります。手数料率・返戻金・離職の実績を、国のサイトで比べてから選びましょう。</p>
+          </div>
+          <div class="cw-purpose-card">
+            <span class="cw-purpose-label">採用の前に、一緒に働いて確かめたい</span>
+            <div class="cw-purpose-recommend">
+              <span class="cw-purpose-recommend-label">候補：</span>
+              <span class="cw-purpose-links">
+                <a class="cw-purpose-btn" href="#haken">紹介予定派遣</a>
+              </span>
+            </div>
+            <p class="cw-purpose-desc">派遣として最長6か月働いてもらい、お互いに納得したら直接雇用に切り替えます。直接雇用にしたあとは、試用期間を設けないよう求められています。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 3．各方法の費用・特徴 ===== -->
+  <section class="cw-section cw-section--tight" id="companies">
+    <div class="container">
+      <div class="cw-wrap-wide">
+        <div class="cwb-chapter">
+          <h2>3．4つの費用・特徴</h2>
+          <p class="cwb-chapter-sub">良い点と注意点を、同じ基準で整理</p>
+        </div>
+      </div>
+      <div class="cw-wrap">
+        <div class="cw-company" id="hellowork">
+          <span class="cw-company-type">公的・全業種</span>
+          <h2>ハローワーク（公共職業安定所）</h2>
+          <p class="cw-company-lead">国の職業紹介の窓口です。事業所の所在地を管轄するハローワークに求人を出すと、窓口で求職者に紹介してもらえます。</p>
+          <div class="cw-spec-grid cw-spec-grid--price">
+            <div class="cw-spec-item cw-spec-item--main">
+              <span class="cw-spec-label">紹介にかかる費用</span>
+              <span class="cw-spec-value cw-spec-value--main">0円</span>
+            </div>
+            <div class="cw-spec-item">
+              <span class="cw-spec-label">公式の表示</span>
+              <span class="cw-spec-value cw-spec-value--sub">「ハローワーク（公共職業安定所）が行うサービスはすべて無料です」</span>
+            </div>
+          </div>
+          <h3>良い点</h3>
+          <ul>
+            <li>紹介・求人の相談・面接会などが無料</li>
+            <li>地域で仕事を探している人に届きやすい</li>
+          </ul>
+          <h3>注意点</h3>
+          <ul>
+            <li>全業種の窓口のため、福祉の経験者だけを探してもらえるわけではない</li>
+          </ul>
+          <div class="cw-btn-row">
+            <a href="https://www.mhlw.go.jp/stf/newpage_28848.html" class="btn btn--outline" target="_blank" rel="noopener noreferrer">厚生労働省のページを見る ↗</a>
+          </div>
+        </div>
+
+        <div class="cw-company" id="jinzai-center">
+          <span class="cw-company-type">公的・福祉専門</span>
+          <h2>福祉人材センター</h2>
+          <p class="cw-company-lead">社会福祉法にもとづき、各都道府県の社会福祉協議会が運営する、福祉の人材確保のための窓口です。厚生労働大臣の許可を受けて、無料職業紹介を行っています。</p>
+          <div class="cw-spec-grid cw-spec-grid--price">
+            <div class="cw-spec-item cw-spec-item--main">
+              <span class="cw-spec-label">紹介にかかる費用</span>
+              <span class="cw-spec-value cw-spec-value--main">0円</span>
+            </div>
+            <div class="cw-spec-item">
+              <span class="cw-spec-label">公的な説明</span>
+              <span class="cw-spec-value cw-spec-value--sub">求職者・事業所の双方に「就職のあっせんを無料で行う」（茨城県の案内）</span>
+            </div>
+          </div>
+          <h3>良い点</h3>
+          <ul>
+            <li>福祉の仕事を探している人を、無料で紹介してもらえる</li>
+          </ul>
+          <h3>注意点</h3>
+          <ul>
+            <li>サービスの内容は都道府県ごとに違うため、地元のセンターに確認が必要</li>
+          </ul>
+          <div class="cw-btn-row">
+            <a href="https://www.mhlw.go.jp/content/12000000/000598867.pdf" class="btn btn--outline" target="_blank" rel="noopener noreferrer">福祉人材センターの案内（厚生労働省）を見る ↗</a>
+          </div>
+        </div>
+
+        <div class="cw-company" id="private">
+          <span class="cw-company-type">有料職業紹介</span>
+          <h2>民間の人材紹介会社</h2>
+          <p class="cw-company-lead">厚生労働大臣の許可を受けた民間の会社が、条件に合う求職者を探して紹介し、採用が決まったときに手数料を受け取る仕組みです。介護・医療・保育に特化した会社も多くあります。</p>
+          <div class="cw-spec-grid cw-spec-grid--price">
+            <div class="cw-spec-item cw-spec-item--main">
+              <span class="cw-spec-label">紹介にかかる費用（平均）</span>
+              <span class="cw-spec-value cw-spec-value--main">年収の22.3％</span>
+            </div>
+            <div class="cw-spec-item">
+              <span class="cw-spec-label">ほかの職種の平均（参考）</span>
+              <span class="cw-spec-value cw-spec-value--sub">看護21.4％／医師21.5％／保育27.2％（令和6年度の実績）</span>
+            </div>
+            <div class="cw-spec-item">
+              <span class="cw-spec-label">6か月以内の離職率の平均</span>
+              <span class="cw-spec-value cw-spec-value--sub">介護13.1％（令和4年度に就職した人）</span>
+            </div>
+          </div>
+          <div class="cw-note">
+            <p>厚生労働省の資料では、手数料率の水準と離職率には、大きな関係は見られなかったとされています。また、厚生労働省は、契約の内容によっては1名の紹介で100万円を超える手数料になることもあると注意を呼びかけています。</p>
+          </div>
+          <h3>良い点</h3>
+          <ul>
+            <li>求職者探しから面接の調整まで任せられ、急ぎの採用に向いている</li>
+            <li>採用が決まるまで費用がかからない</li>
+          </ul>
+          <h3>注意点</h3>
+          <ul>
+            <li>1名あたりの手数料が大きい（年収300万円なら平均で約67万円）</li>
+            <li>早く辞めた場合の返戻金の有無・期間・割合は会社ごとに違う</li>
+          </ul>
+          <div class="cw-btn-row">
+            <a href="https://www.mhlw.go.jp/content/11600000/001622750.pdf" class="btn btn--outline" target="_blank" rel="noopener noreferrer">手数料率・離職率の資料（厚生労働省）を見る ↗</a>
+          </div>
+        </div>
+
+        <div class="cw-company" id="haken">
+          <span class="cw-company-type">派遣から直接雇用へ</span>
+          <h2>紹介予定派遣</h2>
+          <p class="cw-company-lead">派遣会社から派遣された人に一定期間働いてもらい、その後、本人と事業所が合意すれば、職業紹介を通じて直接雇用する仕組みです。同じ人を6か月を超えて派遣することはできません。</p>
+          <div class="cw-spec-grid cw-spec-grid--price">
+            <div class="cw-spec-item cw-spec-item--main">
+              <span class="cw-spec-label">紹介にかかる費用</span>
+              <span class="cw-spec-value cw-spec-value--main">派遣料金＋紹介手数料</span>
+            </div>
+            <div class="cw-spec-item">
+              <span class="cw-spec-label">派遣期間</span>
+              <span class="cw-spec-value cw-spec-value--sub">最長6か月</span>
+            </div>
+            <div class="cw-spec-item">
+              <span class="cw-spec-label">直接雇用のあと</span>
+              <span class="cw-spec-value cw-spec-value--sub">試用期間を設けないよう求められている</span>
+            </div>
+          </div>
+          <h3>良い点</h3>
+          <ul>
+            <li>直接雇用の前に、仕事の相性や働きぶりを確かめられる</li>
+            <li>働く人にとっても、職場を知ってから決められる</li>
+          </ul>
+          <h3>注意点</h3>
+          <ul>
+            <li>派遣期間中の派遣料金と、直接雇用の際の紹介手数料の両方がかかることがある（料金は派遣会社による）</li>
+            <li>直接雇用しない場合は、求められれば理由を書面などで伝える必要がある</li>
+          </ul>
+          <div class="cw-btn-row">
+            <a href="https://www.startup-roudou.mhlw.go.jp/qa/zigyonushi/pato/q13.html" class="btn btn--outline" target="_blank" rel="noopener noreferrer">紹介予定派遣のQ&amp;A（厚生労働省）を見る ↗</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 4．費用を詳しく比較 ===== -->
+  <section class="cw-section cw-section--tight" id="detail-compare">
+    <div class="container">
+      <div class="cw-wrap-wide">
+        <div class="cwb-chapter">
+          <h2>4．費用を詳しく比較（年収300万円の職員を採用したら？）</h2>
+          <p class="cwb-chapter-sub">平均の手数料率で計算した目安</p>
+        </div>
+        <p class="cw-section-lead">年収300万円の職員を1名採用する場合の費用を、比べやすいように計算しました。民間の人材紹介は、介護の手数料率の平均（22.3％）で計算した<strong>目安</strong>で、実際の金額は会社と契約によって違います。</p>
+        <p class="cw-matrix-hint">← 左右にスライドして比較できます →</p>
+        <div class="cw-matrix-wrap">
+          <table class="cw-matrix-table">
+            <thead>
+              <tr>
+                <th scope="col">方法</th>
+                <th scope="col">年収300万円の職員1名の費用</th>
+                <th scope="col">計算のもと</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">ハローワーク</th>
+                <td class="cw-matrix-text">0円</td>
+                <td class="cw-matrix-text">サービスはすべて無料</td>
+              </tr>
+              <tr>
+                <th scope="row">福祉人材センター</th>
+                <td class="cw-matrix-text">0円</td>
+                <td class="cw-matrix-text">無料職業紹介</td>
+              </tr>
+              <tr>
+                <th scope="row">成功報酬型の求人サイト（参考）</th>
+                <td class="cw-matrix-text">352,000円</td>
+                <td class="cw-matrix-text">ウェルミージョブの生活支援員（介護福祉士・常勤）の料金（税別32万円）</td>
+              </tr>
+              <tr>
+                <th scope="row">民間の人材紹介会社</th>
+                <td class="cw-matrix-text">約669,000円</td>
+                <td class="cw-matrix-text">300万円×22.3％（介護の平均）。消費税の扱いは契約による</td>
+              </tr>
+              <tr>
+                <th scope="row">紹介予定派遣</th>
+                <td class="cw-matrix-text">派遣会社の見積りによる</td>
+                <td class="cw-matrix-text">派遣期間中の派遣料金＋直接雇用の際の紹介手数料</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <h3 class="cw-subhead">数字から読み取れること</h3>
+        <ul>
+          <li><strong>民間の人材紹介は、ほかの方法より費用が大きくなりやすい</strong>方法です。年収が高い職種ほど、手数料も高くなります。</li>
+          <li><strong>無料の紹介を先に使い</strong>、それでも見つからない職種だけ民間の人材紹介を使うと、費用を抑えられます。</li>
+          <li>介護の職種で紹介によって就職した人のうち、<strong>平均13.1％が6か月以内に辞めています</strong>。返戻金の決まりは、契約の前に必ず確認しましょう。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 5．選ぶ前に確認したいこと ===== -->
+  <section class="cw-section" id="how-to-choose">
+    <div class="container">
+      <div class="cw-wrap-wide">
+        <div class="cwb-chapter">
+          <h2>5．民間の紹介会社を選ぶ前に確認したい5つのこと</h2>
+          <p class="cwb-chapter-sub">国の仕組みを使えば、会社ごとの実績を比べられる</p>
+        </div>
+      </div>
+      <div class="cw-wrap-wide">
+        <div class="cw-guide-grid">
+          <div class="cw-guide-card">
+            <h3>1．「人材サービス総合サイト」で実績を見る</h3>
+            <p>厚生労働省のサイトで、全国の職業紹介事業者について、就職した人の数、6か月以内に辞めた人の数、手数料率、返戻金の制度の有無などを確認できます。2025年4月からは、職種ごとの平均手数料率などの実績の掲載が、職業紹介事業者に義務づけられています。</p>
+            <p><a href="https://jinzai.hellowork.mhlw.go.jp/" target="_blank" rel="noopener noreferrer">人材サービス総合サイト（厚生労働省） ↗</a></p>
+          </div>
+          <div class="cw-guide-card">
+            <h3>2．「適正な有料職業紹介事業者」の認定を確認する</h3>
+            <p>医療・介護・保育の分野では、基準を満たした紹介会社を、厚生労働省が「適正な有料職業紹介事業者」として認定・公表しています。認定を受けた会社の一覧は、制度の運営団体のサイトで探せます。</p>
+            <p><a href="https://www.jesra.or.jp/tekiseinintei" target="_blank" rel="noopener noreferrer">適正な有料職業紹介事業者の認定制度のサイト ↗</a></p>
+          </div>
+          <div class="cw-guide-card">
+            <h3>3．手数料の決め方</h3>
+            <p>年収の何％か、年収に何を含めるか（賞与・手当など）、パート職員の場合はどうなるかを、契約の前に書面で確認します。</p>
+          </div>
+          <div class="cw-guide-card">
+            <h3>4．返戻金（早く辞めた場合の返金）</h3>
+            <p>返戻金があるか、入職から何か月以内が対象か、何％戻るかは、会社ごとに違います。どんな辞め方が対象になるかも確認しましょう。</p>
+          </div>
+          <div class="cw-guide-card">
+            <h3>5．障害福祉の職種に詳しいか</h3>
+            <p>サービス管理責任者・児童発達支援管理責任者は、実務経験と研修の修了が必要な職種です。要件を理解したうえで紹介してくれるかを、面談で確かめましょう。要件は「<a href="../blog/sabikan-jihatsukan/">サビ管・児発管とは</a>」で解説しています。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 6．まとめ ===== -->
+  <section class="cw-section cw-section--tight" id="summary">
+    <div class="container">
+      <div class="cw-wrap-wide">
+        <div class="cw-banner cw-banner--overlay cw-chapter-banner cwb-chapter-banner">
+          <img src="../assets/images/comparisons/bright/chapter-summary.jpg" alt="職員たちが笑顔でハイタッチをしているイラスト" width="1130" height="377" loading="lazy">
+          <div class="cw-banner-scrim"></div>
+          <div class="cw-banner-text">
+            <h2>6．まとめ｜無料の紹介と、国のデータを使って選ぶ</h2>
+          </div>
+        </div>
+      </div>
+      <div class="cw-wrap">
+        <p>人材紹介には、<strong>無料で使える公的な紹介</strong>と、<strong>手数料がかかる民間の紹介</strong>があります。まずは無料の紹介を使い、資格や経験のある人を急いで探すときに、民間の人材紹介を足すのがおすすめです。</p>
+        <ul>
+          <li>費用をかけずに紹介してほしい → ハローワーク・福祉人材センター（0円）</li>
+          <li>資格や経験のある人を急いで探したい → 民間の人材紹介会社（介護の平均は年収の22.3％）</li>
+          <li>働きぶりを確かめてから採用したい → 紹介予定派遣（派遣は最長6か月）</li>
+        </ul>
+        <p>民間の紹介会社を選ぶときは、<strong>人材サービス総合サイトで手数料率・離職・返戻金の実績</strong>を比べ、<strong>適正事業者の認定</strong>も確認しましょう。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 7．よくある質問 ===== -->
+  <section class="cw-section cw-section--tight" id="faq">
+    <div class="container">
+      <div class="cw-wrap">
+        <h2 class="cw-faq-title">7．よくある質問</h2>
+        <details class="cw-faq-item">
+          <summary>人材紹介の手数料の相場は、どのくらいですか？</summary>
+          <div class="cw-faq-a">
+            <p>厚生労働省の資料では、令和6年度の手数料率の実績の平均は、介護で22.3％、看護で21.4％、保育で27.2％でした。会社ごとに幅があるため、人材サービス総合サイトで、検討している会社の実績を確認しましょう。</p>
+          </div>
+        </details>
+        <details class="cw-faq-item">
+          <summary>紹介で採用した人が、すぐに辞めてしまったら？</summary>
+          <div class="cw-faq-a">
+            <p>返戻金（返金）の制度がある会社では、決められた期間内に辞めた場合に、手数料の一部が戻ります。期間や割合は会社ごとに違い、制度がない会社もあります。返戻金の有無と内容は、人材サービス総合サイトでも確認できます。</p>
+          </div>
+        </details>
+        <details class="cw-faq-item">
+          <summary>求人サイトと人材紹介は、どちらがよいですか？</summary>
+          <div class="cw-faq-a">
+            <p>どちらがよいとは一概に言えません。求人サイトは、無料や数万円から使えるものがあり、応募者との連絡は事業所が行います。人材紹介は費用が大きくなりやすい一方、求職者探しや面接の調整を任せられます。求人サイトの比較は「<a href="kyujin-site-comparison.html">障害福祉事業所の求人サイト・求人の出し先比較</a>」をご覧ください。</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 本記事の比較について（開示） ===== -->
+  <section class="cw-disclosure">
+    <div class="container">
+      <div class="cw-wrap">
+        <h2>本記事の比較について</h2>
+        <div class="cw-disclosure-box">
+          <p>本記事は、厚生労働省などの公的機関が公表している情報をもとに、人材を紹介してもらう方法の費用と仕組みを比較しています。確認日は2026年12月9日です。民間の人材紹介会社は、会社ごとの料金表ではなく、厚生労働省が公表している手数料率・離職率の平均をもとに整理しています。</p>
+          <p>掲載順は、費用の安い順で、同じ0円の場合は全業種の窓口を先にしています。費用の目安は、記事内に計算のもとを示した概算です。</p>
+          <p>当サイトは、ホームページ制作会社の福祉ITパートナーの関連会社が運営しています。同社は職業紹介・派遣のサービスを提供していないため、本記事の比較の対象ではありません。本記事で紹介した機関・会社から、広告費・紹介料は受け取っていません。</p>
+          <p>制度や数値は変更される場合があります。最新の情報は、厚生労働省や各機関の公式サイトでご確認ください。</p>
+          <p>主な出典：<a href="https://www.mhlw.go.jp/content/11600000/001622750.pdf" target="_blank" rel="noopener noreferrer">厚生労働省（職業紹介事業者の手数料率・離職率）</a>／<a href="https://www.mhlw.go.jp/content/001525303.pdf" target="_blank" rel="noopener noreferrer">厚生労働省（人材サービス総合サイト・適正事業者認定）</a>／<a href="https://www.mhlw.go.jp/content/001342633.pdf" target="_blank" rel="noopener noreferrer">厚生労働省（有料職業紹介を利用する事業者の方へ）</a>／<a href="https://www.mhlw.go.jp/stf/newpage_31496.html" target="_blank" rel="noopener noreferrer">厚生労働省（適正な有料職業紹介事業者の認定）</a>／<a href="https://www.startup-roudou.mhlw.go.jp/qa/zigyonushi/pato/q13.html" target="_blank" rel="noopener noreferrer">厚生労働省（紹介予定派遣のQ&amp;A）</a>／<a href="https://www.mhlw.go.jp/stf/newpage_28848.html" target="_blank" rel="noopener noreferrer">厚生労働省（ハローワークのサービスは無料）</a>／<a href="https://www.mhlw.go.jp/content/12000000/000598867.pdf" target="_blank" rel="noopener noreferrer">厚生労働省（福祉人材センター）</a>／<a href="https://www.pref.ibaraki.jp/hokenfukushi/chofuku/jigyo/kaigo/documents/fukusijinzaisenta-.pdf" target="_blank" rel="noopener noreferrer">茨城県（福祉人材センター）</a>／<a href="https://www.business.kaigojob.com/wp-content/uploads/2025/07/wellmejob_mediaguide.pdf" target="_blank" rel="noopener noreferrer">ウェルミージョブ 媒体資料</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+
+
+
+
+<footer class="site-footer">
+<div class="container">
+<p class="site-footer__sitename">福祉ホームページ制作比較ガイド</p>
+<nav class="site-footer__nav" aria-label="フッターナビゲーション">
+<ul>
+<li><a href="../">トップページ</a></li>
+<li><a href="../#comparisons">比較記事一覧</a></li>
+<li><a href="../blog/">お役立ち記事</a></li>
+<li><a href="../#criteria">比較基準</a></li>
+<li><a href="../about/">運営者情報・編集方針</a></li>
+</ul>
+</nav>
+<p class="site-footer__disclaimer">掲載情報は作成時点の公式情報をもとにしています。契約前に各社公式サイトで最新情報をご確認ください。</p>
+<p class="site-footer__disclosure">当サイトは、掲載企業の一社である福祉ITパートナーの関連会社が運営しています。</p>
+<p class="site-footer__copyright">&copy; 福祉ホームページ制作比較ガイド</p>
+</div>
+</footer>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

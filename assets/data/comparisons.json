@@ -142,7 +142,8 @@
       "catch": "職員採用／求人の出し先比較",
       "sub": "採用1名あたりの費用と仕組み"
     },
-    "blogCta": false
+    "blogCta": false,
+    "countLabel": "6つの出し先を比較"
   },
   {
     "slug": "shukyaku-keisaisaki",
@@ -156,6 +157,22 @@
       "catch": "利用者集客／掲載先・方法の比較",
       "sub": "費用と、誰に届くか"
     },
-    "blogCta": false
+    "blogCta": false,
+    "countLabel": "6つの掲載先を比較"
+  },
+  {
+    "slug": "jinzai-shokai",
+    "file": "comparisons/jinzai-shokai-comparison.html",
+    "title": "介護・障害福祉の人材紹介｜紹介の受け方と手数料の比較",
+    "cardTitle": "人材紹介（紹介の受け方）",
+    "desc": "ハローワーク・福祉人材センター・民間の人材紹介会社・紹介予定派遣を、費用と仕組みで比較。介護の紹介手数料率の平均など、厚生労働省のデータで整理。",
+    "companies": 4,
+    "infoDate": "2026年12月時点",
+    "cover": {
+      "catch": "人材紹介／紹介の受け方の比較",
+      "sub": "手数料を国のデータで整理"
+    },
+    "blogCta": false,
+    "countLabel": "4つの方法を比較"
   }
 ]
