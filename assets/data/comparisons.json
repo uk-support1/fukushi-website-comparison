@@ -174,5 +174,20 @@
     },
     "blogCta": false,
     "countLabel": "4つの方法を比較"
+  },
+  {
+    "slug": "sns-unyo",
+    "file": "comparisons/sns-unyo-comparison.html",
+    "title": "福祉事業所のInstagram・SNS運用｜依頼先の比較",
+    "cardTitle": "SNS運用の依頼先",
+    "desc": "自分で運用・福祉事業者の個人・医療介護特化の会社・福祉介護特化の代行・一般の代行会社を、1年間の費用と福祉への理解で比較。",
+    "companies": 5,
+    "countLabel": "5つの依頼先を比較",
+    "infoDate": "2026年12月時点",
+    "cover": {
+      "catch": "SNS運用／依頼先の比較",
+      "sub": "1年間の費用と福祉への理解"
+    },
+    "blogCta": false
   }
 ]
