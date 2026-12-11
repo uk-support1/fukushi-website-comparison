@@ -189,5 +189,20 @@
       "sub": "1年間の費用と福祉への理解"
     },
     "blogCta": false
+  },
+  {
+    "slug": "meo",
+    "file": "comparisons/meo-comparison.html",
+    "title": "Googleマップ（MEO）対策｜依頼先の比較（福祉事業所向け）",
+    "cardTitle": "Googleマップ（MEO）対策",
+    "desc": "自分で整える・日本MEO対策センター・ちずダス・MEO NeOを、1年間の費用と代行の範囲で比較。守りたいガイドラインも整理。",
+    "companies": 4,
+    "countLabel": "4つの依頼先を比較",
+    "infoDate": "2026年12月時点",
+    "cover": {
+      "catch": "Googleマップ対策／依頼先の比較",
+      "sub": "1年間の費用と代行の範囲"
+    },
+    "blogCta": false
   }
 ]
