@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Admin analytics exclusion: must run before gtag.js (?analytics=off / ?analytics=on) -->
+<script>
+(function(){
+  var ID='G-KNYX0KWWLY',K='ga_exclude',m=null,err=false,note=null;
+  function hasCk(){try{return /(?:^|;\s*)ga_exclude=1(?:;|$)/.test(document.cookie)}catch(e){return false}}
+  function hasLs(){try{return localStorage.getItem(K)==='1'}catch(e){return false}}
+  function isOn(){return hasCk()||hasLs()}
+  function put(v){
+    try{document.cookie=K+'='+(v?'1':'')+'; Path=/; SameSite=Lax; Max-Age='+(v?34560000:0)+(location.protocol==='https:'?'; Secure':'')}catch(e){}
+    try{if(v)localStorage.setItem(K,'1');else localStorage.removeItem(K)}catch(e){}
+  }
+  var q=location.search;
+  if(q.length>1){
+    var parts=q.slice(1).split('&'),keep=[];
+    for(var i=0;i<parts.length;i++){
+      var kv=parts[i].split('='),key=kv[0];
+      try{key=decodeURIComponent(key)}catch(e){}
+      var val=kv.slice(1).join('=');
+      if(key==='analytics'&&(val==='off'||val==='on'))m=val;else keep.push(parts[i]);
+    }
+    if(m){
+      put(m==='off');
+      err=m==='off'?!isOn():isOn();
+      note=err?'設定を保存できませんでした。ブラウザのCookie設定をご確認ください':m==='off'?'このブラウザはアクセス解析から除外されました':'アクセス解析の除外設定を解除しました';
+      try{history.replaceState(history.state,'',location.pathname+(keep.length?'?'+keep.join('&'):'')+location.hash)}catch(e){}
+    }
+  }
+  if(isOn()){window['ga-disable-'+ID]=true;if(!m)put(true)}
+  else if(m==='off'){window['ga-disable-'+ID]=true}
+  if(note){
+    var show=function(){
+      var d=document.createElement('div');
+      d.setAttribute('role','status');
+      d.textContent=note;
+      d.style.cssText='position:fixed;left:50%;bottom:20px;transform:translateX(-50%);max-width:calc(100% - 32px);padding:10px 16px;border-radius:6px;color:#fff;font:13px/1.6 sans-serif;z-index:2147483647;pointer-events:none;box-shadow:0 2px 8px rgba(0,0,0,.25);background:'+(err?'#b3401f':'#1e493c');
+      document.body.appendChild(d);
+      setTimeout(function(){if(d.parentNode)d.parentNode.removeChild(d)},4000);
+    };
+    if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',show);else show();
+  }
+})();
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KNYX0KWWLY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-KNYX0KWWLY');
+</script>
+
+<title>障害福祉サービスの利用者負担と上限月額｜所得区分・世帯の範囲・食費や家賃の軽減をわかりやすく解説｜福祉ホームページ制作比較ガイド</title>
+<meta name="description" content="障害福祉サービスの利用料は原則1割負担ですが、所得に応じた負担上限月額があります。生活保護・低所得・一般1・一般2の区分と上限額、18歳以上と障害児の世帯の範囲の違い、高額障害福祉サービス等給付費、食費・家賃などの実費と軽減策をまとめました。">
+<link rel="canonical" href="https://fukushi-hp-hikaku.com/blog/riyosha-futan/">
+
+<meta property="og:site_name" content="福祉ホームページ制作比較ガイド">
+<meta property="og:type" content="article">
+<meta property="og:title" content="障害福祉サービスの利用者負担と上限月額｜所得区分・世帯の範囲・食費や家賃の軽減をわかりやすく解説｜福祉ホームページ制作比較ガイド">
+<meta property="og:description" content="障害福祉サービスの利用料は原則1割負担ですが、所得に応じた負担上限月額があります。生活保護・低所得・一般1・一般2の区分と上限額、18歳以上と障害児の世帯の範囲の違い、高額障害福祉サービス等給付費、食費・家賃などの実費と軽減策をまとめました。">
+<meta property="og:url" content="https://fukushi-hp-hikaku.com/blog/riyosha-futan/">
+<meta property="og:image" content="https://fukushi-hp-hikaku.com/assets/images/blog/riyosha-futan.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-12-12">
+<meta property="article:modified_time" content="2026-12-12">
+<meta property="article:section" content="福祉の基礎知識">
+<link rel="icon" href="../../favicon.ico?v=3" sizes="any">
+<link rel="icon" type="image/png" sizes="16x16" href="../../favicon-v3-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../../favicon-v3-32x32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="../../favicon-v3-48x48.png">
+<link rel="apple-touch-icon" href="../../apple-touch-icon-v3.png">
+<link rel="icon" type="image/png" sizes="192x192" href="https://fukushi-hp-hikaku.com/favicon-v3-192x192.png">
+<link rel="manifest" href="../../site.webmanifest">
+<meta name="theme-color" content="#1e493c">
+
+<link rel="stylesheet" href="../../assets/css/base.css">
+<link rel="stylesheet" href="../../assets/css/blog.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "障害福祉サービスの利用者負担と上限月額｜所得区分・世帯の範囲・食費や家賃の軽減をわかりやすく解説",
+  "description": "障害福祉サービスの利用料は原則1割負担ですが、所得に応じた負担上限月額があります。生活保護・低所得・一般1・一般2の区分と上限額、18歳以上と障害児の世帯の範囲の違い、高額障害福祉サービス等給付費、食費・家賃などの実費と軽減策をまとめました。",
+  "mainEntityOfPage": "https://fukushi-hp-hikaku.com/blog/riyosha-futan/",
+  "url": "https://fukushi-hp-hikaku.com/blog/riyosha-futan/",
+  "datePublished": "2026-12-12",
+  "dateModified": "2026-12-12",
+  "articleSection": "福祉の基礎知識",
+  "inLanguage": "ja",
+  "author": {
+    "@type": "Organization",
+    "name": "福祉ホームページ制作比較ガイド編集部",
+    "url": "https://fukushi-hp-hikaku.com/about/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "福祉ホームページ制作比較ガイド",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://fukushi-hp-hikaku.com/favicon-v3-512x512.png"
+    }
+  },
+  "image": "https://fukushi-hp-hikaku.com/assets/images/blog/riyosha-futan.jpg"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ホーム",
+      "item": "https://fukushi-hp-hikaku.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "お役立ち記事",
+      "item": "https://fukushi-hp-hikaku.com/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "福祉の基礎知識",
+      "item": "https://fukushi-hp-hikaku.com/blog/category/fukushi-kiso/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "障害福祉サービスの利用者負担と上限月額｜所得区分・世帯の範囲・食費や家賃の軽減をわかりやすく解説",
+      "item": "https://fukushi-hp-hikaku.com/blog/riyosha-futan/"
+    }
+  ]
+}
+</script>
+</head>
+<body class="blog-page">
+
+<header class="site-header">
+<div class="container site-header__inner">
+<a class="site-header__logo" href="../../">
+<span class="site-header__logo-icon"><img src="../../assets/images/brand/logo.png" alt=""></span>
+<span class="site-header__logo-text">福祉ホームページ制作比較ガイド</span>
+</a>
+
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="global-nav" aria-label="メニューを開閉">
+<span class="nav-toggle__bar"></span>
+<span class="nav-toggle__bar"></span>
+<span class="nav-toggle__bar"></span>
+</button>
+
+<nav class="global-nav" id="global-nav">
+<ul class="global-nav__list">
+<li class="global-nav__item"><a class="global-nav__link" href="../../#comparisons">比較記事</a></li>
+<li class="global-nav__item"><a class="global-nav__link" href="../../blog/">お役立ち記事</a></li>
+<li class="global-nav__item"><a class="global-nav__link" href="../../#criteria">比較基準</a></li>
+<li class="global-nav__item"><a class="global-nav__link" href="../../about/">運営者情報</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<main>
+<div class="container blog-container">
+<nav class="blog-breadcrumb" aria-label="パンくずリスト"><ol><li><a href="../../">ホーム</a></li><li><a href="../../blog/">お役立ち記事</a></li><li><a href="../../blog/category/fukushi-kiso/">福祉の基礎知識</a></li><li aria-current="page">障害福祉サービスの利用者負担と上限月額｜所得区分・世帯の範囲・食費や家賃の軽減をわかりやすく解説</li></ol></nav>
+<article class="blog-article">
+<header class="blog-article__head">
+<a class="blog-cat blog-cat--fukushi-kiso" href="../../blog/category/fukushi-kiso/">福祉の基礎知識</a>
+<h1 class="blog-article__title">障害福祉サービスの利用者負担と上限月額｜所得区分・世帯の範囲・食費や家賃の軽減をわかりやすく解説</h1>
+<p class="blog-article__meta">
+<span>公開日 <time datetime="2026-12-12">2026年12月12日</time></span>
+
+<span>読了目安 約4分</span>
+<span>執筆・編集 <a href="../../about/">福祉ホームページ制作比較ガイド編集部</a></span>
+</p>
+<figure class="blog-article__cover"><img src="../../assets/images/blog/riyosha-futan.jpg" alt="" width="1200" height="630" fetchpriority="high"></figure>
+<p class="blog-article__lead">「障害福祉サービスを使うと、毎月いくらかかるの？」――利用を考える方や家族にとって、費用は大きな関心ごとです。障害福祉サービスには、所得に応じて1か月に支払う金額の上限が決まっている仕組みがあり、実際には多くの方が無料または低額で利用しています。</p>
+</header>
+<div class="blog-summary"><p class="blog-summary__title">この記事でわかること</p><ul><li>利用者負担の原則と、負担上限月額の仕組み</li><li>所得区分ごとの上限額と、世帯の範囲</li><li>障害児の場合と、3〜5歳の無償化</li><li>食費・家賃などの実費と、その軽減策</li></ul></div>
+<nav class="blog-toc" aria-label="目次"><p class="blog-toc__title">目次</p><ol><li><a href="#sec-1">利用者負担の原則</a></li><li><a href="#sec-2">障害者（18歳以上）の負担上限月額</a></li><li><a href="#sec-3">障害児の負担上限月額</a></li><li><a href="#sec-4">複数のサービスや家族で利用する場合</a></li><li><a href="#sec-5">実費負担と、その軽減策</a></li><li><a href="#sec-6">事業所の立場から：費用の伝え方</a></li><li><a href="#sec-7">まとめ</a></li></ol></nav>
+<div class="blog-body">
+<h2 id="sec-1">利用者負担の原則</h2>
+<p>障害福祉サービスの利用者負担は、サービスにかかる費用の<strong>1割</strong>が原則です。ただし、所得に応じて<strong>1か月あたりの負担上限月額</strong>が設けられており、1割の金額が上限額を超える場合は、上限額までの支払いで済みます。上限額よりも1割の金額のほうが低い場合は、その金額を支払います。</p>
+<div class="blog-box blog-box--point"><p class="blog-box__title">利用料の説明は、ホームページで先に伝えておくと安心されます</p><p>「無料で使えるのか」は、多くの人が最初に知りたいことです。わかりやすく載せられる制作会社は、<a href="../../comparisons/welfare-comparison.html">福祉事業所向けの比較記事</a>で探せます。</p>
+<ul class="blog-list"><li><strong><a href="../../comparisons/welfare-comparison.html">福祉事業所向けホームページ制作会社比較を見る ›</a></strong></li></ul></div>
+<h2 id="sec-2">障害者（18歳以上）の負担上限月額</h2>
+<div class="blog-table-wrap"><table class="blog-table"><thead><tr><th scope="col">区分</th><th scope="col">世帯の収入状況</th><th scope="col">負担上限月額</th></tr></thead><tbody><tr><th scope="row">生活保護</th><td>生活保護受給世帯</td><td>0円</td></tr><tr><th scope="row">低所得</th><td>市町村民税非課税世帯</td><td>0円</td></tr><tr><th scope="row">一般1</th><td>市町村民税課税世帯（所得割16万円未満）</td><td>9,300円</td></tr><tr><th scope="row">一般2</th><td>上記以外</td><td>37,200円</td></tr></tbody></table></div>
+<p>※入所施設を利用する20歳以上の方、グループホームを利用する方は、市町村民税課税世帯の場合「一般2」の扱いになります。</p>
+<p><strong>世帯の範囲は、本人とその配偶者</strong>です。親やきょうだいと同居していても、その収入は判断に含まれません。障害基礎年金のみの収入で市町村民税が非課税となっている方は「低所得」に該当し、負担は0円になります。</p>
+<h2 id="sec-3">障害児の負担上限月額</h2>
+<p>障害児の場合、所得を判断する世帯の範囲は、<strong>保護者の属する世帯（住民基本台帳上の世帯）</strong>です。</p>
+<div class="blog-table-wrap"><table class="blog-table"><thead><tr><th scope="col">区分</th><th scope="col">世帯の収入状況</th><th scope="col">負担上限月額</th></tr></thead><tbody><tr><th scope="row">生活保護</th><td>生活保護受給世帯</td><td>0円</td></tr><tr><th scope="row">低所得</th><td>市町村民税非課税世帯</td><td>0円</td></tr><tr><th scope="row">一般1</th><td>市町村民税課税世帯（所得割28万円未満）</td><td>通所・訪問：4,600円／入所：9,300円</td></tr><tr><th scope="row">一般2</th><td>上記以外</td><td>37,200円</td></tr></tbody></table></div>
+<h3>3〜5歳の無償化</h3>
+<p>就学前の障害児の発達支援は、満3歳になって初めての4月1日から3年間、利用者負担が無償化されています。児童発達支援などを利用する3〜5歳の子どもは、所得にかかわらず利用者負担がかかりません（食費などの実費は除く）。</p>
+<h2 id="sec-4">複数のサービスや家族で利用する場合</h2>
+<ul class="blog-list"><li><strong>上限額は利用するサービスの合計に適用</strong>：複数のサービスを使っても、1か月の負担は上限額まで</li><li><strong>上限額管理</strong>：複数の事業所を利用する場合、上限額管理事業所が負担額を調整する</li><li><strong>高額障害福祉サービス等給付費</strong>：同じ世帯で障害福祉サービスを利用する人が複数いる場合や、介護保険サービスと併用している場合などに、世帯の負担額の合計が基準額を超えた分が払い戻される仕組みがある</li></ul>
+<h2 id="sec-5">実費負担と、その軽減策</h2>
+<p>利用者負担とは別に、次のような費用は実費負担になります。</p>
+<div class="blog-table-wrap"><table class="blog-table"><thead><tr><th scope="col">実費の例</th><th scope="col">主なサービス</th><th scope="col">軽減策</th></tr></thead><tbody><tr><th scope="row">食費</th><td>通所サービス、入所施設、短期入所</td><td>低所得などの方は、食事提供にかかる人件費相当分が軽減される（食費の負担軽減）</td></tr><tr><th scope="row">家賃</th><td>グループホーム</td><td>生活保護・低所得の方に、月額1万円を上限とする補足給付（特定障害者特別給付費）</td></tr><tr><th scope="row">光熱水費</th><td>入所施設、グループホーム、短期入所</td><td>入所施設の場合、補足給付により一定の手元金が残るよう軽減</td></tr><tr><th scope="row">日用品費・教養娯楽費</th><td>各サービス</td><td>なし（事業所ごとに設定）</td></tr><tr><th scope="row">創作活動の材料費</th><td>生活介護など</td><td>なし（事業所ごとに設定）</td></tr></tbody></table></div>
+<div class="blog-box blog-box--info"><p class="blog-box__title">事業所の料金表で確認を</p><p>実費の金額や内訳は事業所によって異なります。契約前に重要事項説明書で、月々の実費の目安を確認しておきましょう。</p></div>
+<h2 id="sec-6">事業所の立場から：費用の伝え方</h2>
+<p>利用を検討している方や家族は、ホームページで「費用」のページを必ず確認します。次の点をわかりやすく載せておくと、問い合わせにつながりやすくなります。</p>
+<ul class="blog-list"><li>利用者負担には所得に応じた上限があり、多くの方が無料または低額で利用していること</li><li>食費、家賃、日用品費などの実費の金額と内訳</li><li>グループホームの場合は、補足給付の対象になる場合の月額の目安</li><li>「詳しくはお気軽にご相談ください」という案内と、問い合わせ先</li></ul>
+<h2 id="sec-7">まとめ</h2>
+<p>障害福祉サービスの利用者負担は原則1割ですが、所得に応じた負担上限月額があり、生活保護・市町村民税非課税の世帯は0円です。18歳以上の方の世帯の範囲は本人と配偶者のみで、障害児の場合は保護者の世帯で判断します。</p>
+<p>食費や家賃などの実費は別にかかりますが、低所得の方には軽減策があります。具体的な金額は市町村や事業所によって異なるため、窓口や事業所で確認しましょう。受給者証の申請の流れは「<a href="../../blog/jukyushasho/">障害福祉サービス受給者証の取り方</a>」で解説しています。</p>
+<div class="blog-box blog-box--info"><p class="blog-box__title">費用の不安を減らすホームページを、作るなら</p><p>利用者負担の上限や、実費の内訳を丁寧に載せたい場合は、ページを分けて載せられるかも大切です。<a href="../../comparisons/welfare-comparison.html">福祉事業所向けホームページ制作会社比較</a>で、各社のページ数と費用を確認してみてください。</p>
+<ul class="blog-list"><li><strong><a href="../../comparisons/welfare-comparison.html">福祉事業所向けホームページ制作会社比較を見る ›</a></strong></li></ul></div>
+</div>
+<section class="blog-faq" id="faq"><h2>よくある質問</h2><details class="blog-faq__item"><summary>複数のサービスを使うと、それぞれに上限額がかかりますか？</summary><div class="blog-faq__a"><p>負担上限月額は、利用するサービスの合計に対して適用されます。たとえば生活介護と短期入所を併用しても、1か月の利用者負担は上限額までです。複数の事業所を使う場合は、上限額を管理する事業所（上限額管理事業所）が調整します。</p></div></details><details class="blog-faq__item"><summary>家族に収入があると、本人の負担が増えますか？</summary><div class="blog-faq__a"><p>18歳以上の方の場合、所得を判断する世帯の範囲は本人とその配偶者のみです。親やきょうだいの収入は含まれません。障害児の場合は、保護者の属する世帯（住民基本台帳上の世帯）の所得で判断します。</p></div></details><details class="blog-faq__item"><summary>上限額の区分はいつ見直されますか？</summary><div class="blog-faq__a"><p>前年の所得などにもとづいて、毎年度（多くの市町村では7月ごろ）見直されます。就職して収入が増えた場合などは、翌年度に区分が変わることがあります。</p></div></details></section>
+<section class="blog-sources"><h2>参考資料・出典</h2><ul><li><a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/service/naiyou.html" target="_blank" rel="noopener">厚生労働省「障害福祉サービスについて」</a></li><li><a href="https://www.wam.go.jp/content/wamnet/sppub/syogai/handbook/service/c078-p02-02-Shogai-06.html" target="_blank" rel="noopener">WAM NET「障害福祉サービスの内容：生活介護」（利用者負担の説明）</a></li><li><a href="https://www.wam.go.jp/content/wamnet/sppub/syogai/handbook/service/c078-p02-02-Shogai-13.html" target="_blank" rel="noopener">WAM NET「障害福祉サービスの内容：短期入所」（実費負担の説明）</a></li></ul><p class="blog-sources__note">制度・料金・統計は改定される場合があります。最新の内容は各出典の公式情報でご確認ください。</p></section>
+<aside class="blog-cta"><p class="blog-cta__title">業種別にホームページ制作会社を比較する</p><p>料金・対応範囲・公開後のサポートを、公式情報をもとに整理しています。</p><ul><li><a href="../../comparisons/welfare-comparison.html">福祉事業所向けホームページ制作会社比較 ›</a></li><li><a href="../../comparisons/group-home-comparison.html">障害者グループホーム向けホームページ制作会社比較 ›</a></li><li><a href="../../comparisons/b-type-comparison.html">就労継続支援B型向けホームページ制作会社比較 ›</a></li><li><a href="../../comparisons/shuro-iko-comparison.html">就労移行支援向けホームページ制作会社比較 ›</a></li><li><a href="../../comparisons/houkago-day-comparison.html">放課後等デイサービス向けホームページ制作会社比較 ›</a></li><li><a href="../../comparisons/jihatsu-comparison.html">児童発達支援向けホームページ制作会社比較 ›</a></li><li><a href="../../comparisons/a-type-comparison.html">就労継続支援A型向けホームページ制作会社比較 ›</a></li><li><a href="../../comparisons/seikatsu-kaigo-comparison.html">生活介護向けホームページ制作会社比較 ›</a></li><li><a href="../../comparisons/soudan-shien-comparison.html">相談支援事業所向けホームページ制作会社比較 ›</a></li></ul></aside>
+</article>
+<section class="blog-related"><h2 class="blog-related__title">あわせて読みたい</h2><div class="blog-grid"><a class="blog-card blog-card--fukushi-kiso" href="../../blog/jukyushasho/">
+<span class="blog-card__thumb"><img src="../../assets/images/blog/jukyushasho-sm.jpg" alt="" width="600" height="315" loading="lazy" decoding="async"></span>
+<span class="blog-card__body">
+<span class="blog-cat blog-cat--fukushi-kiso">福祉の基礎知識</span>
+<h3 class="blog-card__title">障害福祉サービス受給者証の取り方｜申請から利用開始までの流れ・必要書類・期間の目安</h3>
+<p class="blog-card__desc">障害福祉サービスを利用するために必要な「受給者証」の取り方を解説。市町村への相談・申請、認定調査、障害支援区分の認定、サービス等利用計画案、支給決定、事業所との契約まで、利用開始までの流れと必要書類、期間の目安をまとめました。</p>
+<span class="blog-card__foot"><span class="blog-card__meta"><time datetime="2026-12-05">2026年12月5日</time>更新</span><span class="blog-card__more">記事を読む<span aria-hidden="true"> →</span></span></span>
+</span>
+</a>
+<a class="blog-card blog-card--fukushi-kiso" href="../../blog/group-home-types/">
+<span class="blog-card__thumb"><img src="../../assets/images/blog/group-home-types-sm.jpg" alt="" width="600" height="315" loading="lazy" decoding="async"></span>
+<span class="blog-card__body">
+<span class="blog-cat blog-cat--fukushi-kiso">福祉の基礎知識</span>
+<h3 class="blog-card__title">障害者グループホーム（共同生活援助）の種類と違い｜介護サービス包括型・日中サービス支援型・外部サービス利用型</h3>
+<p class="blog-card__desc">障害者グループホーム（共同生活援助）の3つの類型「介護サービス包括型」「日中サービス支援型」「外部サービス利用型」とサテライト型住居の違いを解説。地域連携推進会議など近年の制度変更や、入居希望者に伝わるホームページのポイントも紹介します。</p>
+<span class="blog-card__foot"><span class="blog-card__meta"><time datetime="2026-05-19">2026年5月19日</time>更新</span><span class="blog-card__more">記事を読む<span aria-hidden="true"> →</span></span></span>
+</span>
+</a>
+<a class="blog-card blog-card--fukushi-kiso" href="../../blog/seikatsu-kaigo/">
+<span class="blog-card__thumb"><img src="../../assets/images/blog/seikatsu-kaigo-sm.jpg" alt="" width="600" height="315" loading="lazy" decoding="async"></span>
+<span class="blog-card__body">
+<span class="blog-cat blog-cat--fukushi-kiso">福祉の基礎知識</span>
+<h3 class="blog-card__title">生活介護とは？対象者（障害支援区分）・支援内容・利用料と、2024年度改定の時間区分</h3>
+<p class="blog-card__desc">障害者総合支援法の生活介護について、対象となる障害支援区分（区分3以上、50歳以上は区分2以上）、日中の支援内容、利用料と実費、2024年度報酬改定で導入されたサービス提供時間ごとの基本報酬までわかりやすく解説します。</p>
+<span class="blog-card__foot"><span class="blog-card__meta"><time datetime="2026-11-10">2026年11月10日</time>更新</span><span class="blog-card__more">記事を読む<span aria-hidden="true"> →</span></span></span>
+</span>
+</a></div></section>
+</div>
+</main>
+
+<footer class="site-footer">
+<div class="container">
+<p class="site-footer__sitename">福祉ホームページ制作比較ガイド</p>
+<nav class="site-footer__nav" aria-label="フッターナビゲーション">
+<ul>
+<li><a href="../../">トップページ</a></li>
+<li><a href="../../#comparisons">比較記事一覧</a></li>
+<li><a href="../../blog/">お役立ち記事</a></li>
+<li><a href="../../blog/category/fukushi-kiso/">福祉の基礎知識</a></li>
+<li><a href="../../blog/category/security/">セキュリティ対策</a></li>
+<li><a href="../../blog/category/hp-seisaku/">ホームページ制作の基礎</a></li>
+<li><a href="../../blog/category/unei/">集客・採用・運用</a></li>
+<li><a href="../../about/">運営者情報・編集方針</a></li>
+</ul>
+</nav>
+<p class="site-footer__disclaimer">掲載情報は作成時点の公式情報をもとにしています。契約前に各社公式サイトで最新情報をご確認ください。</p>
+<p class="site-footer__disclosure">当サイトは、掲載企業の一社である福祉ITパートナーの関連会社が運営しています。</p>
+<p class="site-footer__copyright">&copy; 福祉ホームページ制作比較ガイド</p>
+</div>
+</footer>
+
+<script src="../../assets/js/main.js"></script>
+</body>
+</html>
