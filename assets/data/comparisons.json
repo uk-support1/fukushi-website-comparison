@@ -204,5 +204,20 @@
       "sub": "1年間の費用と代行の範囲"
     },
     "blogCta": false
+  },
+  {
+    "slug": "douga-seisaku",
+    "file": "comparisons/douga-seisaku-comparison.html",
+    "title": "福祉事業所の動画制作｜依頼先の比較",
+    "cardTitle": "動画制作の依頼先",
+    "desc": "撮影して作る紹介動画から、撮影なしのAI動画・説明動画まで、6つの依頼先を1本目の費用と作り方で比較。",
+    "companies": 6,
+    "countLabel": "6つの依頼先を比較",
+    "infoDate": "2026年12月時点",
+    "cover": {
+      "catch": "動画制作／依頼先の比較",
+      "sub": "費用と作り方（撮影あり・なし）"
+    },
+    "blogCta": false
   }
 ]
