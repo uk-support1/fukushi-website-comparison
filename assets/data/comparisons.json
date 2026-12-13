@@ -219,5 +219,20 @@
       "sub": "費用と作り方（撮影あり・なし）"
     },
     "blogCta": false
+  },
+  {
+    "slug": "saiyo-site",
+    "file": "comparisons/saiyo-site-comparison.html",
+    "title": "福祉事業所の採用ページの作り方｜4つのサービスを比較",
+    "cardTitle": "採用ページの作り方",
+    "desc": "無料の採用ページ作成ツールから、介護施設専用デザインの採用サイトまで、4つのサービスを1年間の費用と求人検索への連携で比較。",
+    "companies": 4,
+    "countLabel": "4つのサービスを比較",
+    "infoDate": "2026年12月時点",
+    "cover": {
+      "catch": "採用ページ／作り方の比較",
+      "sub": "1年間の費用と求人検索への連携"
+    },
+    "blogCta": false
   }
 ]

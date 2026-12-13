@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Admin analytics exclusion: must run before gtag.js (?analytics=off / ?analytics=on) -->
+<script>
+(function(){
+  var ID='G-KNYX0KWWLY',K='ga_exclude',m=null,err=false,note=null;
+  function hasCk(){try{return /(?:^|;\s*)ga_exclude=1(?:;|$)/.test(document.cookie)}catch(e){return false}}
+  function hasLs(){try{return localStorage.getItem(K)==='1'}catch(e){return false}}
+  function isOn(){return hasCk()||hasLs()}
+  function put(v){
+    try{document.cookie=K+'='+(v?'1':'')+'; Path=/; SameSite=Lax; Max-Age='+(v?34560000:0)+(location.protocol==='https:'?'; Secure':'')}catch(e){}
+    try{if(v)localStorage.setItem(K,'1');else localStorage.removeItem(K)}catch(e){}
+  }
+  var q=location.search;
+  if(q.length>1){
+    var parts=q.slice(1).split('&'),keep=[];
+    for(var i=0;i<parts.length;i++){
+      var kv=parts[i].split('='),key=kv[0];
+      try{key=decodeURIComponent(key)}catch(e){}
+      var val=kv.slice(1).join('=');
+      if(key==='analytics'&&(val==='off'||val==='on'))m=val;else keep.push(parts[i]);
+    }
+    if(m){
+      put(m==='off');
+      err=m==='off'?!isOn():isOn();
+      note=err?'設定を保存できませんでした。ブラウザのCookie設定をご確認ください':m==='off'?'このブラウザはアクセス解析から除外されました':'アクセス解析の除外設定を解除しました';
+      try{history.replaceState(history.state,'',location.pathname+(keep.length?'?'+keep.join('&'):'')+location.hash)}catch(e){}
+    }
+  }
+  if(isOn()){window['ga-disable-'+ID]=true;if(!m)put(true)}
+  else if(m==='off'){window['ga-disable-'+ID]=true}
+  if(note){
+    var show=function(){
+      var d=document.createElement('div');
+      d.setAttribute('role','status');
+      d.textContent=note;
+      d.style.cssText='position:fixed;left:50%;bottom:20px;transform:translateX(-50%);max-width:calc(100% - 32px);padding:10px 16px;border-radius:6px;color:#fff;font:13px/1.6 sans-serif;z-index:2147483647;pointer-events:none;box-shadow:0 2px 8px rgba(0,0,0,.25);background:'+(err?'#b3401f':'#1e493c');
+      document.body.appendChild(d);
+      setTimeout(function(){if(d.parentNode)d.parentNode.removeChild(d)},4000);
+    };
+    if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',show);else show();
+  }
+})();
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KNYX0KWWLY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-KNYX0KWWLY');
+</script>
+
+<title>福祉事業所の採用ページの作り方｜4つのサービスを費用で比較（2026年版）｜福祉ホームページ制作比較ガイド</title>
+<meta name="description" content="福祉事業所の採用ページ・採用サイトを作れる4つのサービス（Airワーク 採用管理・engage・xFactory・採用係長）を、1年間の費用、Indeedなど求人検索への連携、福祉向けのつくりで比較。今のホームページに採用ページを足す方法と、載せたい5つのことも。">
+<link rel="canonical" href="https://fukushi-hp-hikaku.com/comparisons/saiyo-site-comparison.html">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="福祉事業所の採用ページの作り方｜4つのサービスを費用で比較（2026年版）">
+<meta property="og:description" content="福祉事業所の採用ページ・採用サイトを作れる4つのサービス（Airワーク 採用管理・engage・xFactory・採用係長）を、1年間の費用、Indeedなど求人検索への連携、福祉向けのつくりで比較。今のホームページに採用ページを足す方法と、載せたい5つのことも。">
+<meta property="og:url" content="https://fukushi-hp-hikaku.com/comparisons/saiyo-site-comparison.html">
+<meta property="og:site_name" content="福祉ホームページ制作比較ガイド">
+<meta property="og:image" content="https://fukushi-hp-hikaku.com/assets/images/comparisons/saiyo-site/card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="福祉事業所の採用ページの作り方｜4つのサービスを費用で比較（2026年版）">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "headline": "福祉事業所の採用ページの作り方｜4つのサービスを費用で比較（2026年版）",
+  "url": "https://fukushi-hp-hikaku.com/comparisons/saiyo-site-comparison.html",
+  "datePublished": "2026-12-13",
+  "dateModified": "2026-12-13",
+  "image": "https://fukushi-hp-hikaku.com/assets/images/comparisons/saiyo-site/card.jpg",
+  "publisher": {
+    "@type": "Organization",
+    "name": "福祉ホームページ制作比較ガイド"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://fukushi-hp-hikaku.com/" },
+    { "@type": "ListItem", "position": 2, "name": "採用ページの作り方の比較", "item": "https://fukushi-hp-hikaku.com/comparisons/saiyo-site-comparison.html" }
+  ]
+}
+</script>
+
+<link rel="icon" href="../favicon.ico?v=3" sizes="any">
+<link rel="icon" type="image/png" sizes="16x16" href="../favicon-v3-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-v3-32x32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="../favicon-v3-48x48.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon-v3.png">
+<link rel="icon" type="image/png" sizes="192x192" href="https://fukushi-hp-hikaku.com/favicon-v3-192x192.png">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="theme-color" content="#1e493c">
+
+<link rel="stylesheet" href="../assets/css/base.css">
+<link rel="stylesheet" href="../assets/css/comparison.css">
+<link rel="stylesheet" href="../assets/css/theme-bright.css">
+</head>
+<body class="cw-page cw-theme-bright">
+
+<header class="site-header">
+<div class="container site-header__inner">
+<a class="site-header__logo" href="../">
+<span class="site-header__logo-icon"><img src="../assets/images/brand/logo.png" alt=""></span>
+<span class="site-header__logo-text">福祉ホームページ制作比較ガイド</span>
+</a>
+
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="global-nav">
+<span class="nav-toggle__bar"></span>
+<span class="nav-toggle__bar"></span>
+<span class="nav-toggle__bar"></span>
+</button>
+
+<nav class="global-nav" id="global-nav">
+<ul class="global-nav__list">
+<li class="global-nav__item"><a class="global-nav__link" href="../#comparisons">比較記事</a></li>
+<li class="global-nav__item"><a class="global-nav__link" href="../blog/">お役立ち記事</a></li>
+<li class="global-nav__item"><a class="global-nav__link" href="../#criteria">比較基準</a></li>
+<li class="global-nav__item"><a class="global-nav__link" href="../about/">運営者情報</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<main>
+
+  <!-- ===== ヒーロー ===== -->
+  <section class="cwb-hero">
+    <div class="container">
+      <div class="cwb-hero-inner">
+        <div>
+          <p class="cwb-hero-tag">採用の比較</p>
+          <h1>福祉事業所の採用ページ<br>作れる4つのサービスを比較（2026年版）</h1>
+          <p class="cwb-hero-lead">無料の採用ページ作成ツールから、介護施設専用デザインの採用サイトまで</p>
+          <p class="cwb-hero-note">2026年12月13日時点の公式情報をもとに比較</p>
+          <a href="#compare-table" class="btn">まず比較表を見る</a>
+        </div>
+        <div class="cwb-hero-visual">
+          <ul class="cwb-hero-stats">
+            <li><strong>0円</strong>無料ツールで採用ページを作る</li>
+            <li><strong>5.5万円</strong>介護施設専用デザインの採用サイト（買い切り）</li>
+            <li><strong>連携</strong>Indeedなどの求人検索に載るかを確認</li>
+            <li><strong>中身</strong>仕事内容・1日の流れ・職場の様子が決め手</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 導入文・目次 ===== -->
+  <section class="cw-section cw-section--tight">
+    <div class="container">
+      <div class="cw-wrap">
+        <p>求人サイトに載せた求人を見て、応募の前に事業所の名前で検索する求職者は少なくありません。そのときに、<strong>仕事内容や職場の様子が分かる採用ページ</strong>があるかどうかで、応募するかどうかが変わることがあります。「<a href="kyujin-site-comparison.html">求人の出し先の比較</a>」でも紹介したとおり、自社の採用ページは、求人サイト・紹介と並ぶ採用の入り口のひとつです。</p>
+        <p>この記事では、福祉事業所が採用ページを用意するときに使える<strong>4つのサービス</strong>（Airワーク 採用管理／engage／xFactory／採用係長）について、公式サイトで確認できた1年間の費用と、求人検索サービスへの連携を比べます。あわせて、今あるホームページに採用ページを足す方法も紹介します。</p>
+        <p>掲載順は、<strong>1年間の費用（税込相当）の安い順</strong>です。運営の関連会社である福祉ITパートナーは、採用ページ・採用サイトの制作を料金プランとして公開していないため、この記事には掲載していません。</p>
+
+        <h2 class="cw-toc-title">目次</h2>
+        <div class="cw-toc-box">
+          <nav class="cw-toc" aria-label="目次">
+            <a href="#two-ways"><span class="num">1．</span><span class="label">採用ページを用意する2つの方法</span><span class="arrow">›</span></a>
+            <a href="#compare-table"><span class="num">2．</span><span class="label">4つのサービスの比較表</span><span class="arrow">›</span></a>
+            <a href="#by-purpose"><span class="num">3．</span><span class="label">目的別に選ぶ</span><span class="arrow">›</span></a>
+            <a href="#companies"><span class="num">4．</span><span class="label">4つの費用・特徴</span><span class="arrow">›</span></a>
+            <a href="#how-to-write"><span class="num">5．</span><span class="label">福祉の採用ページに載せたい5つのこと</span><span class="arrow">›</span></a>
+            <a href="#summary"><span class="num">6．</span><span class="label">まとめ｜無料で始めて、伝わる中身に時間をかける</span><span class="arrow">›</span></a>
+            <a href="#faq"><span class="num">7．</span><span class="label">よくある質問</span><span class="arrow">›</span></a>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 1．2つの方法 ===== -->
+  <section class="cw-section cw-section--tight" id="two-ways">
+    <div class="container">
+      <div class="cw-wrap-wide">
+        <div class="cwb-chapter">
+          <h2>1．採用ページを用意する2つの方法</h2>
+          <p class="cwb-chapter-sub">今のホームページに足すか、採用専用のサービスを使うか</p>
+        </div>
+      </div>
+      <div class="cw-wrap-wide">
+        <div class="cw-guide-grid">
+          <div class="cw-guide-card"><h3>A．今のホームページに採用ページを足す</h3><p>事業所のホームページに「採用情報」のページを1枚加える方法です。事業所の紹介と同じ場所で、理念や支援の様子と合わせて伝えられます。費用は、自分で更新できる仕組みなら0円、制作会社に頼む場合はページ追加の見積りになります。ただし、このページだけではIndeedなどの求人検索に自動では載りません。</p></div>
+          <div class="cw-guide-card"><h3>B．採用ページ専用のサービスを使う</h3><p>この記事で比べる4つのサービスです。求人の作成・応募者の管理とセットになっているものが多く、求人検索サービスに自動で連携できるものもあります。今のホームページの「採用情報」から、このページへリンクする使い方もできます。</p></div>
+        </div>
+        <div class="cw-note">
+          <p>※ホームページの中で採用ページをどう作るかは、お役立ち記事「<a href="../blog/recruit-website/">採用につながるホームページ</a>」で詳しく解説しています。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 2．比較表 ===== -->
+  <section class="cw-section cw-section--tight" id="compare-table">
+    <div class="container">
+      <div class="cw-wrap-wide">
+        <div class="cw-banner cw-banner--overlay cw-chapter-banner cwb-chapter-banner">
+          <img src="../assets/images/comparisons/bright/chapter-compare.jpg" alt="職員2人が色とりどりのカードを並べて見比べているイラスト" width="1130" height="377" loading="lazy">
+          <div class="cw-banner-scrim"></div>
+          <div class="cw-banner-text">
+            <h2>2．4つのサービスの比較表</h2>
+          </div>
+        </div>
+        <p class="cw-section-lead">費用は、採用ページを1年間使う場合の目安です（税込相当。税別表示は10％を加えた額）。◎○△は、下の凡例の基準で、公式サイトの記載にもとづいて評価しています。</p>
+        <p class="cw-matrix-hint">← 左右にスライドして比較できます →</p>
+        <div class="cw-matrix-wrap">
+          <table class="cw-matrix-table">
+            <thead>
+              <tr>
+                <th scope="col"><span class="cw-matrix-sub">項目</span></th>
+                <th scope="col"><span class="cw-matrix-name">Airワーク 採用管理</span><span class="cw-matrix-type">無料の作成ツール</span></th>
+                <th scope="col"><span class="cw-matrix-name">engage</span><span class="cw-matrix-type">無料の作成ツール</span></th>
+                <th scope="col"><span class="cw-matrix-name">xFactory</span><span class="cw-matrix-type">介護施設専用の採用サイト</span></th>
+                <th scope="col"><span class="cw-matrix-name">採用係長</span><span class="cw-matrix-type">有料の作成ツール</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">1年間の費用の目安<span class="cw-matrix-sub">税込相当</span></th>
+                <td class="cw-matrix-price cw-matrix-best"><span class="cw-price-total">0円</span><span class="cw-price-break">採用ページ・求人作成・応募者管理が無料。期間の制限なし</span></td>
+                <td class="cw-matrix-price cw-matrix-best"><span class="cw-price-total">0円</span><span class="cw-price-break">採用ページ・求人掲載（上限なし）・応募者管理が無料</span></td>
+                <td class="cw-matrix-price"><span class="cw-price-total">55,000円</span><span class="cw-price-break">採用サイト単品・買い切り（税別50,000円）。更新サポートは任意で月3,300円～</span></td>
+                <td class="cw-matrix-price"><span class="cw-price-total">129,360円</span><span class="cw-price-break">スモールプラン・1年契約（税別月9,800円×12か月）。無料のトライアルもあり</span></td>
+              </tr>
+              <tr>
+                <th scope="row">有料オプション</th>
+                <td class="cw-matrix-text">Indeed PLUS（クリック課金、3,000円から）</td>
+                <td class="cw-matrix-text">engage Premium（料金は公式ページに記載なし）</td>
+                <td class="cw-matrix-text">採用動画とマニュアル動画のセットは162,800円</td>
+                <td class="cw-matrix-text">広告運用・採用代行は別料金</td>
+              </tr>
+              <tr>
+                <th scope="row">求人検索への連携</th>
+                <td class="cw-matrix-eval cw-matrix-best"><span class="cw-matrix-symbol">◎</span><span class="cw-eval-note">Indeed・Google・Yahoo! JAPANに自動連携</span></td>
+                <td class="cw-matrix-eval"><span class="cw-matrix-symbol">○</span><span class="cw-eval-note">「一括連携」の記載あり（連携先の名前は記載なし）</span></td>
+                <td class="cw-matrix-eval"><span class="cw-matrix-symbol">△</span><span class="cw-eval-note">公式ページに記載なし</span></td>
+                <td class="cw-matrix-eval cw-matrix-best"><span class="cw-matrix-symbol">◎</span><span class="cw-eval-note">求人ボックス・Googleしごと検索・スタンバイなど5つ（審査あり）</span></td>
+              </tr>
+              <tr>
+                <th scope="row">福祉向けのつくり</th>
+                <td class="cw-matrix-eval"><span class="cw-matrix-symbol">△</span><span class="cw-eval-note">全業種向けのデザインテーマ</span></td>
+                <td class="cw-matrix-eval"><span class="cw-matrix-symbol">△</span><span class="cw-eval-note">全業種向け</span></td>
+                <td class="cw-matrix-eval cw-matrix-best"><span class="cw-matrix-symbol">◎</span><span class="cw-eval-note">介護施設専用のデザイン</span></td>
+                <td class="cw-matrix-eval"><span class="cw-matrix-symbol">△</span><span class="cw-eval-note">全業種向け</span></td>
+              </tr>
+              <tr>
+                <th scope="row">こんな事業所に</th>
+                <td class="cw-matrix-text">費用をかけず、Indeedにも載せたい</td>
+                <td class="cw-matrix-text">費用をかけず、求人をたくさん載せたい</td>
+                <td class="cw-matrix-text">福祉らしいデザインの採用サイトを、買い切りで持ちたい</td>
+                <td class="cw-matrix-text">複数の求人検索に載せ、応募者をまとめて管理したい</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="cw-legend">
+          <span><strong>◎</strong>公式サイトに具体的な記載がある</span>
+          <span><strong>○</strong>記載はあるが、具体的な内容は不明</span>
+          <span><strong>△</strong>記載がない、または全業種向け</span>
+        </div>
+        <div class="cw-note">
+          <p>※確認日は2026年12月13日です。◎○△は、各社の公式サイトの記載にもとづく、当サイト編集部の評価です。</p>
+          <p>※求人検索への掲載は、各サービスの掲載基準・審査によっては掲載されない場合があります。</p>
+          <p>※xFactoryの金額には、ドメイン・サーバーの費用は含まれていない可能性があります（公式ページに記載なし）。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 3．目的別 ===== -->
+  <section class="cw-section" id="by-purpose">
+    <div class="container">
+      <div class="cw-wrap-wide">
+        <div class="cw-banner cw-banner--overlay cw-chapter-banner cwb-chapter-banner">
+          <img src="../assets/images/comparisons/bright/chapter-choose.jpg" alt="分かれ道の標識の前で、職員たちが地図を広げて相談しているイラスト" width="1130" height="377" loading="lazy">
+          <div class="cw-banner-scrim"></div>
+          <div class="cw-banner-text">
+            <h2>3．目的別に選ぶ</h2>
+          </div>
+        </div>
+      </div>
+      <div class="cw-wrap-wide">
+        <div class="cw-pick-grid">
+          <div class="cw-purpose-card">
+            <span class="cw-purpose-label">まず費用をかけずに作りたい</span>
+            <div class="cw-purpose-recommend"><span class="cw-purpose-recommend-label">候補：</span><span class="cw-purpose-links"><a class="cw-purpose-btn" href="#airwork">Airワーク 採用管理</a><a class="cw-purpose-btn" href="#engage">engage</a></span></div>
+            <p class="cw-purpose-desc">どちらも採用ページ・求人の作成・応募者の管理を無料で使えます。Indeedへの連携をはっきり書いているのはAirワーク 採用管理です。</p>
+          </div>
+          <div class="cw-purpose-card">
+            <span class="cw-purpose-label">福祉らしいデザインで、きちんと作りたい</span>
+            <div class="cw-purpose-recommend"><span class="cw-purpose-recommend-label">候補：</span><span class="cw-purpose-links"><a class="cw-purpose-btn" href="#xfactory">xFactory</a></span></div>
+            <p class="cw-purpose-desc">介護施設専用デザインの採用サイトを、5.5万円の買い切りで作れます。仕事内容を説明する動画とのセットもあります。</p>
+          </div>
+          <div class="cw-purpose-card">
+            <span class="cw-purpose-label">いくつもの求人検索に載せたい</span>
+            <div class="cw-purpose-recommend"><span class="cw-purpose-recommend-label">候補：</span><span class="cw-purpose-links"><a class="cw-purpose-btn" href="#saiyo-kakaricho">採用係長</a></span></div>
+            <p class="cw-purpose-desc">求人ボックス・Googleしごと検索・スタンバイなど5つの求人検索に連携できます。応募者を全員見るには有料プランが必要です。</p>
+          </div>
+          <div class="cw-purpose-card">
+            <span class="cw-purpose-label">事業所の紹介と一緒に見てほしい</span>
+            <div class="cw-purpose-recommend"><span class="cw-purpose-recommend-label">方法：</span><span class="cw-purpose-links"><a class="cw-purpose-btn" href="#two-ways">今のホームページに足す</a></span></div>
+            <p class="cw-purpose-desc">理念や支援の様子と同じ場所で伝えられます。求人検索に載せたい場合は、上のサービスと組み合わせます。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 4．各サービスの費用・特徴 ===== -->
+  <section class="cw-section cw-section--tight" id="companies">
+    <div class="container">
+      <div class="cw-wrap-wide">
+        <div class="cwb-chapter">
+          <h2>4．4つの費用・特徴</h2>
+          <p class="cwb-chapter-sub">良い点と注意点を、同じ基準で整理</p>
+        </div>
+      </div>
+      <div class="cw-wrap">
+        <div class="cw-company" id="airwork">
+          <span class="cw-company-type">無料の作成ツール</span>
+          <h2>Airワーク 採用管理</h2>
+          <p class="cw-company-lead">採用ホームページの作成、求人の作成・公開、応募者とのやりとりを無料で使える採用管理サービスです。デザインテーマとメイン画像を選んで作り、スマートフォンでの表示にも対応しています。作った求人は、Indeed・Google・Yahoo! JAPANに自動で連携されます。</p>
+          <div class="cw-spec-grid cw-spec-grid--price">
+            <div class="cw-spec-item cw-spec-item--main"><span class="cw-spec-label">1年間の費用の目安</span><span class="cw-spec-value cw-spec-value--main">0円</span></div>
+            <div class="cw-spec-item"><span class="cw-spec-label">無料の範囲</span><span class="cw-spec-value cw-spec-value--sub">応募・採用があっても追加費用なし。利用期間の制限なし</span></div>
+            <div class="cw-spec-item"><span class="cw-spec-label">有料オプション</span><span class="cw-spec-value cw-spec-value--sub">Indeed PLUS（クリック課金、3,000円から。税込・税別の記載なし）</span></div>
+          </div>
+          <h3>良い点</h3>
+          <ul><li>採用ページから応募者の管理まで、無料で一通りそろう</li><li>Indeedなどへの連携を公式に明記している</li><li>求人の作成時に、最低賃金など法令に関わる点を確認する機能がある</li></ul>
+          <h3>注意点</h3>
+          <ul><li>全業種向けのデザインテーマで、福祉向けのつくりではない</li><li>Indeedへの掲載は、Indeedの規約・掲載基準によっては掲載されない場合がある</li></ul>
+          <div class="cw-btn-row">
+            <a href="https://ats.rct.airwork.net/price" class="btn btn--outline" target="_blank" rel="noopener noreferrer">Airワーク 採用管理の料金ページを見る ↗</a>
+          </div>
+        </div>
+
+        <div class="cw-company" id="engage">
+          <span class="cw-company-type">無料の作成ツール</span>
+          <h2>engage（株式会社エンゲージ）</h2>
+          <p class="cw-company-lead">採用ページと求人の作成、応募者の管理を無料で使える採用サービスです。求人の掲載数に上限はなく、何名採用しても料金はかかりません。公式サイトでは「80万社が導入済み」とされています。</p>
+          <div class="cw-spec-grid cw-spec-grid--price">
+            <div class="cw-spec-item cw-spec-item--main"><span class="cw-spec-label">1年間の費用の目安</span><span class="cw-spec-value cw-spec-value--main">0円</span></div>
+            <div class="cw-spec-item"><span class="cw-spec-label">無料の範囲</span><span class="cw-spec-value cw-spec-value--sub">求人掲載は上限なし。情報の更新・修正も無料</span></div>
+            <div class="cw-spec-item"><span class="cw-spec-label">有料オプション</span><span class="cw-spec-value cw-spec-value--sub">engage Premium（チケットは1年間有効。料金は公式ページに記載なし）</span></div>
+          </div>
+          <h3>良い点</h3>
+          <ul><li>求人の数が多い事業所でも、無料のまま使える</li><li>最短15分で掲載できるとされ、始めやすい</li></ul>
+          <h3>注意点</h3>
+          <ul><li>求人の「一括連携」の連携先は、確認したページでは名前が分からなかった</li><li>全業種向けのサービスで、福祉向けのつくりではない</li></ul>
+          <div class="cw-btn-row">
+            <a href="https://en-gage.net/company/page" class="btn btn--outline" target="_blank" rel="noopener noreferrer">engageの公式サイトを見る ↗</a>
+          </div>
+        </div>
+
+        <div class="cw-company" id="xfactory">
+          <span class="cw-company-type">介護施設専用の採用サイト</span>
+          <h2>xFactory（合同会社temp）</h2>
+          <p class="cw-company-lead">介護施設専用デザインの採用サイト（スマホ対応・応募ボタン付き）を作るサービスです。ヒアリングはLINEかオンラインで約15分、施設の写真は施設長がスマホで数枚撮って送る流れで、最短2週間で公開とされています。</p>
+          <div class="cw-spec-grid cw-spec-grid--price">
+            <div class="cw-spec-item cw-spec-item--main"><span class="cw-spec-label">1年間の費用の目安</span><span class="cw-spec-value cw-spec-value--main">55,000円</span></div>
+            <div class="cw-spec-item"><span class="cw-spec-label">内訳</span><span class="cw-spec-value cw-spec-value--sub">採用サイト単品・買い切り（税別50,000円）。公開後の月々の必須費用なし</span></div>
+            <div class="cw-spec-item"><span class="cw-spec-label">そのほか</span><span class="cw-spec-value cw-spec-value--sub">更新サポート（任意）月3,300～8,800円／採用動画＋マニュアル動画12本とのセット162,800円</span></div>
+          </div>
+          <h3>良い点</h3>
+          <ul><li>介護施設向けのデザインで、福祉らしい採用サイトになる</li><li>買い切りで、公開後の月額が必須ではない</li><li>仕事内容を説明する採用動画と一緒に用意できる</li></ul>
+          <h3>注意点</h3>
+          <ul><li>求人検索への連携や、ドメイン・サーバーの費用は公式ページに記載がない</li><li>介護施設向けの記載で、障害福祉についての記載はない</li><li>専門の撮影・取材はなく、写真は施設側で用意する</li></ul>
+          <div class="cw-btn-row">
+            <a href="https://x-factory.tech/industry/care" class="btn btn--outline" target="_blank" rel="noopener noreferrer">xFactoryの公式ページを見る ↗</a>
+          </div>
+        </div>
+
+        <div class="cw-company" id="saiyo-kakaricho">
+          <span class="cw-company-type">有料の作成ツール</span>
+          <h2>採用係長（株式会社ネットオン）</h2>
+          <p class="cw-company-lead">採用サイトと求人ページを作り、求人ボックス・Googleしごと検索・スタンバイなど5つの求人検索に連携できるサービスです。無料のトライアルがあり、自動で有料プランに切り替わることはないとされています。</p>
+          <div class="cw-spec-grid cw-spec-grid--price">
+            <div class="cw-spec-item cw-spec-item--main"><span class="cw-spec-label">1年間の費用の目安</span><span class="cw-spec-value cw-spec-value--main">129,360円</span></div>
+            <div class="cw-spec-item"><span class="cw-spec-label">内訳</span><span class="cw-spec-value cw-spec-value--sub">スモールプラン・1年契約・一括払い（税別月9,800円×12か月）。公開できる求人3件、応募者の閲覧は無制限</span></div>
+            <div class="cw-spec-item"><span class="cw-spec-label">無料のトライアル</span><span class="cw-spec-value cw-spec-value--sub">0円。公開できる求人3件、応募者の閲覧は1件まで</span></div>
+          </div>
+          <h3>良い点</h3>
+          <ul><li>連携できる求人検索が多い</li><li>求人票の下書きを自動で作る機能がある</li><li>上位プランでは、採用支援・面接のサポートや求人作成の代行が付く</li></ul>
+          <h3>注意点</h3>
+          <ul><li>応募者を全員見るには有料プランが必要で、契約は6か月か1年単位</li><li>求人検索への連携には掲載審査がある</li><li>全業種向けのサービスで、福祉向けのつくりではない</li></ul>
+          <div class="cw-btn-row">
+            <a href="https://saiyo-kakaricho.com/pricing/" class="btn btn--outline" target="_blank" rel="noopener noreferrer">採用係長の料金ページを見る ↗</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 5．載せたいこと ===== -->
+  <section class="cw-section" id="how-to-write">
+    <div class="container">
+      <div class="cw-wrap-wide">
+        <div class="cwb-chapter">
+          <h2>5．福祉の採用ページに載せたい5つのこと</h2>
+          <p class="cwb-chapter-sub">どのサービスで作る場合も同じ</p>
+        </div>
+      </div>
+      <div class="cw-wrap-wide">
+        <div class="cw-guide-grid">
+          <div class="cw-guide-card"><h3>1．仕事内容を具体的に</h3><p>「生活支援員」「世話人」などの職種名だけでは、福祉の仕事が初めての人には伝わりません。作業の付き添い、送迎、記録など、実際にすることを書きましょう。</p></div>
+          <div class="cw-guide-card"><h3>2．1日の流れ</h3><p>出勤から退勤までの流れを時間で示すと、働く姿を想像しやすくなります。夜勤や宿直がある場合は、その流れも分けて書きます。</p></div>
+          <div class="cw-guide-card"><h3>3．職場の様子が分かる写真</h3><p>建物、作業室、休憩スペース、職員の様子など。利用者さんが写る場合は、事前に同意を得て、掲示物や名札の写り込みも確認します。</p></div>
+          <div class="cw-guide-card"><h3>4．資格・未経験への考え方</h3><p>無資格・未経験から始められるか、資格の取得を支援する制度があるかは、応募を迷う人がよく気にする点です。</p></div>
+          <div class="cw-guide-card"><h3>5．見学・応募の窓口</h3><p>いきなり応募ではなく、見学や話を聞くだけの相談を受け付けると、応募のハードルが下がります。電話番号とフォームの両方を載せましょう。仕事内容を動画で見せる方法は「<a href="douga-seisaku-comparison.html">動画制作の依頼先の比較</a>」をご覧ください。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 6．まとめ ===== -->
+  <section class="cw-section cw-section--tight" id="summary">
+    <div class="container">
+      <div class="cw-wrap-wide">
+        <div class="cw-banner cw-banner--overlay cw-chapter-banner cwb-chapter-banner">
+          <img src="../assets/images/comparisons/bright/chapter-summary.jpg" alt="職員たちが笑顔でハイタッチをしているイラスト" width="1130" height="377" loading="lazy">
+          <div class="cw-banner-scrim"></div>
+          <div class="cw-banner-text">
+            <h2>6．まとめ｜無料で始めて、伝わる中身に時間をかける</h2>
+          </div>
+        </div>
+      </div>
+      <div class="cw-wrap">
+        <p>採用ページは、<strong>無料のサービスでも十分に作れます</strong>。費用の差よりも、仕事内容・1日の流れ・職場の様子がきちんと伝わるかどうかが、応募につながるかを左右します。</p>
+        <ul>
+          <li>費用をかけず、Indeedにも載せたい → Airワーク 採用管理（0円）</li>
+          <li>費用をかけず、求人をたくさん載せたい → engage（0円）</li>
+          <li>福祉らしいデザインの採用サイトを持ちたい → xFactory（5.5万円・買い切り）</li>
+          <li>いくつもの求人検索に載せたい → 採用係長（年12.9万円～）</li>
+        </ul>
+        <p>今のホームページがある場合は、「採用情報」のページから、作った採用ページへリンクしておくと、事業所の紹介と採用の情報を行き来してもらえます。求人サイトや紹介との組み合わせは「<a href="kyujin-site-comparison.html">求人の出し先の比較</a>」「<a href="jinzai-shokai-comparison.html">人材紹介の比較</a>」もご覧ください。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 7．よくある質問 ===== -->
+  <section class="cw-section cw-section--tight" id="faq">
+    <div class="container">
+      <div class="cw-wrap">
+        <h2 class="cw-faq-title">7．よくある質問</h2>
+        <details class="cw-faq-item"><summary>ホームページがあれば、採用ページは別に作らなくてもよいですか？</summary><div class="cw-faq-a"><p>ホームページの中に採用情報のページがあれば、求職者が事業所を調べたときの受け皿になります。ただし、それだけではIndeedなどの求人検索には自動で載りません。求人検索からも応募を集めたい場合は、連携できるサービスを組み合わせます。</p></div></details>
+        <details class="cw-faq-item"><summary>無料のサービスを複数使ってもよいですか？</summary><div class="cw-faq-a"><p>使うこと自体はできますが、同じ求人を複数のサービスで出すと、応募の管理や情報の更新が分かれて手間が増えます。まず1つに絞り、反応を見てから足すのがおすすめです。</p></div></details>
+        <details class="cw-faq-item"><summary>採用ページに利用者さんの写真を載せてもよいですか？</summary><div class="cw-faq-a"><p>載せる場合は、どこに公開するかを伝えたうえで、事前に本人（必要に応じてご家族）の同意を得ます。同意が難しい場合は、建物や作業の道具、作品、職員の様子などで職場を伝える方法があります。</p></div></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 本記事の比較について（開示） ===== -->
+  <section class="cw-disclosure">
+    <div class="container">
+      <div class="cw-wrap">
+        <h2>本記事の比較について</h2>
+        <div class="cw-disclosure-box">
+          <p>本記事は、各社の公式サイトで公開されている情報をもとに、採用ページを作れるサービスの料金と機能を比較しています。確認日は2026年12月13日です。</p>
+          <p>金額は税込相当に統一し、税別表示の会社は10％を加えた額で計算しています。掲載順は、1年間の費用の安い順です。</p>
+          <p>当サイトは、福祉ITパートナーの関連会社が運営しています。同社は採用ページ・採用サイトの制作を料金プランとして公開していないため、本記事には掲載していません。掲載した各社から広告費・紹介料は受け取っていません。</p>
+          <p>掲載した各社は、公式サイトで料金や内容を確認できたものの一部で、すべてのサービスを網羅したものではありません。料金やサービス内容は変更される場合があります。最新の情報は、各社の公式サイトで直接ご確認ください。</p>
+          <p>主な出典：<a href="https://ats.rct.airwork.net/price" target="_blank" rel="noopener noreferrer">Airワーク 採用管理（料金）</a>／<a href="https://en-gage.net/company/page" target="_blank" rel="noopener noreferrer">engage</a>／<a href="https://x-factory.tech/industry/care" target="_blank" rel="noopener noreferrer">xFactory</a>／<a href="https://saiyo-kakaricho.com/pricing/" target="_blank" rel="noopener noreferrer">採用係長（料金）</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+</main>
+
+
+
+
+
+<footer class="site-footer">
+<div class="container">
+<p class="site-footer__sitename">福祉ホームページ制作比較ガイド</p>
+<nav class="site-footer__nav" aria-label="フッターナビゲーション">
+<ul>
+<li><a href="../">トップページ</a></li>
+<li><a href="../#comparisons">比較記事一覧</a></li>
+<li><a href="../blog/">お役立ち記事</a></li>
+<li><a href="../#criteria">比較基準</a></li>
+<li><a href="../about/">運営者情報・編集方針</a></li>
+</ul>
+</nav>
+<p class="site-footer__disclaimer">掲載情報は作成時点の公式情報をもとにしています。契約前に各社公式サイトで最新情報をご確認ください。</p>
+<p class="site-footer__disclosure">当サイトは、掲載企業の一社である福祉ITパートナーの関連会社が運営しています。</p>
+<p class="site-footer__copyright">&copy; 福祉ホームページ制作比較ガイド</p>
+</div>
+</footer>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
