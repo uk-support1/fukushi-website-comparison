@@ -234,5 +234,20 @@
       "sub": "1年間の費用と求人検索への連携"
     },
     "blogCta": false
+  },
+  {
+    "slug": "chirashi-seisaku",
+    "file": "comparisons/chirashi-seisaku-comparison.html",
+    "title": "福祉事業所のチラシ・パンフレット｜依頼先の比較",
+    "cardTitle": "チラシ・パンフレットの依頼先",
+    "desc": "自分で作ってネット印刷する方法から、福祉専門のデザイン会社まで、3つの依頼先をデザインと印刷を合わせた費用で比較。",
+    "companies": 3,
+    "countLabel": "3つの依頼先を比較",
+    "infoDate": "2026年12月時点",
+    "cover": {
+      "catch": "チラシ・パンフレット／依頼先の比較",
+      "sub": "デザイン＋印刷の費用"
+    },
+    "blogCta": false
   }
 ]
