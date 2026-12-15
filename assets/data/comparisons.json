@@ -249,5 +249,20 @@
       "sub": "デザイン＋印刷の費用"
     },
     "blogCta": false
+  },
+  {
+    "slug": "koushin-daikou",
+    "file": "comparisons/koushin-daikou-comparison.html",
+    "title": "福祉のホームページ更新代行｜依頼先の比較",
+    "cardTitle": "ホームページ更新代行",
+    "desc": "自分たちで更新する方法から、月4時間まで任せられる代行まで、5つの依頼先を1年間の費用と頼める量で比較。",
+    "companies": 5,
+    "countLabel": "5つの依頼先を比較",
+    "infoDate": "2026年12月時点",
+    "cover": {
+      "catch": "更新代行／依頼先の比較",
+      "sub": "1年間の費用と頼める更新の量"
+    },
+    "blogCta": false
   }
 ]
