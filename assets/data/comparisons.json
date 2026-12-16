@@ -264,5 +264,20 @@
       "sub": "1年間の費用と頼める更新の量"
     },
     "blogCta": false
+  },
+  {
+    "slug": "b-kouchin-todofuken",
+    "file": "comparisons/b-kouchin-todofuken-comparison.html",
+    "title": "就労継続支援B型の平均工賃｜都道府県別の比較",
+    "cardTitle": "B型の平均工賃（都道府県別）",
+    "desc": "厚生労働省の令和6年度の実績をもとに、B型の平均工賃（月額）を47都道府県で比較。前年度からの変化と見るときの注意も。",
+    "companies": 47,
+    "countLabel": "47都道府県を比較",
+    "infoDate": "令和6年度実績",
+    "cover": {
+      "catch": "B型の平均工賃／都道府県別",
+      "sub": "令和6年度・厚生労働省の実績"
+    },
+    "blogCta": false
   }
 ]
