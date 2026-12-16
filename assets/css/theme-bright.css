@@ -257,3 +257,17 @@
     margin: 0 auto;
   }
 }
+
+/* 地域別の比較：都道府県の一覧表 */
+.cwb-rank-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 1rem 0; }
+.cwb-rank-table { width: 100%; border-collapse: collapse; font-size: .95rem; background: #fff; }
+.cwb-rank-table th, .cwb-rank-table td { padding: .55rem .7rem; border-bottom: 1px solid #f1e4dc; text-align: right; white-space: nowrap; }
+.cwb-rank-table thead th { background: #fff4ec; color: #8a3b2a; font-size: .85rem; text-align: center; position: sticky; top: 0; }
+.cwb-rank-table th[scope="row"] { text-align: left; font-weight: 700; }
+.cwb-rank-table td:first-child { text-align: center; color: #8a3b2a; font-weight: 700; }
+.cwb-rank-table td.cw-matrix-best { background: #fff1e6; }
+.cwb-rank-table tr.cwb-rank-national td, .cwb-rank-table tr.cwb-rank-national th { background: #fffbe8; }
+@media (max-width: 600px) {
+  .cwb-rank-table { font-size: .85rem; }
+  .cwb-rank-table th, .cwb-rank-table td { padding: .45rem .4rem; }
+}

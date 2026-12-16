@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Admin analytics exclusion: must run before gtag.js (?analytics=off / ?analytics=on) -->
+<script>
+(function(){
+  var ID='G-KNYX0KWWLY',K='ga_exclude',m=null,err=false,note=null;
+  function hasCk(){try{return /(?:^|;\s*)ga_exclude=1(?:;|$)/.test(document.cookie)}catch(e){return false}}
+  function hasLs(){try{return localStorage.getItem(K)==='1'}catch(e){return false}}
+  function isOn(){return hasCk()||hasLs()}
+  function put(v){
+    try{document.cookie=K+'='+(v?'1':'')+'; Path=/; SameSite=Lax; Max-Age='+(v?34560000:0)+(location.protocol==='https:'?'; Secure':'')}catch(e){}
+    try{if(v)localStorage.setItem(K,'1');else localStorage.removeItem(K)}catch(e){}
+  }
+  var q=location.search;
+  if(q.length>1){
+    var parts=q.slice(1).split('&'),keep=[];
+    for(var i=0;i<parts.length;i++){
+      var kv=parts[i].split('='),key=kv[0];
+      try{key=decodeURIComponent(key)}catch(e){}
+      var val=kv.slice(1).join('=');
+      if(key==='analytics'&&(val==='off'||val==='on'))m=val;else keep.push(parts[i]);
+    }
+    if(m){
+      put(m==='off');
+      err=m==='off'?!isOn():isOn();
+      note=err?'設定を保存できませんでした。ブラウザのCookie設定をご確認ください':m==='off'?'このブラウザはアクセス解析から除外されました':'アクセス解析の除外設定を解除しました';
+      try{history.replaceState(history.state,'',location.pathname+(keep.length?'?'+keep.join('&'):'')+location.hash)}catch(e){}
+    }
+  }
+  if(isOn()){window['ga-disable-'+ID]=true;if(!m)put(true)}
+  else if(m==='off'){window['ga-disable-'+ID]=true}
+  if(note){
+    var show=function(){
+      var d=document.createElement('div');
+      d.setAttribute('role','status');
+      d.textContent=note;
+      d.style.cssText='position:fixed;left:50%;bottom:20px;transform:translateX(-50%);max-width:calc(100% - 32px);padding:10px 16px;border-radius:6px;color:#fff;font:13px/1.6 sans-serif;z-index:2147483647;pointer-events:none;box-shadow:0 2px 8px rgba(0,0,0,.25);background:'+(err?'#b3401f':'#1e493c');
+      document.body.appendChild(d);
+      setTimeout(function(){if(d.parentNode)d.parentNode.removeChild(d)},4000);
+    };
+    if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',show);else show();
+  }
+})();
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KNYX0KWWLY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-KNYX0KWWLY');
+</script>
+
+<title>就労継続支援B型の平均工賃｜47都道府県を比較（令和6年度）｜福祉ホームページ制作比較ガイド</title>
+<meta name="description" content="就労継続支援B型の平均工賃（月額）を、厚生労働省「令和6年度工賃（賃金）の実績について」をもとに47都道府県で比較。全国平均は24,141円。前年度からの変化、全国平均との差、数字を見るときの注意も。">
+<link rel="canonical" href="https://fukushi-hp-hikaku.com/comparisons/b-kouchin-todofuken-comparison.html">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="就労継続支援B型の平均工賃｜47都道府県を比較（令和6年度）">
+<meta property="og:description" content="就労継続支援B型の平均工賃（月額）を、厚生労働省「令和6年度工賃（賃金）の実績について」をもとに47都道府県で比較。全国平均は24,141円。前年度からの変化、全国平均との差、数字を見るときの注意も。">
+<meta property="og:url" content="https://fukushi-hp-hikaku.com/comparisons/b-kouchin-todofuken-comparison.html">
+<meta property="og:site_name" content="福祉ホームページ制作比較ガイド">
+<meta property="og:image" content="https://fukushi-hp-hikaku.com/assets/images/comparisons/b-kouchin-todofuken/card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="就労継続支援B型の平均工賃｜47都道府県を比較（令和6年度）">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "headline": "就労継続支援B型の平均工賃｜47都道府県を比較（令和6年度）",
+  "url": "https://fukushi-hp-hikaku.com/comparisons/b-kouchin-todofuken-comparison.html",
+  "datePublished": "2026-12-16",
+  "dateModified": "2026-12-16",
+  "image": "https://fukushi-hp-hikaku.com/assets/images/comparisons/b-kouchin-todofuken/card.jpg",
+  "publisher": {
+    "@type": "Organization",
+    "name": "福祉ホームページ制作比較ガイド"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://fukushi-hp-hikaku.com/" },
+    { "@type": "ListItem", "position": 2, "name": "B型の平均工賃 都道府県別の比較", "item": "https://fukushi-hp-hikaku.com/comparisons/b-kouchin-todofuken-comparison.html" }
+  ]
+}
+</script>
+
+<link rel="icon" href="../favicon.ico?v=3" sizes="any">
+<link rel="icon" type="image/png" sizes="16x16" href="../favicon-v3-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-v3-32x32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="../favicon-v3-48x48.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon-v3.png">
+<link rel="icon" type="image/png" sizes="192x192" href="https://fukushi-hp-hikaku.com/favicon-v3-192x192.png">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="theme-color" content="#1e493c">
+
+<link rel="stylesheet" href="../assets/css/base.css">
+<link rel="stylesheet" href="../assets/css/comparison.css">
+<link rel="stylesheet" href="../assets/css/theme-bright.css">
+</head>
+<body class="cw-page cw-theme-bright">
+
+<header class="site-header">
+<div class="container site-header__inner">
+<a class="site-header__logo" href="../">
+<span class="site-header__logo-icon"><img src="../assets/images/brand/logo.png" alt=""></span>
+<span class="site-header__logo-text">福祉ホームページ制作比較ガイド</span>
+</a>
+
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="global-nav">
+<span class="nav-toggle__bar"></span>
+<span class="nav-toggle__bar"></span>
+<span class="nav-toggle__bar"></span>
+</button>
+
+<nav class="global-nav" id="global-nav">
+<ul class="global-nav__list">
+<li class="global-nav__item"><a class="global-nav__link" href="../#comparisons">比較記事</a></li>
+<li class="global-nav__item"><a class="global-nav__link" href="../blog/">お役立ち記事</a></li>
+<li class="global-nav__item"><a class="global-nav__link" href="../#criteria">比較基準</a></li>
+<li class="global-nav__item"><a class="global-nav__link" href="../about/">運営者情報</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<main>
+
+  <!-- ===== ヒーロー ===== -->
+  <section class="cwb-hero">
+    <div class="container">
+      <div class="cwb-hero-inner">
+        <div>
+          <p class="cwb-hero-tag">地域別の比較</p>
+          <h1>B型の平均工賃<br>47都道府県を比較（令和6年度）</h1>
+          <p class="cwb-hero-lead">厚生労働省が公表した実績をもとに、都道府県ごとの平均工賃と前年度からの変化を一覧に</p>
+          <p class="cwb-hero-note">出典：厚生労働省「令和6年度工賃（賃金）の実績について」（2026年12月16日確認）</p>
+          <a href="#ranking" class="btn">都道府県の一覧を見る</a>
+        </div>
+        <div class="cwb-hero-visual">
+          <ul class="cwb-hero-stats">
+            <li><strong>24,141円</strong>B型の全国平均（月額）</li>
+            <li><strong>+6.6％</strong>前年度（22,649円）からの伸び</li>
+            <li><strong>30,231円</strong>最も高い徳島県</li>
+            <li><strong>47／47</strong>すべての都道府県で前年度より上昇</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 導入文・目次 ===== -->
+  <section class="cw-section cw-section--tight">
+    <div class="container">
+      <div class="cw-wrap">
+        <p>就労継続支援B型の事業所を探すとき、利用を考えているご本人やご家族がよく気にするのが<strong>工賃</strong>です。厚生労働省は毎年、全国と都道府県ごとの平均工賃を公表しています。</p>
+        <p>この記事では、厚生労働省の「<strong>令和6年度工賃（賃金）の実績について</strong>」をもとに、B型の平均工賃（月額）を47都道府県で比べます。地域ごとの傾向をつかむ目安としてご覧ください。個々の事業所の良し悪しを示すものではありません。</p>
+
+        <h2 class="cw-toc-title">目次</h2>
+        <div class="cw-toc-box">
+          <nav class="cw-toc" aria-label="目次">
+            <a href="#national"><span class="num">1．</span><span class="label">全国の平均工賃</span><span class="arrow">›</span></a>
+            <a href="#ranking"><span class="num">2．</span><span class="label">47都道府県の平均工賃の一覧</span><span class="arrow">›</span></a>
+            <a href="#findings"><span class="num">3．</span><span class="label">一覧から分かること</span><span class="arrow">›</span></a>
+            <a href="#caution"><span class="num">4．</span><span class="label">平均工賃を見るときの4つの注意</span><span class="arrow">›</span></a>
+            <a href="#for-office"><span class="num">5．</span><span class="label">事業所の方へ｜工賃をホームページでどう伝えるか</span><span class="arrow">›</span></a>
+            <a href="#faq"><span class="num">6．</span><span class="label">よくある質問</span><span class="arrow">›</span></a>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 1．全国 ===== -->
+  <section class="cw-section cw-section--tight" id="national">
+    <div class="container">
+      <div class="cw-wrap-wide">
+        <div class="cwb-chapter">
+          <h2>1．全国の平均工賃</h2>
+          <p class="cwb-chapter-sub">B型は月額24,141円。前年度より1,492円の上昇</p>
+        </div>
+      </div>
+      <div class="cw-wrap">
+        <p>令和6年度のB型の全国平均工賃は<strong>月額24,141円</strong>で、令和5年度（22,649円）の106.6％でした。なお、令和5年度の値は、同じ資料の中で訂正された後の値です。</p>
+        <p>雇用契約を結んで働くA型の平均賃金は、同じ資料で<strong>月額91,451円</strong>とされています。A型とB型の違いは「<a href="../blog/a-type-b-type-difference/">A型とB型の違い</a>」で解説しています。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 2．一覧 ===== -->
+  <section class="cw-section cw-section--tight" id="ranking">
+    <div class="container">
+      <div class="cw-wrap-wide">
+        <div class="cw-banner cw-banner--overlay cw-chapter-banner cwb-chapter-banner">
+          <img src="../assets/images/comparisons/bright/chapter-compare.jpg" alt="職員2人が色とりどりのカードを並べて見比べているイラスト" width="1130" height="377" loading="lazy">
+          <div class="cw-banner-scrim"></div>
+          <div class="cw-banner-text">
+            <h2>2．47都道府県の平均工賃の一覧</h2>
+          </div>
+        </div>
+      </div>
+      <div class="cw-wrap">
+        <p class="cw-section-lead">令和6年度の平均工賃（月額）の高い順です。上位5県に色を付けています。「全国平均との差」は、全国平均24,141円との差です。</p>
+        <div class="cwb-rank-wrap">
+          <table class="cwb-rank-table">
+            <thead>
+              <tr><th scope="col">順</th><th scope="col">都道府県</th><th scope="col">令和6年度</th><th scope="col">令和5年度</th><th scope="col">前年度との差</th><th scope="col">全国平均との差</th></tr>
+            </thead>
+            <tbody>
+              <tr class="cwb-rank-national"><td>—</td><th scope="row">全国</th><td><strong>24,141円</strong></td><td>22,649円</td><td>+1,492円</td><td>—</td></tr>
+<tr><td>1</td><th scope="row">徳島県</th><td class="cw-matrix-best"><strong>30,231円</strong></td><td>29,312円</td><td>+919円</td><td>+6,090円</td></tr>
+<tr><td>2</td><th scope="row">福井県</th><td class="cw-matrix-best"><strong>30,022円</strong></td><td>28,206円</td><td>+1,816円</td><td>+5,881円</td></tr>
+<tr><td>3</td><th scope="row">島根県</th><td class="cw-matrix-best"><strong>29,304円</strong></td><td>27,704円</td><td>+1,600円</td><td>+5,163円</td></tr>
+<tr><td>4</td><th scope="row">高知県</th><td class="cw-matrix-best"><strong>28,296円</strong></td><td>27,869円</td><td>+427円</td><td>+4,155円</td></tr>
+<tr><td>5</td><th scope="row">宮崎県</th><td class="cw-matrix-best"><strong>28,026円</strong></td><td>27,065円</td><td>+961円</td><td>+3,885円</td></tr>
+<tr><td>6</td><th scope="row">鳥取県</th><td><strong>27,915円</strong></td><td>27,345円</td><td>+570円</td><td>+3,774円</td></tr>
+<tr><td>7</td><th scope="row">山口県</th><td><strong>27,369円</strong></td><td>26,558円</td><td>+811円</td><td>+3,228円</td></tr>
+<tr><td>8</td><th scope="row">北海道</th><td><strong>27,361円</strong></td><td>26,675円</td><td>+686円</td><td>+3,220円</td></tr>
+<tr><td>9</td><th scope="row">愛知県</th><td><strong>27,069円</strong></td><td>24,766円</td><td>+2,303円</td><td>+2,928円</td></tr>
+<tr><td>10</td><th scope="row">山梨県</th><td><strong>26,600円</strong></td><td>25,847円</td><td>+753円</td><td>+2,459円</td></tr>
+<tr><td>11</td><th scope="row">鹿児島県</th><td><strong>26,503円</strong></td><td>26,352円</td><td>+151円</td><td>+2,362円</td></tr>
+<tr><td>12</td><th scope="row">佐賀県</th><td><strong>26,114円</strong></td><td>24,675円</td><td>+1,439円</td><td>+1,973円</td></tr>
+<tr><td>13</td><th scope="row">滋賀県</th><td><strong>26,031円</strong></td><td>24,903円</td><td>+1,128円</td><td>+1,890円</td></tr>
+<tr><td>14</td><th scope="row">長崎県</th><td><strong>26,029円</strong></td><td>25,144円</td><td>+885円</td><td>+1,888円</td></tr>
+<tr><td>15</td><th scope="row">岩手県</th><td><strong>26,017円</strong></td><td>25,388円</td><td>+629円</td><td>+1,876円</td></tr>
+<tr><td>16</td><th scope="row">広島県</th><td><strong>25,889円</strong></td><td>24,489円</td><td>+1,400円</td><td>+1,748円</td></tr>
+<tr><td>17</td><th scope="row">大分県</th><td><strong>25,561円</strong></td><td>25,475円</td><td>+86円</td><td>+1,420円</td></tr>
+<tr><td>18</td><th scope="row">奈良県</th><td><strong>25,459円</strong></td><td>24,696円</td><td>+763円</td><td>+1,318円</td></tr>
+<tr><td>19</td><th scope="row">京都府</th><td><strong>24,743円</strong></td><td>23,353円</td><td>+1,390円</td><td>+602円</td></tr>
+<tr><td>20</td><th scope="row">和歌山県</th><td><strong>24,662円</strong></td><td>23,320円</td><td>+1,342円</td><td>+521円</td></tr>
+<tr><td>21</td><th scope="row">長野県</th><td><strong>24,522円</strong></td><td>23,301円</td><td>+1,221円</td><td>+381円</td></tr>
+<tr><td>22</td><th scope="row">石川県</th><td><strong>24,402円</strong></td><td>23,060円</td><td>+1,342円</td><td>+261円</td></tr>
+<tr><td>23</td><th scope="row">三重県</th><td><strong>24,330円</strong></td><td>22,722円</td><td>+1,608円</td><td>+189円</td></tr>
+<tr><td>24</td><th scope="row">東京都</th><td><strong>24,283円</strong></td><td>23,534円</td><td>+749円</td><td>+142円</td></tr>
+<tr><td>25</td><th scope="row">群馬県</th><td><strong>24,195円</strong></td><td>22,934円</td><td>+1,261円</td><td>+54円</td></tr>
+<tr><td>26</td><th scope="row">宮城県</th><td><strong>24,115円</strong></td><td>22,973円</td><td>+1,142円</td><td>−26円</td></tr>
+<tr><td>27</td><th scope="row">富山県</th><td><strong>23,994円</strong></td><td>22,589円</td><td>+1,405円</td><td>−147円</td></tr>
+<tr><td>28</td><th scope="row">栃木県</th><td><strong>23,818円</strong></td><td>22,574円</td><td>+1,244円</td><td>−323円</td></tr>
+<tr><td>29</td><th scope="row">岐阜県</th><td><strong>23,758円</strong></td><td>22,309円</td><td>+1,449円</td><td>−383円</td></tr>
+<tr><td>30</td><th scope="row">千葉県</th><td><strong>23,646円</strong></td><td>20,932円</td><td>+2,714円</td><td>−495円</td></tr>
+<tr><td>31</td><th scope="row">静岡県</th><td><strong>23,496円</strong></td><td>21,713円</td><td>+1,783円</td><td>−645円</td></tr>
+<tr><td>32</td><th scope="row">愛媛県</th><td><strong>23,396円</strong></td><td>22,583円</td><td>+813円</td><td>−745円</td></tr>
+<tr><td>33</td><th scope="row">香川県</th><td><strong>23,387円</strong></td><td>22,688円</td><td>+699円</td><td>−754円</td></tr>
+<tr><td>34</td><th scope="row">神奈川県</th><td><strong>23,307円</strong></td><td>21,661円</td><td>+1,646円</td><td>−834円</td></tr>
+<tr><td>35</td><th scope="row">福岡県</th><td><strong>22,870円</strong></td><td>21,393円</td><td>+1,477円</td><td>−1,271円</td></tr>
+<tr><td>36</td><th scope="row">熊本県</th><td><strong>22,551円</strong></td><td>21,108円</td><td>+1,443円</td><td>−1,590円</td></tr>
+<tr><td>37</td><th scope="row">青森県</th><td><strong>22,198円</strong></td><td>20,979円</td><td>+1,219円</td><td>−1,943円</td></tr>
+<tr><td>38</td><th scope="row">沖縄県</th><td><strong>22,111円</strong></td><td>20,873円</td><td>+1,238円</td><td>−2,030円</td></tr>
+<tr><td>39</td><th scope="row">新潟県</th><td><strong>21,778円</strong></td><td>20,715円</td><td>+1,063円</td><td>−2,363円</td></tr>
+<tr><td>40</td><th scope="row">岡山県</th><td><strong>21,650円</strong></td><td>20,066円</td><td>+1,584円</td><td>−2,491円</td></tr>
+<tr><td>41</td><th scope="row">埼玉県</th><td><strong>21,528円</strong></td><td>20,287円</td><td>+1,241円</td><td>−2,613円</td></tr>
+<tr><td>42</td><th scope="row">福島県</th><td><strong>21,449円</strong></td><td>20,675円</td><td>+774円</td><td>−2,692円</td></tr>
+<tr><td>43</td><th scope="row">茨城県</th><td><strong>21,399円</strong></td><td>19,882円</td><td>+1,517円</td><td>−2,742円</td></tr>
+<tr><td>44</td><th scope="row">兵庫県</th><td><strong>20,664円</strong></td><td>19,140円</td><td>+1,524円</td><td>−3,477円</td></tr>
+<tr><td>45</td><th scope="row">秋田県</th><td><strong>20,221円</strong></td><td>20,150円</td><td>+71円</td><td>−3,920円</td></tr>
+<tr><td>46</td><th scope="row">大阪府</th><td><strong>19,747円</strong></td><td>18,176円</td><td>+1,571円</td><td>−4,394円</td></tr>
+<tr><td>47</td><th scope="row">山形県</th><td><strong>19,621円</strong></td><td>18,094円</td><td>+1,527円</td><td>−4,520円</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="cw-note">
+          <p>※出典：厚生労働省「令和6年度工賃（賃金）の実績について」。単位は円（月額）。順位と差は、資料の数値から当サイトが計算しました。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 3．分かること ===== -->
+  <section class="cw-section" id="findings">
+    <div class="container">
+      <div class="cw-wrap-wide">
+        <div class="cwb-chapter">
+          <h2>3．一覧から分かること</h2>
+          <p class="cwb-chapter-sub">数字そのものから言えることだけを整理</p>
+        </div>
+      </div>
+      <div class="cw-wrap-wide">
+        <div class="cw-guide-grid">
+          <div class="cw-guide-card"><h3>すべての都道府県で上昇</h3><p>47都道府県すべてで、令和6年度の平均工賃が令和5年度を上回りました。上がり幅が大きかったのは千葉県（+2,714円）、愛知県（+2,303円）、福井県（+1,816円）です。</p></div>
+          <div class="cw-guide-card"><h3>3万円を超えたのは2県</h3><p>徳島県（30,231円）と福井県（30,022円）が3万円を超えました。続いて島根県（29,304円）、高知県（28,296円）、宮崎県（28,026円）です。</p></div>
+          <div class="cw-guide-card"><h3>最も高い県と低い県の差は約1万円</h3><p>最も低いのは山形県（19,621円）、次いで大阪府（19,747円）です。最も高い徳島県との差は10,610円でした。</p></div>
+          <div class="cw-guide-card"><h3>全国平均以上は25都道府県</h3><p>全国平均（24,141円）以上だったのは25都道府県です。全国平均は、利用者の多い都道府県の影響を大きく受ける点に注意が必要です。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 4．注意 ===== -->
+  <section class="cw-section cw-section--tight" id="caution">
+    <div class="container">
+      <div class="cw-wrap-wide">
+        <div class="cw-banner cw-banner--overlay cw-chapter-banner cwb-chapter-banner">
+          <img src="../assets/images/comparisons/bright/chapter-choose.jpg" alt="分かれ道の標識の前で、職員たちが地図を広げて相談しているイラスト" width="1130" height="377" loading="lazy">
+          <div class="cw-banner-scrim"></div>
+          <div class="cw-banner-text">
+            <h2>4．平均工賃を見るときの4つの注意</h2>
+          </div>
+        </div>
+      </div>
+      <div class="cw-wrap-wide">
+        <div class="cw-guide-grid">
+          <div class="cw-guide-card"><h3>1．事業所ごとの差が大きい</h3><p>同じ都道府県の中でも、作業の内容や事業所の方針によって工賃は大きく違います。都道府県の平均は、地域の傾向をつかむ目安です。</p></div>
+          <div class="cw-guide-card"><h3>2．通う日数・時間で変わる</h3><p>月額の工賃は、通う日数や1日の作業時間によって変わります。週に何日、何時間通う人の例なのかを、事業所に確認しましょう。</p></div>
+          <div class="cw-guide-card"><h3>3．工賃の高さだけで選ばない</h3><p>B型は、体調や障害の特性に合わせて自分のペースで通える場です。作業の内容、支援の体制、通いやすさ、雰囲気も合わせて見ることが大切です。</p></div>
+          <div class="cw-guide-card"><h3>4．見学で直接確かめる</h3><p>気になる事業所があれば、見学のときに工賃の決め方や前年度の実績を聞いてみましょう。事業所の基本情報は、WAM NETの「<a href="https://www.wam.go.jp/sfkohyoout/" target="_blank" rel="noopener noreferrer">障害福祉サービス等情報公表システム</a>」でも調べられます。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 5．事業所向け ===== -->
+  <section class="cw-section cw-section--tight" id="for-office">
+    <div class="container">
+      <div class="cw-wrap-wide">
+        <div class="cw-banner cw-banner--overlay cw-chapter-banner cwb-chapter-banner">
+          <img src="../assets/images/comparisons/bright/chapter-summary.jpg" alt="職員たちが笑顔でハイタッチをしているイラスト" width="1130" height="377" loading="lazy">
+          <div class="cw-banner-scrim"></div>
+          <div class="cw-banner-text">
+            <h2>5．事業所の方へ｜工賃をホームページでどう伝えるか</h2>
+          </div>
+        </div>
+      </div>
+      <div class="cw-wrap">
+        <p>利用を考えている方やご家族、相談支援専門員は、ホームページで工賃の目安を探しています。次のような情報をまとめて載せておくと、見学の前に安心してもらえます。</p>
+        <ul>
+          <li>前年度の平均工賃（月額）と、その計算のもとになった通所の日数・時間の目安</li>
+          <li>工賃の決め方（時給制・作業量に応じた支払いなど）</li>
+          <li>作業の種類と、作品や商品の紹介</li>
+          <li>都道府県や全国の平均との比べ方（この記事の数字を出典とともに示す方法もあります）</li>
+        </ul>
+        <p>B型のホームページに載せたい情報や制作会社の選び方は、「<a href="b-type-comparison.html">就労継続支援B型のホームページ制作会社の比較</a>」で詳しく紹介しています。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 6．よくある質問 ===== -->
+  <section class="cw-section cw-section--tight" id="faq">
+    <div class="container">
+      <div class="cw-wrap">
+        <h2 class="cw-faq-title">6．よくある質問</h2>
+        <details class="cw-faq-item"><summary>工賃と賃金はどう違いますか？</summary><div class="cw-faq-a"><p>B型は雇用契約を結ばずに作業をするため、作業の対価は「工賃」と呼ばれます。雇用契約を結ぶA型では「賃金」となり、最低賃金の対象になります。</p></div></details>
+        <details class="cw-faq-item"><summary>自分の市区町村の平均工賃は分かりますか？</summary><div class="cw-faq-a"><p>厚生労働省の資料は都道府県単位です。都道府県によっては、事業所ごとの工賃実績をホームページで公表している場合があります。お住まいの都道府県の障害福祉の担当課のページを確認してみましょう。</p></div></details>
+        <details class="cw-faq-item"><summary>この数字はいつ更新されますか？</summary><div class="cw-faq-a"><p>厚生労働省は、前年度の実績を毎年公表しています。新しい年度の実績が公表されたら、この記事も更新します。</p></div></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 本記事の比較について（開示） ===== -->
+  <section class="cw-disclosure">
+    <div class="container">
+      <div class="cw-wrap">
+        <h2>本記事の比較について</h2>
+        <div class="cw-disclosure-box">
+          <p>本記事の数値は、厚生労働省「令和6年度工賃（賃金）の実績について」から引用しています。確認日は2026年12月16日です。順位、前年度との差、全国平均との差は、資料の数値をもとに当サイトが計算しました。</p>
+          <p>本記事は都道府県ごとの平均を比べたもので、個々の事業所の評価や順位づけを目的としたものではありません。</p>
+          <p>当サイトは、ホームページ制作会社の一社である福祉ITパートナーの関連会社が運営しています。本記事に企業の掲載はなく、広告費・紹介料は受け取っていません。</p>
+          <p>主な出典：<a href="https://www.mhlw.go.jp/content/12200000/001637154.pdf" target="_blank" rel="noopener noreferrer">厚生労働省「令和6年度工賃（賃金）の実績について」（PDF）</a>／<a href="https://www.wam.go.jp/sfkohyoout/" target="_blank" rel="noopener noreferrer">WAM NET 障害福祉サービス等情報公表システム</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+</main>
+
+
+
+
+
+<footer class="site-footer">
+<div class="container">
+<p class="site-footer__sitename">福祉ホームページ制作比較ガイド</p>
+<nav class="site-footer__nav" aria-label="フッターナビゲーション">
+<ul>
+<li><a href="../">トップページ</a></li>
+<li><a href="../#comparisons">比較記事一覧</a></li>
+<li><a href="../blog/">お役立ち記事</a></li>
+<li><a href="../#criteria">比較基準</a></li>
+<li><a href="../about/">運営者情報・編集方針</a></li>
+</ul>
+</nav>
+<p class="site-footer__disclaimer">掲載情報は作成時点の公式情報をもとにしています。契約前に各社公式サイトで最新情報をご確認ください。</p>
+<p class="site-footer__disclosure">当サイトは、掲載企業の一社である福祉ITパートナーの関連会社が運営しています。</p>
+<p class="site-footer__copyright">&copy; 福祉ホームページ制作比較ガイド</p>
+</div>
+</footer>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
