@@ -279,5 +279,19 @@
       "sub": "令和6年度・厚生労働省の実績"
     },
     "blogCta": false
+  },
+  {
+    "slug": "saiyo-daikou",
+    "file": "comparisons/saiyo-daikou-comparison.html",
+    "title": "福祉の採用代行｜3社の比較",
+    "cardTitle": "採用代行",
+    "desc": "求人票づくり・求人サイトの運用・応募者への対応を任せられる採用代行3社を、最初の3か月の費用と任せられる範囲で比較。",
+    "companies": 3,
+    "infoDate": "2026年12月時点",
+    "cover": {
+      "catch": "採用代行／3社の比較",
+      "sub": "最初の3か月の費用と任せられる範囲"
+    },
+    "blogCta": false
   }
 ]
