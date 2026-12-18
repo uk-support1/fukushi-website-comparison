@@ -10,7 +10,8 @@
     "cover": {
       "catch": "福祉事業所向け／制作会社比較",
       "sub": "料金・福祉への理解・公開後の支援"
-    }
+    },
+    "genre": "homepage"
   },
   {
     "slug": "group-home",
@@ -23,7 +24,8 @@
     "cover": {
       "catch": "グループホーム向け／制作会社比較",
       "sub": "入居者募集・職員採用に強いサイトづくり"
-    }
+    },
+    "genre": "homepage"
   },
   {
     "slug": "b-type",
@@ -36,7 +38,8 @@
     "cover": {
       "catch": "就労継続支援B型／制作会社比較",
       "sub": "料金・自社更新・Googleマップ対応"
-    }
+    },
+    "genre": "homepage"
   },
   {
     "slug": "shuro-iko",
@@ -49,7 +52,8 @@
     "cover": {
       "catch": "就労移行支援向け／制作会社比較",
       "sub": "1年目・3年間の総額と更新のしやすさ"
-    }
+    },
+    "genre": "homepage"
   },
   {
     "slug": "houkago-day",
@@ -62,7 +66,8 @@
     "cover": {
       "catch": "放課後等デイサービス／制作会社比較",
       "sub": "1年間の費用・更新のしやすさ・公表ページ"
-    }
+    },
+    "genre": "homepage"
   },
   {
     "slug": "jihatsu",
@@ -75,7 +80,8 @@
     "cover": {
       "catch": "児童発達支援向け／制作会社比較",
       "sub": "1年間の費用・契約期間・更新のしやすさ"
-    }
+    },
+    "genre": "homepage"
   },
   {
     "slug": "a-type",
@@ -88,7 +94,8 @@
     "cover": {
       "catch": "就労継続支援A型／制作会社比較",
       "sub": "1年間の費用・更新の方法・契約条件"
-    }
+    },
+    "genre": "homepage"
   },
   {
     "slug": "seikatsu-kaigo",
@@ -101,7 +108,8 @@
     "cover": {
       "catch": "生活介護向け／制作会社比較",
       "sub": "1年間の費用・更新の頼みやすさ・契約条件"
-    }
+    },
+    "genre": "homepage"
   },
   {
     "slug": "soudan-shien",
@@ -114,7 +122,8 @@
     "cover": {
       "catch": "相談支援事業所向け／制作会社比較",
       "sub": "1年間の費用・福祉への理解・更新のしやすさ"
-    }
+    },
+    "genre": "homepage"
   },
   {
     "slug": "kaigyo-shien",
@@ -128,7 +137,8 @@
       "catch": "障害福祉の開業支援／サービス比較",
       "sub": "料金と、料金に含まれる範囲"
     },
-    "blogCta": false
+    "blogCta": false,
+    "genre": "homepage"
   },
   {
     "slug": "kyujin-site",
@@ -143,7 +153,8 @@
       "sub": "採用1名あたりの費用と仕組み"
     },
     "blogCta": false,
-    "countLabel": "6つの出し先を比較"
+    "countLabel": "6つの出し先を比較",
+    "genre": "saiyo"
   },
   {
     "slug": "shukyaku-keisaisaki",
@@ -158,7 +169,8 @@
       "sub": "費用と、誰に届くか"
     },
     "blogCta": false,
-    "countLabel": "6つの掲載先を比較"
+    "countLabel": "6つの掲載先を比較",
+    "genre": "shukyaku"
   },
   {
     "slug": "jinzai-shokai",
@@ -173,7 +185,8 @@
       "sub": "手数料を国のデータで整理"
     },
     "blogCta": false,
-    "countLabel": "4つの方法を比較"
+    "countLabel": "4つの方法を比較",
+    "genre": "saiyo"
   },
   {
     "slug": "sns-unyo",
@@ -188,7 +201,8 @@
       "catch": "SNS運用／依頼先の比較",
       "sub": "1年間の費用と福祉への理解"
     },
-    "blogCta": false
+    "blogCta": false,
+    "genre": "hasshin"
   },
   {
     "slug": "meo",
@@ -203,7 +217,8 @@
       "catch": "Googleマップ対策／依頼先の比較",
       "sub": "1年間の費用と代行の範囲"
     },
-    "blogCta": false
+    "blogCta": false,
+    "genre": "shukyaku"
   },
   {
     "slug": "douga-seisaku",
@@ -218,7 +233,8 @@
       "catch": "動画制作／依頼先の比較",
       "sub": "費用と作り方（撮影あり・なし）"
     },
-    "blogCta": false
+    "blogCta": false,
+    "genre": "hasshin"
   },
   {
     "slug": "saiyo-site",
@@ -233,7 +249,8 @@
       "catch": "採用ページ／作り方の比較",
       "sub": "1年間の費用と求人検索への連携"
     },
-    "blogCta": false
+    "blogCta": false,
+    "genre": "saiyo"
   },
   {
     "slug": "chirashi-seisaku",
@@ -248,7 +265,8 @@
       "catch": "チラシ・パンフレット／依頼先の比較",
       "sub": "デザイン＋印刷の費用"
     },
-    "blogCta": false
+    "blogCta": false,
+    "genre": "shukyaku"
   },
   {
     "slug": "koushin-daikou",
@@ -263,7 +281,8 @@
       "catch": "更新代行／依頼先の比較",
       "sub": "1年間の費用と頼める更新の量"
     },
-    "blogCta": false
+    "blogCta": false,
+    "genre": "hasshin"
   },
   {
     "slug": "b-kouchin-todofuken",
@@ -273,12 +292,13 @@
     "desc": "厚生労働省の令和6年度の実績をもとに、B型の平均工賃（月額）を47都道府県で比較。前年度からの変化と見るときの注意も。",
     "companies": 47,
     "countLabel": "47都道府県を比較",
-    "infoDate": "令和6年度実績",
+    "infoDate": "2026年12月時点",
     "cover": {
       "catch": "B型の平均工賃／都道府県別",
       "sub": "令和6年度・厚生労働省の実績"
     },
-    "blogCta": false
+    "blogCta": false,
+    "genre": "chiiki"
   },
   {
     "slug": "saiyo-daikou",
@@ -292,6 +312,7 @@
       "catch": "採用代行／3社の比較",
       "sub": "最初の3か月の費用と任せられる範囲"
     },
-    "blogCta": false
+    "blogCta": false,
+    "genre": "saiyo"
   }
 ]

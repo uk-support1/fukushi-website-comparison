@@ -484,11 +484,26 @@ function compareCard(c) {
 </a>`;
 }
 
+// トップページの比較記事を、ジャンルごとに見出し付きで並べる（comparisons.json の genre。未指定は homepage）
+const COMPARE_GENRES = [
+  { id: 'homepage', label: 'ホームページ制作', lead: '業種ごとに、福祉事業所向けホームページ制作サービスの料金・対応範囲・公開後のサポートを比較' },
+  { id: 'saiyo', label: '採用', lead: '求人の出し先、人材紹介、採用ページ、採用代行など、職員を集める方法を比較' },
+  { id: 'shukyaku', label: '集客', lead: '利用者さんやご家族に事業所を知ってもらうための掲載先や方法を比較' },
+  { id: 'hasshin', label: '情報発信', lead: 'SNS・動画・ホームページの更新など、発信を続けるための依頼先を比較' },
+  { id: 'chiiki', label: '地域別', lead: '国の公表データをもとに、都道府県ごとの違いを比較' },
+];
+function renderCompareGroups() {
+  const groups = COMPARE_GENRES.map(g => ({ ...g, items: COMPARISONS.filter(c => (c.genre || 'homepage') === g.id) })).filter(g => g.items.length);
+  const nav = `<nav class="compare-genre-nav" aria-label="比較記事のジャンル">\n${groups.map(g => `<a class="compare-genre-nav__link" href="#genre-${g.id}">${esc(g.label)}<span class="compare-genre-nav__count">${g.items.length}</span></a>`).join('\n')}\n</nav>`;
+  const blocks = groups.map(g => `<div class="compare-genre" id="genre-${g.id}">\n<h3 class="compare-genre__title">${esc(g.label)}<span class="compare-genre__count">${g.items.length}本</span></h3>\n<p class="compare-genre__lead">${esc(g.lead)}</p>\n<div class="article-card-grid">\n${g.items.map(compareCard).join('\n\n')}\n</div>\n</div>`);
+  return [nav, ...blocks].join('\n\n');
+}
+
 function updateTopPage(posts) {
   const file = path.join(ROOT, 'index.html');
   let src = fs.readFileSync(file, 'utf8');
   const cre = /<!-- COMPARE:CARDS -->[\s\S]*?<!-- \/COMPARE:CARDS -->/;
-  if (cre.test(src)) src = src.replace(cre, `<!-- COMPARE:CARDS -->\n${COMPARISONS.map(compareCard).join('\n\n')}\n<!-- /COMPARE:CARDS -->`);
+  if (cre.test(src)) src = src.replace(cre, `<!-- COMPARE:CARDS -->\n${renderCompareGroups()}\n<!-- /COMPARE:CARDS -->`);
   const re = /<!-- BLOG:LATEST -->[\s\S]*?<!-- \/BLOG:LATEST -->/;
   if (!re.test(src)) { fs.writeFileSync(file, src); return; }
   const html = `<!-- BLOG:LATEST -->\n<div class="blog-grid">\n${posts.slice(0, 6).map(p => postCard(p, '')).join('\n')}\n</div>\n<!-- /BLOG:LATEST -->`;
