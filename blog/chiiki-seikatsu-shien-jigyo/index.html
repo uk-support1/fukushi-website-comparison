@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Admin analytics exclusion: must run before gtag.js (?analytics=off / ?analytics=on) -->
+<script>
+(function(){
+  var ID='G-KNYX0KWWLY',K='ga_exclude',m=null,err=false,note=null;
+  function hasCk(){try{return /(?:^|;\s*)ga_exclude=1(?:;|$)/.test(document.cookie)}catch(e){return false}}
+  function hasLs(){try{return localStorage.getItem(K)==='1'}catch(e){return false}}
+  function isOn(){return hasCk()||hasLs()}
+  function put(v){
+    try{document.cookie=K+'='+(v?'1':'')+'; Path=/; SameSite=Lax; Max-Age='+(v?34560000:0)+(location.protocol==='https:'?'; Secure':'')}catch(e){}
+    try{if(v)localStorage.setItem(K,'1');else localStorage.removeItem(K)}catch(e){}
+  }
+  var q=location.search;
+  if(q.length>1){
+    var parts=q.slice(1).split('&'),keep=[];
+    for(var i=0;i<parts.length;i++){
+      var kv=parts[i].split('='),key=kv[0];
+      try{key=decodeURIComponent(key)}catch(e){}
+      var val=kv.slice(1).join('=');
+      if(key==='analytics'&&(val==='off'||val==='on'))m=val;else keep.push(parts[i]);
+    }
+    if(m){
+      put(m==='off');
+      err=m==='off'?!isOn():isOn();
+      note=err?'設定を保存できませんでした。ブラウザのCookie設定をご確認ください':m==='off'?'このブラウザはアクセス解析から除外されました':'アクセス解析の除外設定を解除しました';
+      try{history.replaceState(history.state,'',location.pathname+(keep.length?'?'+keep.join('&'):'')+location.hash)}catch(e){}
+    }
+  }
+  if(isOn()){window['ga-disable-'+ID]=true;if(!m)put(true)}
+  else if(m==='off'){window['ga-disable-'+ID]=true}
+  if(note){
+    var show=function(){
+      var d=document.createElement('div');
+      d.setAttribute('role','status');
+      d.textContent=note;
+      d.style.cssText='position:fixed;left:50%;bottom:20px;transform:translateX(-50%);max-width:calc(100% - 32px);padding:10px 16px;border-radius:6px;color:#fff;font:13px/1.6 sans-serif;z-index:2147483647;pointer-events:none;box-shadow:0 2px 8px rgba(0,0,0,.25);background:'+(err?'#b3401f':'#1e493c');
+      document.body.appendChild(d);
+      setTimeout(function(){if(d.parentNode)d.parentNode.removeChild(d)},4000);
+    };
+    if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',show);else show();
+  }
+})();
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KNYX0KWWLY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-KNYX0KWWLY');
+</script>
+
+<title>地域生活支援事業とは？移動支援・日中一時支援・地域活動支援センターなど市町村のサービスを解説｜福祉ホームページ制作比較ガイド</title>
+<meta name="description" content="障害者総合支援法の地域生活支援事業について、障害福祉サービス（自立支援給付）との違い、市町村が必ず行う必須事業と任意事業、移動支援・日中一時支援・地域活動支援センター・日常生活用具給付などの内容、利用料や利用方法が市町村ごとに異なる点を解説します。">
+<link rel="canonical" href="https://fukushi-hp-hikaku.com/blog/chiiki-seikatsu-shien-jigyo/">
+
+<meta property="og:site_name" content="福祉ホームページ制作比較ガイド">
+<meta property="og:type" content="article">
+<meta property="og:title" content="地域生活支援事業とは？移動支援・日中一時支援・地域活動支援センターなど市町村のサービスを解説｜福祉ホームページ制作比較ガイド">
+<meta property="og:description" content="障害者総合支援法の地域生活支援事業について、障害福祉サービス（自立支援給付）との違い、市町村が必ず行う必須事業と任意事業、移動支援・日中一時支援・地域活動支援センター・日常生活用具給付などの内容、利用料や利用方法が市町村ごとに異なる点を解説します。">
+<meta property="og:url" content="https://fukushi-hp-hikaku.com/blog/chiiki-seikatsu-shien-jigyo/">
+<meta property="og:image" content="https://fukushi-hp-hikaku.com/assets/images/blog/chiiki-seikatsu-shien-jigyo.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-12-19">
+<meta property="article:modified_time" content="2026-12-19">
+<meta property="article:section" content="福祉の基礎知識">
+<link rel="icon" href="../../favicon.ico?v=3" sizes="any">
+<link rel="icon" type="image/png" sizes="16x16" href="../../favicon-v3-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../../favicon-v3-32x32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="../../favicon-v3-48x48.png">
+<link rel="apple-touch-icon" href="../../apple-touch-icon-v3.png">
+<link rel="icon" type="image/png" sizes="192x192" href="https://fukushi-hp-hikaku.com/favicon-v3-192x192.png">
+<link rel="manifest" href="../../site.webmanifest">
+<meta name="theme-color" content="#1e493c">
+
+<link rel="stylesheet" href="../../assets/css/base.css">
+<link rel="stylesheet" href="../../assets/css/blog.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "地域生活支援事業とは？移動支援・日中一時支援・地域活動支援センターなど市町村のサービスを解説",
+  "description": "障害者総合支援法の地域生活支援事業について、障害福祉サービス（自立支援給付）との違い、市町村が必ず行う必須事業と任意事業、移動支援・日中一時支援・地域活動支援センター・日常生活用具給付などの内容、利用料や利用方法が市町村ごとに異なる点を解説します。",
+  "mainEntityOfPage": "https://fukushi-hp-hikaku.com/blog/chiiki-seikatsu-shien-jigyo/",
+  "url": "https://fukushi-hp-hikaku.com/blog/chiiki-seikatsu-shien-jigyo/",
+  "datePublished": "2026-12-19",
+  "dateModified": "2026-12-19",
+  "articleSection": "福祉の基礎知識",
+  "inLanguage": "ja",
+  "author": {
+    "@type": "Organization",
+    "name": "福祉ホームページ制作比較ガイド編集部",
+    "url": "https://fukushi-hp-hikaku.com/about/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "福祉ホームページ制作比較ガイド",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://fukushi-hp-hikaku.com/favicon-v3-512x512.png"
+    }
+  },
+  "image": "https://fukushi-hp-hikaku.com/assets/images/blog/chiiki-seikatsu-shien-jigyo.jpg"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "ホーム",
+      "item": "https://fukushi-hp-hikaku.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "お役立ち記事",
+      "item": "https://fukushi-hp-hikaku.com/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "福祉の基礎知識",
+      "item": "https://fukushi-hp-hikaku.com/blog/category/fukushi-kiso/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "地域生活支援事業とは？移動支援・日中一時支援・地域活動支援センターなど市町村のサービスを解説",
+      "item": "https://fukushi-hp-hikaku.com/blog/chiiki-seikatsu-shien-jigyo/"
+    }
+  ]
+}
+</script>
+</head>
+<body class="blog-page">
+
+<header class="site-header">
+<div class="container site-header__inner">
+<a class="site-header__logo" href="../../">
+<span class="site-header__logo-icon"><img src="../../assets/images/brand/logo.png" alt=""></span>
+<span class="site-header__logo-text">福祉ホームページ制作比較ガイド</span>
+</a>
+
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="global-nav" aria-label="メニューを開閉">
+<span class="nav-toggle__bar"></span>
+<span class="nav-toggle__bar"></span>
+<span class="nav-toggle__bar"></span>
+</button>
+
+<nav class="global-nav" id="global-nav">
+<ul class="global-nav__list">
+<li class="global-nav__item"><a class="global-nav__link" href="../../#comparisons">比較記事</a></li>
+<li class="global-nav__item"><a class="global-nav__link" href="../../blog/">お役立ち記事</a></li>
+<li class="global-nav__item"><a class="global-nav__link" href="../../#criteria">比較基準</a></li>
+<li class="global-nav__item"><a class="global-nav__link" href="../../about/">運営者情報</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<main>
+<div class="container blog-container">
+<nav class="blog-breadcrumb" aria-label="パンくずリスト"><ol><li><a href="../../">ホーム</a></li><li><a href="../../blog/">お役立ち記事</a></li><li><a href="../../blog/category/fukushi-kiso/">福祉の基礎知識</a></li><li aria-current="page">地域生活支援事業とは？移動支援・日中一時支援・地域活動支援センターなど市町村のサービスを解説</li></ol></nav>
+<article class="blog-article">
+<header class="blog-article__head">
+<a class="blog-cat blog-cat--fukushi-kiso" href="../../blog/category/fukushi-kiso/">福祉の基礎知識</a>
+<h1 class="blog-article__title">地域生活支援事業とは？移動支援・日中一時支援・地域活動支援センターなど市町村のサービスを解説</h1>
+<p class="blog-article__meta">
+<span>公開日 <time datetime="2026-12-19">2026年12月19日</time></span>
+
+<span>読了目安 約5分</span>
+<span>執筆・編集 <a href="../../about/">福祉ホームページ制作比較ガイド編集部</a></span>
+</p>
+<figure class="blog-article__cover"><img src="../../assets/images/blog/chiiki-seikatsu-shien-jigyo.jpg" alt="" width="1200" height="630" fetchpriority="high"></figure>
+<p class="blog-article__lead">障害のある方の外出の付き添いや、放課後・休日の一時的な預かりなどは、国の基準で全国一律に提供される障害福祉サービスとは別に、市町村が地域の実情に合わせて行う「地域生活支援事業」で提供されていることがあります。</p>
+</header>
+<div class="blog-summary"><p class="blog-summary__title">この記事でわかること</p><ul><li>地域生活支援事業と障害福祉サービス（自立支援給付）の違い</li><li>市町村が必ず行う必須事業と、任意事業</li><li>移動支援、日中一時支援、地域活動支援センターの内容</li><li>利用料・利用方法が市町村によって異なる理由</li></ul></div>
+<nav class="blog-toc" aria-label="目次"><p class="blog-toc__title">目次</p><ol><li><a href="#sec-1">地域生活支援事業とは</a></li><li><a href="#sec-2">市町村が必ず行う「必須事業」</a></li><li><a href="#sec-3">地域の実情に応じて行う「任意事業」</a></li><li><a href="#sec-4">主な事業の内容</a></li><li><a href="#sec-5">利用の方法と利用料</a></li><li><a href="#sec-6">事業所の立場から</a></li><li><a href="#sec-7">まとめ</a></li></ol></nav>
+<div class="blog-body">
+<h2 id="sec-1">地域生活支援事業とは</h2>
+<p>障害者総合支援法のサービスは、大きく2つに分かれます。</p>
+<div class="blog-table-wrap"><table class="blog-table"><thead><tr><th scope="col">区分</th><th scope="col">内容</th><th scope="col">基準・費用</th></tr></thead><tbody><tr><th scope="row">自立支援給付（障害福祉サービスなど）</th><td>居宅介護、生活介護、就労継続支援、グループホームなど</td><td>国が定めた全国共通の基準。費用は国・都道府県・市町村が義務的に負担</td></tr><tr><th scope="row">地域生活支援事業</th><td>移動支援、日中一時支援、地域活動支援センターなど</td><td>市町村（一部は都道府県）が地域の実情に応じて実施。内容・利用料は自治体ごとに決める</td></tr></tbody></table></div>
+<p>地域生活支援事業は、市町村が地域の特性や利用者の状況に合わせて、柔軟に実施できるのが特徴です。そのため、<strong>同じ名前のサービスでも、対象者、利用できる時間、利用料が市町村によって異なります</strong>。</p>
+<div class="blog-box blog-box--point"><p class="blog-box__title">地域の事業を知ってもらう入口は、ホームページです</p><p>地域生活支援事業のように、対象や申込方法が地域ごとに違う事業は、ホームページでの案内が頼りになります。事業所の情報発信の準備は、<a href="../../comparisons/welfare-comparison.html">福祉事業所向けの比較記事</a>から始められます。</p>
+<ul class="blog-list"><li><strong><a href="../../comparisons/welfare-comparison.html">福祉事業所向けホームページ制作会社比較を見る ›</a></strong></li></ul></div>
+<h2 id="sec-2">市町村が必ず行う「必須事業」</h2>
+<p>市町村の地域生活支援事業には、必ず実施しなければならない「必須事業」があります。主なものは次のとおりです。</p>
+<ul class="blog-list"><li><strong>相談支援事業</strong>：障害のある方や家族からの一般的な相談に応じる</li><li><strong>成年後見制度利用支援事業</strong>：成年後見制度の申立て費用や後見人への報酬を助成する</li><li><strong>意思疎通支援事業</strong>：手話通訳者や要約筆記者の派遣など</li><li><strong>日常生活用具給付等事業</strong>：入浴補助用具、特殊寝台、ストーマ用装具、情報・意思疎通支援用具などの給付</li><li><strong>移動支援事業</strong>：屋外での移動が困難な方の外出を支援する</li><li><strong>地域活動支援センター機能強化事業</strong>：創作的活動や生産活動、交流の場を提供する</li><li>このほか、理解促進研修・啓発、自発的活動支援、手話奉仕員養成研修など</li></ul>
+<h2 id="sec-3">地域の実情に応じて行う「任意事業」</h2>
+<p>必須事業のほかに、市町村の判断で実施する「任意事業」があります。代表的なのが<strong>日中一時支援</strong>です。そのほか、訪問入浴サービス、生活訓練、福祉ホーム、就労・社会参加の支援などがあり、どの事業を行うかは市町村によって異なります。</p>
+<h2 id="sec-4">主な事業の内容</h2>
+<h3>移動支援</h3>
+<p>屋外での移動が困難な障害のある方に、ヘルパーが付き添って外出を支援します。</p>
+<ul class="blog-list"><li>買い物、役所での手続き、余暇活動、冠婚葬祭など、社会生活上必要な外出や社会参加のための外出が対象</li><li>個別に付き添う形のほか、複数人での外出を支援するグループ支援型や、車両による送迎を行う形もある</li><li>通勤・通学など通年かつ長期にわたる外出は、対象外とする市町村が多い</li></ul>
+<p>視覚障害のある方の同行援護、知的障害・精神障害のある方の行動援護、重度の障害がある方の重度訪問介護（いずれも障害福祉サービス）の対象にならない方も、移動支援で外出の支援を受けられる場合があります。障害福祉サービスの外出支援については「<a href="../../blog/homon-kei-service/">障害福祉の訪問系サービス5種類の違い</a>」で解説しています。</p>
+<h3>日中一時支援</h3>
+<p>障害のある方の日中の活動の場を確保し、家族の就労や一時的な休息（レスパイト）を支援するために、施設などで一時的に預かり、見守りや活動の支援を行います。</p>
+<ul class="blog-list"><li>放課後や長期休暇中の障害児の預かり、日中活動の後の時間帯の預かりなどに利用される</li><li>短期入所の施設や、生活介護・放課後等デイサービスの事業所などが実施していることが多い</li><li>宿泊を伴う預かりが必要な場合は、短期入所（障害福祉サービス）を利用する</li></ul>
+<p>短期入所については「<a href="../../blog/tanki-nyusho/">短期入所（ショートステイ）とは</a>」をご覧ください。</p>
+<h3>地域活動支援センター</h3>
+<p>障害のある方が通い、創作的活動や生産活動、地域の人との交流などを行う場です。相談支援を行う「Ⅰ型」、機能訓練などを行う「Ⅱ型」、小規模な作業所などから移行した「Ⅲ型」など、機能によって類型が分かれます。受給者証がなくても利用できる場合が多く、気軽に立ち寄れる地域の居場所としての役割も担っています。</p>
+<h2 id="sec-5">利用の方法と利用料</h2>
+<ul class="blog-list"><li>利用の申請先は<strong>お住まいの市町村</strong>。障害福祉サービスとは別に、事業ごとの申請や登録が必要な場合がある</li><li>利用料は市町村が定める。無料の事業、1割負担の事業、所得に応じた上限を設けている事業などさまざま</li><li>利用できる時間数や回数の上限も市町村ごとに異なる</li></ul>
+<div class="blog-box blog-box--check"><p class="blog-box__title">市町村のホームページや「障害福祉のしおり」を確認</p><p>多くの市町村は、地域生活支援事業を含めた障害福祉サービスの一覧を「障害福祉のしおり」「障害者福祉ガイド」などの冊子やホームページで公開しています。まずはお住まいの市町村の情報を確認し、わからないことは窓口や相談支援専門員に相談しましょう。</p></div>
+<h2 id="sec-6">事業所の立場から</h2>
+<p>移動支援や日中一時支援を行う事業所は、市町村の委託・登録を受けて実施していることが多く、「どの市町村の利用者を受け入れられるか」が利用者にとって重要な情報です。ホームページには、対応している事業の種類と、利用できる市町村、利用料の考え方（市町村の定めによること）を記載しておくと、問い合わせの行き違いを防げます。</p>
+<h2 id="sec-7">まとめ</h2>
+<p>地域生活支援事業は、市町村が地域の実情に応じて行うサービスで、移動支援や地域活動支援センターなどの必須事業と、日中一時支援などの任意事業があります。全国一律の障害福祉サービスとは違い、対象者や利用料、利用できる量は市町村ごとに異なります。</p>
+<p>障害福祉サービスだけでは足りない支援を補う大切な仕組みです。お住まいの市町村でどのような事業が行われているか、窓口や相談支援専門員に確認してみましょう。</p>
+<div class="blog-box blog-box--info"><p class="blog-box__title">対応地域・申込方法を、探している人に届けるために</p><p>事業を知らない人は、「自分の地域で使えるのか」「どこに申し込むのか」を検索します。対応地域や連絡先をわかりやすく載せられる制作会社を選ぶために、<a href="../../comparisons/welfare-comparison.html">福祉事業所向けホームページ制作会社比較</a>で費用と公開後のサポートを比べてみてください。</p>
+<ul class="blog-list"><li><strong><a href="../../comparisons/welfare-comparison.html">福祉事業所向けホームページ制作会社比較を見る ›</a></strong></li></ul></div>
+</div>
+<section class="blog-faq" id="faq"><h2>よくある質問</h2><details class="blog-faq__item"><summary>移動支援で通学や通勤に付き添ってもらえますか？</summary><div class="blog-faq__a"><p>移動支援は、社会生活上必要不可欠な外出や余暇活動などの社会参加のための外出が主な対象で、通勤・通学など通年かつ長期にわたる外出は原則として対象外とされることが多いです。ただし、通学の支援を認めている市町村もあるため、お住まいの市町村の要綱を確認してください。</p></div></details><details class="blog-faq__item"><summary>隣の市の日中一時支援事業所を利用できますか？</summary><div class="blog-faq__a"><p>地域生活支援事業は市町村ごとの事業のため、利用できる事業所は、お住まいの市町村が委託・登録している事業所が基本です。隣接する市町村の事業所を利用できる場合もあるため、窓口で確認してください。</p></div></details><details class="blog-faq__item"><summary>地域活動支援センターと就労継続支援B型の違いは何ですか？</summary><div class="blog-faq__a"><p>地域活動支援センターは、創作的活動や交流の場の提供が主な目的で、利用に受給者証が不要な場合も多く、気軽に立ち寄れる居場所としての性格があります。就労継続支援B型は、障害福祉サービスとして働く場を提供し、工賃を支払うサービスで、受給者証が必要です。</p></div></details></section>
+<section class="blog-sources"><h2>参考資料・出典</h2><ul><li><a href="https://www.wam.go.jp/content/wamnet/sppub/syogai/handbook/service/c078-p02-02-Shogai-30.html" target="_blank" rel="noopener">WAM NET「障害福祉サービスの内容：地域生活支援事業」</a></li><li><a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/shougaishahukushi/service/naiyou.html" target="_blank" rel="noopener">厚生労働省「障害福祉サービスについて」</a></li></ul><p class="blog-sources__note">制度・料金・統計は改定される場合があります。最新の内容は各出典の公式情報でご確認ください。</p></section>
+<aside class="blog-cta"><p class="blog-cta__title">業種別にホームページ制作会社を比較する</p><p>料金・対応範囲・公開後のサポートを、公式情報をもとに整理しています。</p><ul><li><a href="../../comparisons/welfare-comparison.html">福祉事業所向けホームページ制作会社比較 ›</a></li><li><a href="../../comparisons/group-home-comparison.html">障害者グループホーム向けホームページ制作会社比較 ›</a></li><li><a href="../../comparisons/b-type-comparison.html">就労継続支援B型向けホームページ制作会社比較 ›</a></li><li><a href="../../comparisons/shuro-iko-comparison.html">就労移行支援向けホームページ制作会社比較 ›</a></li><li><a href="../../comparisons/houkago-day-comparison.html">放課後等デイサービス向けホームページ制作会社比較 ›</a></li><li><a href="../../comparisons/jihatsu-comparison.html">児童発達支援向けホームページ制作会社比較 ›</a></li><li><a href="../../comparisons/a-type-comparison.html">就労継続支援A型向けホームページ制作会社比較 ›</a></li><li><a href="../../comparisons/seikatsu-kaigo-comparison.html">生活介護向けホームページ制作会社比較 ›</a></li><li><a href="../../comparisons/soudan-shien-comparison.html">相談支援事業所向けホームページ制作会社比較 ›</a></li></ul></aside>
+</article>
+<section class="blog-related"><h2 class="blog-related__title">あわせて読みたい</h2><div class="blog-grid"><a class="blog-card blog-card--fukushi-kiso" href="../../blog/homon-kei-service/">
+<span class="blog-card__thumb"><img src="../../assets/images/blog/homon-kei-service-sm.jpg" alt="" width="600" height="315" loading="lazy" decoding="async"></span>
+<span class="blog-card__body">
+<span class="blog-cat blog-cat--fukushi-kiso">福祉の基礎知識</span>
+<h3 class="blog-card__title">障害福祉の訪問系サービス5種類の違い｜居宅介護・重度訪問介護・同行援護・行動援護・重度障害者等包括支援</h3>
+<p class="blog-card__desc">障害のある方の自宅や外出先で支援を行う訪問系サービス5種類（居宅介護、重度訪問介護、同行援護、行動援護、重度障害者等包括支援）の違いを、対象者・支援内容・障害支援区分の条件で比較表にまとめて解説します。</p>
+<span class="blog-card__foot"><span class="blog-card__meta"><time datetime="2026-12-02">2026年12月2日</time>更新</span><span class="blog-card__more">記事を読む<span aria-hidden="true"> →</span></span></span>
+</span>
+</a>
+<a class="blog-card blog-card--fukushi-kiso" href="../../blog/shogai-fukushi-service-list/">
+<span class="blog-card__thumb"><img src="../../assets/images/blog/shogai-fukushi-service-list-sm.jpg" alt="" width="600" height="315" loading="lazy" decoding="async"></span>
+<span class="blog-card__body">
+<span class="blog-cat blog-cat--fukushi-kiso">福祉の基礎知識</span>
+<h3 class="blog-card__title">障害福祉サービスの種類一覧｜介護給付・訓練等給付・障害児支援の違いをわかりやすく解説</h3>
+<p class="blog-card__desc">障害者総合支援法と児童福祉法にもとづく障害福祉サービスの種類を一覧で整理。介護給付・訓練等給付・相談支援・障害児通所支援の違いや、2025年10月に始まった就労選択支援まで、事業所運営者向けにわかりやすく解説します。</p>
+<span class="blog-card__foot"><span class="blog-card__meta"><time datetime="2026-07-17">2026年7月17日</time>更新</span><span class="blog-card__more">記事を読む<span aria-hidden="true"> →</span></span></span>
+</span>
+</a>
+<a class="blog-card blog-card--fukushi-kiso" href="../../blog/tanki-nyusho/">
+<span class="blog-card__thumb"><img src="../../assets/images/blog/tanki-nyusho-sm.jpg" alt="" width="600" height="315" loading="lazy" decoding="async"></span>
+<span class="blog-card__body">
+<span class="blog-cat blog-cat--fukushi-kiso">福祉の基礎知識</span>
+<h3 class="blog-card__title">短期入所（ショートステイ）とは？福祉型・医療型の違い、対象者、利用日数の目安と予約のコツ</h3>
+<p class="blog-card__desc">障害のある方の短期入所（ショートステイ）について、福祉型と医療型の違い、対象者（障害支援区分1以上）、併設型・空床型・単独型などの形態、利用日数の目安、利用料と実費、緊急時の利用や予約のコツまで解説します。</p>
+<span class="blog-card__foot"><span class="blog-card__meta"><time datetime="2026-11-20">2026年11月20日</time>更新</span><span class="blog-card__more">記事を読む<span aria-hidden="true"> →</span></span></span>
+</span>
+</a></div></section>
+</div>
+</main>
+
+<footer class="site-footer">
+<div class="container">
+<p class="site-footer__sitename">福祉ホームページ制作比較ガイド</p>
+<nav class="site-footer__nav" aria-label="フッターナビゲーション">
+<ul>
+<li><a href="../../">トップページ</a></li>
+<li><a href="../../#comparisons">比較記事一覧</a></li>
+<li><a href="../../blog/">お役立ち記事</a></li>
+<li><a href="../../blog/category/fukushi-kiso/">福祉の基礎知識</a></li>
+<li><a href="../../blog/category/security/">セキュリティ対策</a></li>
+<li><a href="../../blog/category/hp-seisaku/">ホームページ制作の基礎</a></li>
+<li><a href="../../blog/category/unei/">集客・採用・運用</a></li>
+<li><a href="../../about/">運営者情報・編集方針</a></li>
+</ul>
+</nav>
+<p class="site-footer__disclaimer">掲載情報は作成時点の公式情報をもとにしています。契約前に各社公式サイトで最新情報をご確認ください。</p>
+<p class="site-footer__disclosure">当サイトは、掲載企業の一社である福祉ITパートナーの関連会社が運営しています。</p>
+<p class="site-footer__copyright">&copy; 福祉ホームページ制作比較ガイド</p>
+</div>
+</footer>
+
+<script src="../../assets/js/main.js"></script>
+</body>
+</html>
