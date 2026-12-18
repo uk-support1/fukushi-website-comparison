@@ -1165,3 +1165,18 @@
     aspect-ratio: 2 / 1;
   }
 }
+
+/* トップページ：比較記事のジャンル別の入口 */
+.compare-genre-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem; margin: 1.5rem 0 2rem; }
+.compare-genre-nav__link { display: inline-flex; align-items: center; gap: .45rem; padding: .55rem 1.1rem; border-radius: 999px; background: #fff; border: 1px solid #d7e6df; color: #1f4d3f; font-weight: 700; text-decoration: none; box-shadow: 0 2px 6px rgba(0,0,0,.05); }
+.compare-genre-nav__link:hover, .compare-genre-nav__link:focus-visible { background: #eef7f2; }
+.compare-genre-nav__count, .compare-genre__count { display: inline-block; min-width: 1.6em; padding: 0 .45em; border-radius: 999px; background: #e3f1ea; color: #1f4d3f; font-size: .8rem; text-align: center; }
+.compare-genre { margin-top: 2.5rem; scroll-margin-top: 80px; }
+.compare-genre__title { display: flex; align-items: center; gap: .6rem; font-size: 1.3rem; margin: 0 0 .3rem; padding-left: .7rem; border-left: 5px solid #2f8f6f; }
+.compare-genre__count { font-weight: 400; }
+.compare-genre__lead { margin: 0 0 1rem; color: #555; font-size: .95rem; }
+@media (max-width: 600px) {
+  .compare-genre-nav { gap: .45rem; }
+  .compare-genre-nav__link { padding: .45rem .85rem; font-size: .9rem; }
+  .compare-genre__title { font-size: 1.15rem; }
+}
