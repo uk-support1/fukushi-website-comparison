@@ -301,6 +301,22 @@
     "genre": "chiiki"
   },
   {
+    "slug": "a-chingin-todofuken",
+    "file": "comparisons/a-chingin-todofuken-comparison.html",
+    "title": "就労継続支援A型の平均賃金｜都道府県別の比較",
+    "cardTitle": "A型の平均賃金（都道府県別）",
+    "desc": "厚生労働省の令和6年度の実績をもとに、A型の平均賃金（月額）を47都道府県で比較。前年度からの変化と見るときの注意も。",
+    "companies": 47,
+    "countLabel": "47都道府県を比較",
+    "infoDate": "2026年12月時点",
+    "cover": {
+      "catch": "A型の平均賃金／都道府県別",
+      "sub": "令和6年度・厚生労働省の実績"
+    },
+    "blogCta": false,
+    "genre": "chiiki"
+  },
+  {
     "slug": "saiyo-daikou",
     "file": "comparisons/saiyo-daikou-comparison.html",
     "title": "福祉の採用代行｜3社の比較",
