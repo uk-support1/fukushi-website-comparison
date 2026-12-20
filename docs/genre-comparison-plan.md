@@ -21,6 +21,14 @@
 | 12/15 ✅ | 情報発信 | ホームページ更新代行（koushin-daikou）公開 | 月額、更新回数、文章作成の有無 |
 | 12/16 ✅ | 地域別 | B型の平均工賃 47都道府県の比較（b-kouchin-todofuken）公開。個別事業所の順位づけは避け、厚労省の公表データで地域を比較 | 客観的な基準（公表情報・評価の公表状況など）を先に定義 |
 | 12/17 ✅ | 採用 | 採用代行（saiyo-daikou）公開 | 費用、対応範囲 |
-| 12/18〜20 | 全体 | ✅12/18 トップページのジャンル別の導線（comparisons.json の genre、build-blog.cjs の renderCompareGroups）。✅12/19 A型の平均賃金 47都道府県（a-chingin-todofuken）公開。全記事の見直し（最終日は作業量の制限なし） | — |
+| 12/18〜20 | 全体 | ✅12/18 トップページのジャンル別の導線（comparisons.json の genre、build-blog.cjs の renderCompareGroups）。✅12/19 A型の平均賃金 47都道府県（a-chingin-todofuken）公開。✅12/20 全記事の見直し（メタ情報・構造化データ・確認日・開示・表示崩れ・数字の整合を確認）と「関連する比較」の自動生成 | — |
 
 日程・ジャンルは、確認できる情報の量（3社以上）に応じて入れ替える。
+
+## 運用メモ（2026-12-20 時点）
+
+- 新しい比較記事は `assets/data/comparisons.json` に `genre`（`homepage`／`saiyo`／`shukyaku`／`hasshin`／`chiiki`）を付ける。トップページの比較記事はジャンル別に自動で並ぶ（`scripts/build-blog.cjs` の `renderCompareGroups`）。
+- `homepage` 以外の記事は、本文の開示欄の前に `<!-- RELATED:START -->` と `<!-- RELATED:END -->` を置くと、`node scripts/build-blog.cjs` で同じジャンルの記事とほかのジャンルへのリンク（関連する比較）が自動で入る（`updateRelatedComparisons`）。
+- 会社以外を比べる記事は `countLabel` で「◯つの依頼先を比較」「47都道府県を比較」などの表示にする。
+- 地域別は、個々の事業所に順位を付けず、国や自治体の公表データで地域を比べる（例：工賃・賃金の実績）。
+- 画像依頼 0006〜0008 は 2026-12-20 時点で未着。記事は画像なしでも成り立つ構成にしてある。

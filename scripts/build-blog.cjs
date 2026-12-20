@@ -499,6 +499,41 @@ function renderCompareGroups() {
   return [nav, ...blocks].join('\n\n');
 }
 
+// 採用・集客・情報発信・地域別の比較記事の末尾に「関連する比較」を入れる（<!-- RELATED:START --> ～ <!-- RELATED:END --> を置換）
+function updateRelatedComparisons() {
+  for (const c of COMPARISONS) {
+    const genre = c.genre || 'homepage';
+    if (genre === 'homepage') continue;
+    const file = path.join(ROOT, c.file);
+    let src = fs.readFileSync(file, 'utf8');
+    const re = /<!-- RELATED:START -->[\s\S]*?<!-- RELATED:END -->/;
+    if (!re.test(src)) continue;
+    const g = COMPARE_GENRES.find(x => x.id === genre);
+    const same = COMPARISONS.filter(x => (x.genre || 'homepage') === genre && x.slug !== c.slug);
+    const others = COMPARE_GENRES.filter(x => x.id !== genre);
+    const rel = p => p.replace(/^comparisons\//, '');
+    const html = `<!-- RELATED:START -->
+  <section class="cw-section cw-section--tight cw-related-compare">
+    <div class="container">
+      <div class="cw-wrap">
+        <h2 class="cw-related-compare__title">関連する比較</h2>
+${same.length ? `        <p class="cw-related-compare__label">${esc(g.label)}の比較</p>
+        <ul class="cw-related-compare__list">
+${same.map(x => `          <li><a href="${rel(x.file)}">${esc(x.cardTitle)}</a></li>`).join('\n')}
+        </ul>
+` : ''}        <p class="cw-related-compare__label">ほかのジャンル</p>
+        <ul class="cw-related-compare__genres">
+${others.map(x => `          <li><a href="../#genre-${x.id}">${esc(x.label)}</a></li>`).join('\n')}
+        </ul>
+      </div>
+    </div>
+  </section>
+  <!-- RELATED:END -->`;
+    src = src.replace(re, html);
+    fs.writeFileSync(file, src);
+  }
+}
+
 function updateTopPage(posts) {
   const file = path.join(ROOT, 'index.html');
   let src = fs.readFileSync(file, 'utf8');
@@ -543,6 +578,7 @@ function main() {
   writeFile('about/index.html', renderAbout());
   writeFile('sitemap.xml', renderSitemap(posts));
   updateTopPage(posts);
+  updateRelatedComparisons();
   console.log(`ブログ記事 ${posts.length} 件を生成しました（基準日 ${TODAY}）。`);
 }
 
