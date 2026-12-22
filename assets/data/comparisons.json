@@ -330,5 +330,21 @@
     },
     "blogCta": false,
     "genre": "saiyo"
+  },
+  {
+    "slug": "yoyaku-tool",
+    "file": "comparisons/yoyaku-tool-comparison.html",
+    "title": "見学・体験の予約受付ツール｜4つの比較（福祉事業所向け）",
+    "cardTitle": "見学・体験の予約受付ツール",
+    "desc": "RESERVA・Airリザーブ・STORES 予約・Googleカレンダーを、無料プランの範囲、有料プランの1年間の費用、リマインドの有無で比較。",
+    "companies": 4,
+    "countLabel": "4つのツールを比較",
+    "infoDate": "2026年12月時点",
+    "cover": {
+      "catch": "見学・体験の予約受付／ツールの比較",
+      "sub": "無料の範囲とリマインド"
+    },
+    "blogCta": false,
+    "genre": "shukyaku"
   }
 ]

@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Admin analytics exclusion: must run before gtag.js (?analytics=off / ?analytics=on) -->
+<script>
+(function(){
+  var ID='G-KNYX0KWWLY',K='ga_exclude',m=null,err=false,note=null;
+  function hasCk(){try{return /(?:^|;\s*)ga_exclude=1(?:;|$)/.test(document.cookie)}catch(e){return false}}
+  function hasLs(){try{return localStorage.getItem(K)==='1'}catch(e){return false}}
+  function isOn(){return hasCk()||hasLs()}
+  function put(v){
+    try{document.cookie=K+'='+(v?'1':'')+'; Path=/; SameSite=Lax; Max-Age='+(v?34560000:0)+(location.protocol==='https:'?'; Secure':'')}catch(e){}
+    try{if(v)localStorage.setItem(K,'1');else localStorage.removeItem(K)}catch(e){}
+  }
+  var q=location.search;
+  if(q.length>1){
+    var parts=q.slice(1).split('&'),keep=[];
+    for(var i=0;i<parts.length;i++){
+      var kv=parts[i].split('='),key=kv[0];
+      try{key=decodeURIComponent(key)}catch(e){}
+      var val=kv.slice(1).join('=');
+      if(key==='analytics'&&(val==='off'||val==='on'))m=val;else keep.push(parts[i]);
+    }
+    if(m){
+      put(m==='off');
+      err=m==='off'?!isOn():isOn();
+      note=err?'設定を保存できませんでした。ブラウザのCookie設定をご確認ください':m==='off'?'このブラウザはアクセス解析から除外されました':'アクセス解析の除外設定を解除しました';
+      try{history.replaceState(history.state,'',location.pathname+(keep.length?'?'+keep.join('&'):'')+location.hash)}catch(e){}
+    }
+  }
+  if(isOn()){window['ga-disable-'+ID]=true;if(!m)put(true)}
+  else if(m==='off'){window['ga-disable-'+ID]=true}
+  if(note){
+    var show=function(){
+      var d=document.createElement('div');
+      d.setAttribute('role','status');
+      d.textContent=note;
+      d.style.cssText='position:fixed;left:50%;bottom:20px;transform:translateX(-50%);max-width:calc(100% - 32px);padding:10px 16px;border-radius:6px;color:#fff;font:13px/1.6 sans-serif;z-index:2147483647;pointer-events:none;box-shadow:0 2px 8px rgba(0,0,0,.25);background:'+(err?'#b3401f':'#1e493c');
+      document.body.appendChild(d);
+      setTimeout(function(){if(d.parentNode)d.parentNode.removeChild(d)},4000);
+    };
+    if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',show);else show();
+  }
+})();
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KNYX0KWWLY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-KNYX0KWWLY');
+</script>
+
+<title>見学・体験の予約受付ツール｜4つを料金とリマインドで比較（福祉事業所向け・2026年版）｜福祉ホームページ制作比較ガイド</title>
+<meta name="description" content="福祉事業所の見学・体験の予約受付に使えるツール4つ（RESERVA・Airリザーブ・STORES 予約・Googleカレンダー）を、無料プランの範囲、有料プランの1年間の費用、リマインドの有無で比較。福祉事業所で使うときの注意点も。">
+<link rel="canonical" href="https://fukushi-hp-hikaku.com/comparisons/yoyaku-tool-comparison.html">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="見学・体験の予約受付ツール｜4つを料金とリマインドで比較（福祉事業所向け・2026年版）">
+<meta property="og:description" content="福祉事業所の見学・体験の予約受付に使えるツール4つ（RESERVA・Airリザーブ・STORES 予約・Googleカレンダー）を、無料プランの範囲、有料プランの1年間の費用、リマインドの有無で比較。福祉事業所で使うときの注意点も。">
+<meta property="og:url" content="https://fukushi-hp-hikaku.com/comparisons/yoyaku-tool-comparison.html">
+<meta property="og:site_name" content="福祉ホームページ制作比較ガイド">
+<meta property="og:image" content="https://fukushi-hp-hikaku.com/assets/images/comparisons/yoyaku-tool/card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="見学・体験の予約受付ツール｜4つを料金とリマインドで比較（福祉事業所向け・2026年版）">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "headline": "見学・体験の予約受付ツール｜4つを料金とリマインドで比較（福祉事業所向け・2026年版）",
+  "url": "https://fukushi-hp-hikaku.com/comparisons/yoyaku-tool-comparison.html",
+  "datePublished": "2026-12-22",
+  "dateModified": "2026-12-22",
+  "image": "https://fukushi-hp-hikaku.com/assets/images/comparisons/yoyaku-tool/card.jpg",
+  "publisher": {
+    "@type": "Organization",
+    "name": "福祉ホームページ制作比較ガイド"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://fukushi-hp-hikaku.com/" },
+    { "@type": "ListItem", "position": 2, "name": "見学・体験の予約受付ツールの比較", "item": "https://fukushi-hp-hikaku.com/comparisons/yoyaku-tool-comparison.html" }
+  ]
+}
+</script>
+
+<link rel="icon" href="../favicon.ico?v=3" sizes="any">
+<link rel="icon" type="image/png" sizes="16x16" href="../favicon-v3-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-v3-32x32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="../favicon-v3-48x48.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon-v3.png">
+<link rel="icon" type="image/png" sizes="192x192" href="https://fukushi-hp-hikaku.com/favicon-v3-192x192.png">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="theme-color" content="#1e493c">
+
+<link rel="stylesheet" href="../assets/css/base.css">
+<link rel="stylesheet" href="../assets/css/comparison.css">
+<link rel="stylesheet" href="../assets/css/theme-bright.css">
+</head>
+<body class="cw-page cw-theme-bright">
+
+<header class="site-header">
+<div class="container site-header__inner">
+<a class="site-header__logo" href="../">
+<span class="site-header__logo-icon"><img src="../assets/images/brand/logo.png" alt=""></span>
+<span class="site-header__logo-text">福祉ホームページ制作比較ガイド</span>
+</a>
+
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="global-nav">
+<span class="nav-toggle__bar"></span>
+<span class="nav-toggle__bar"></span>
+<span class="nav-toggle__bar"></span>
+</button>
+
+<nav class="global-nav" id="global-nav">
+<ul class="global-nav__list">
+<li class="global-nav__item"><a class="global-nav__link" href="../#comparisons">比較記事</a></li>
+<li class="global-nav__item"><a class="global-nav__link" href="../blog/">お役立ち記事</a></li>
+<li class="global-nav__item"><a class="global-nav__link" href="../#criteria">比較基準</a></li>
+<li class="global-nav__item"><a class="global-nav__link" href="../about/">運営者情報</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<main>
+
+  <!-- ===== ヒーロー ===== -->
+  <section class="cwb-hero">
+    <div class="container">
+      <div class="cwb-hero-inner">
+        <div>
+          <p class="cwb-hero-tag">集客支援の比較</p>
+          <h1>見学・体験の予約受付ツール<br>4つを料金とリマインドで比較（2026年版）</h1>
+          <p class="cwb-hero-lead">ホームページから24時間、見学や体験の申し込みを受け付ける。無料で始められる範囲と、福祉事業所で気をつけたいことも</p>
+          <p class="cwb-hero-note">2026年12月22日時点の公式情報をもとに比較</p>
+          <a href="#compare-table" class="btn">まず比較表を見る</a>
+        </div>
+        <div class="cwb-hero-visual">
+          <ul class="cwb-hero-stats">
+            <li><strong>0円</strong>4つとも無料で始められる</li>
+            <li><strong>4.6万円～</strong>有料プランの1年間（最も安い年払い）</li>
+            <li><strong>前日</strong>リマインドで、うっかり忘れを防ぐ</li>
+            <li><strong>最小限</strong>フォームで聞くのは連絡に必要なことだけ</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 導入文・目次 ===== -->
+  <section class="cw-section cw-section--tight">
+    <div class="container">
+      <div class="cw-wrap">
+        <p>「見学したいけれど、日中は電話しにくい」という保護者や利用希望者は少なくありません。ホームページに予約受付ツールを置くと、空いている日時を見て、夜や休日でも見学・体験を申し込んでもらえます。職員にとっても、電話の取り次ぎや日程の調整が減ります。</p>
+        <p>この記事では、無料プランのある<strong>4つの予約受付ツール</strong>（RESERVA／Airリザーブ／STORES 予約／Googleカレンダーの予約スケジュール）について、公式サイトで確認できた料金・予約件数・リマインドの有無を比べます。あわせて、福祉事業所で使うときに気をつけたいことも整理します。</p>
+        <p>4つとも無料で始められるため、掲載順は<strong>有料プランに切り替えたときの最も安い1年間の費用（税込）の安い順</strong>です。Googleカレンダーは、有料のGoogleのプランの料金を公式ページで確認できなかったため、最後に載せています。「おすすめNo.1」を決める記事ではありません。</p>
+
+        <h2 class="cw-toc-title">目次</h2>
+        <div class="cw-toc-box">
+          <nav class="cw-toc" aria-label="目次">
+            <a href="#compare-table"><span class="num">1．</span><span class="label">4つの予約受付ツールの比較表</span><span class="arrow">›</span></a>
+            <a href="#by-purpose"><span class="num">2．</span><span class="label">事業所の状況別に選ぶ</span><span class="arrow">›</span></a>
+            <a href="#companies"><span class="num">3．</span><span class="label">4つの料金・特徴</span><span class="arrow">›</span></a>
+            <a href="#how-to-choose"><span class="num">4．</span><span class="label">福祉事業所で予約受付を使うときの5つの注意</span><span class="arrow">›</span></a>
+            <a href="#summary"><span class="num">5．</span><span class="label">まとめ｜まず無料で試し、件数とリマインドで選ぶ</span><span class="arrow">›</span></a>
+            <a href="#faq"><span class="num">6．</span><span class="label">よくある質問</span><span class="arrow">›</span></a>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 1．比較表 ===== -->
+  <section class="cw-section cw-section--tight" id="compare-table">
+    <div class="container">
+      <div class="cw-wrap-wide">
+        <div class="cw-banner cw-banner--overlay cw-chapter-banner cwb-chapter-banner">
+          <img src="../assets/images/comparisons/bright/chapter-compare.jpg" alt="職員2人が色とりどりのカードを並べて見比べているイラスト" width="1130" height="377" loading="lazy">
+          <div class="cw-banner-scrim"></div>
+          <div class="cw-banner-text">
+            <h2>1．4つの予約受付ツールの比較表</h2>
+          </div>
+        </div>
+        <p class="cw-section-lead">有料プランの1年間の費用は、最も安い有料プランの月額×12か月（税込）です。年払いの割引がある場合は、年払いの額で計算しています。</p>
+        <p class="cw-matrix-hint">← 左右にスライドして比較できます →</p>
+        <div class="cw-matrix-wrap">
+          <table class="cw-matrix-table">
+            <thead>
+              <tr>
+                <th scope="col"><span class="cw-matrix-sub">項目</span></th>
+                <th scope="col"><span class="cw-matrix-name">RESERVA</span><span class="cw-matrix-type">予約システム</span></th>
+                <th scope="col"><span class="cw-matrix-name">Airリザーブ</span><span class="cw-matrix-type">予約システム（リクルート）</span></th>
+                <th scope="col"><span class="cw-matrix-name">STORES 予約</span><span class="cw-matrix-type">予約システム</span></th>
+                <th scope="col"><span class="cw-matrix-name">Googleカレンダー</span><span class="cw-matrix-type">予約スケジュール機能</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">無料プラン<span class="cw-matrix-sub">月の予約件数</span></th>
+                <td class="cw-matrix-text">あり（月50件、顧客250件まで）</td>
+                <td class="cw-matrix-text cw-matrix-best">あり（予約件数は無制限）</td>
+                <td class="cw-matrix-text">あり（月50件、予約ページ2つまで）</td>
+                <td class="cw-matrix-text">あり（予約ページ1つ）</td>
+              </tr>
+              <tr>
+                <th scope="row">有料プランの1年間<span class="cw-matrix-sub">税込・最も安いプラン</span></th>
+                <td class="cw-matrix-price cw-matrix-best"><span class="cw-price-total">46,200円</span><span class="cw-price-break">ブルー 年払い月3,850円×12（月払いは月5,500円）。月200件まで</span></td>
+                <td class="cw-matrix-price"><span class="cw-price-total">66,000円</span><span class="cw-price-break">ベーシック 月5,500円×12</span></td>
+                <td class="cw-matrix-price"><span class="cw-price-total">117,480円</span><span class="cw-price-break">スモール 月9,790円×12（もう一方の表示は月12,980円）。月200件まで、最短3か月</span></td>
+                <td class="cw-matrix-price"><span class="cw-price-total">―</span><span class="cw-price-break">Google One（プレミアム以上）やGoogle Workspaceの有料プランが必要。料金は各公式ページで確認</span></td>
+              </tr>
+              <tr>
+                <th scope="row">前日などのリマインド</th>
+                <td class="cw-matrix-text">自動で送れる（機能一覧にプランの制限の注記なし）</td>
+                <td class="cw-matrix-text">ベーシック以上（無料は予約確認メールのみ）</td>
+                <td class="cw-matrix-text">スモール以上</td>
+                <td class="cw-matrix-text">自動送信は有料のGoogleのプラン</td>
+              </tr>
+              <tr>
+                <th scope="row">向いている事業所</th>
+                <td class="cw-matrix-text">安く、予約ページを作り込みたい</td>
+                <td class="cw-matrix-text">件数を気にせず、無料で長く使いたい</td>
+                <td class="cw-matrix-text">メールの一斉配信なども一緒に使いたい</td>
+                <td class="cw-matrix-text">すでにGoogleカレンダーで予定を管理している</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="cw-note">
+          <p>※確認日は2026年12月22日です。料金はいずれも公式サイトの税込表示です（Airリザーブの無料プランの欄は税の表記なし）。</p>
+          <p>※STORES 予約の料金ページには2種類の月額が並んでおり、どちらが年間契約かは明記されていません。この記事では安いほうで計算しています。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 2．状況別 ===== -->
+  <section class="cw-section" id="by-purpose">
+    <div class="container">
+      <div class="cw-wrap-wide">
+        <div class="cw-banner cw-banner--overlay cw-chapter-banner cwb-chapter-banner">
+          <img src="../assets/images/comparisons/bright/chapter-choose.jpg" alt="分かれ道の標識の前で、職員たちが地図を広げて相談しているイラスト" width="1130" height="377" loading="lazy">
+          <div class="cw-banner-scrim"></div>
+          <div class="cw-banner-text">
+            <h2>2．事業所の状況別に選ぶ</h2>
+          </div>
+        </div>
+      </div>
+      <div class="cw-wrap-wide">
+        <div class="cw-pick-grid">
+          <div class="cw-purpose-card">
+            <span class="cw-purpose-label">見学は月に数件。まず試したい</span>
+            <div class="cw-purpose-recommend"><span class="cw-purpose-recommend-label">候補：</span><span class="cw-purpose-links"><a class="cw-purpose-btn" href="#google">Googleカレンダー</a><a class="cw-purpose-btn" href="#reserva">RESERVA</a></span></div>
+            <p class="cw-purpose-desc">Googleアカウントがあれば、パソコンから予約ページを1つ作れます。RESERVAの無料プランも月50件まで受け付けられ、見学・体験の件数なら足りる事業所が多いでしょう。</p>
+          </div>
+          <div class="cw-purpose-card">
+            <span class="cw-purpose-label">件数を気にせず、無料で使いたい</span>
+            <div class="cw-purpose-recommend"><span class="cw-purpose-recommend-label">候補：</span><span class="cw-purpose-links"><a class="cw-purpose-btn" href="#airreserve">Airリザーブ</a></span></div>
+            <p class="cw-purpose-desc">無料プランでも、月の予約件数に上限がありません。ただし、前日のリマインドメールは有料のベーシック以上です。</p>
+          </div>
+          <div class="cw-purpose-card">
+            <span class="cw-purpose-label">リマインドを、できるだけ安く</span>
+            <div class="cw-purpose-recommend"><span class="cw-purpose-recommend-label">候補：</span><span class="cw-purpose-links"><a class="cw-purpose-btn" href="#reserva">RESERVA</a></span></div>
+            <p class="cw-purpose-desc">リマインド通知は機能一覧にプランの制限の注記がなく、有料のブルーも年払いなら月3,850円（税込）です。無料プランで使えるかは、試して確認しましょう。</p>
+          </div>
+          <div class="cw-purpose-card">
+            <span class="cw-purpose-label">お知らせの配信も一緒にしたい</span>
+            <div class="cw-purpose-recommend"><span class="cw-purpose-recommend-label">候補：</span><span class="cw-purpose-links"><a class="cw-purpose-btn" href="#stores">STORES 予約</a></span></div>
+            <p class="cw-purpose-desc">スモール以上で、リマインドに加えてメルマガの配信も使えます。最短3か月の契約で、4つの中では有料プランが高めです。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 3．各ツール ===== -->
+  <section class="cw-section cw-section--tight" id="companies">
+    <div class="container">
+      <div class="cw-wrap-wide">
+        <div class="cwb-chapter">
+          <h2>3．4つの料金・特徴</h2>
+          <p class="cwb-chapter-sub">良い点と注意点を、同じ基準で整理</p>
+        </div>
+      </div>
+      <div class="cw-wrap">
+        <div class="cw-company" id="reserva">
+          <span class="cw-company-type">予約システム</span>
+          <h2>RESERVA（レゼルバ）</h2>
+          <p class="cw-company-lead">予約サイトの作成、予約の受付、顧客の管理ができる予約システムです。予約完了の案内と、予約日の前のリマインドを自動で送れると案内されています。</p>
+          <div class="cw-spec-grid cw-spec-grid--price">
+            <div class="cw-spec-item cw-spec-item--main"><span class="cw-spec-label">有料プランの1年間</span><span class="cw-spec-value cw-spec-value--main">46,200円</span></div>
+            <div class="cw-spec-item"><span class="cw-spec-label">料金（税込）</span><span class="cw-spec-value cw-spec-value--sub">フリー0円（月50件）／ブルー 年払い月3,850円・月払い月5,500円（月200件）／シルバー 年払い月6,600円（月500件）ほか。初期費用・サポート費用0円</span></div>
+          </div>
+          <h3>良い点</h3>
+          <ul>
+            <li>有料プランが4つの中で最も安い（年払い）</li>
+            <li>無料プランでも月50件まで受け付けられる</li>
+          </ul>
+          <h3>注意点</h3>
+          <ul>
+            <li>無料プランは登録できる顧客が250件まで</li>
+            <li>リマインドを無料プランで使えるかは、料金ページに明記されていない</li>
+          </ul>
+          <div class="cw-btn-row">
+            <a href="https://biz.reserva.be/price/" class="btn btn--outline" target="_blank" rel="noopener noreferrer">RESERVAの料金ページを見る ↗</a>
+          </div>
+        </div>
+
+        <div class="cw-company" id="airreserve">
+          <span class="cw-company-type">予約システム（リクルート）</span>
+          <h2>Airリザーブ</h2>
+          <p class="cw-company-lead">リクルートが提供する予約管理サービスです。無料プランでも、予約管理、スマートフォンでの管理、顧客管理、予約確認メールの配信が使えます。</p>
+          <div class="cw-spec-grid cw-spec-grid--price">
+            <div class="cw-spec-item cw-spec-item--main"><span class="cw-spec-label">有料プランの1年間</span><span class="cw-spec-value cw-spec-value--main">66,000円</span></div>
+            <div class="cw-spec-item"><span class="cw-spec-label">料金（税込）</span><span class="cw-spec-value cw-spec-value--sub">フリー0円／ベーシック月5,500円／スタンダード月11,000円／プレミアムはお問い合わせ。月の予約件数はどのプランも無制限</span></div>
+          </div>
+          <h3>良い点</h3>
+          <ul>
+            <li>無料プランでも予約件数の上限がない</li>
+            <li>予約確認メールは無料プランから送れる</li>
+          </ul>
+          <h3>注意点</h3>
+          <ul>
+            <li>前日などのリマインドメールはベーシック以上</li>
+            <li>無料プランのサポートは、メールでの問い合わせのみ</li>
+          </ul>
+          <div class="cw-btn-row">
+            <a href="https://airregi.jp/reserve/cost/" class="btn btn--outline" target="_blank" rel="noopener noreferrer">Airリザーブの料金ページを見る ↗</a>
+          </div>
+        </div>
+
+        <div class="cw-company" id="stores">
+          <span class="cw-company-type">予約システム</span>
+          <h2>STORES 予約</h2>
+          <p class="cw-company-lead">予約ページの作成と予約管理ができるサービスです。有料プランでは、予約リマインドメールの自動配信やメルマガの配信が使えます。</p>
+          <div class="cw-spec-grid cw-spec-grid--price">
+            <div class="cw-spec-item cw-spec-item--main"><span class="cw-spec-label">有料プランの1年間</span><span class="cw-spec-value cw-spec-value--main">117,480円</span></div>
+            <div class="cw-spec-item"><span class="cw-spec-label">料金（税込）</span><span class="cw-spec-value cw-spec-value--sub">フリー0円（月50件）／スモール月9,790円または12,980円（月200件）／チーム月19,690円～（月300件）ほか。初期費用0円、有料プランは最短3か月</span></div>
+          </div>
+          <h3>良い点</h3>
+          <ul>
+            <li>リマインドとメルマガを一緒に使える</li>
+            <li>件数や職員数が増えたときの上位プランがそろっている</li>
+          </ul>
+          <h3>注意点</h3>
+          <ul>
+            <li>無料プランではリマインドメールを使えない</li>
+            <li>有料プランは4つの中で高めで、単月の契約はできない</li>
+          </ul>
+          <div class="cw-btn-row">
+            <a href="https://stores.fun/reserve/pricing" class="btn btn--outline" target="_blank" rel="noopener noreferrer">STORES 予約の料金ページを見る ↗</a>
+          </div>
+        </div>
+
+        <div class="cw-company" id="google">
+          <span class="cw-company-type">予約スケジュール機能</span>
+          <h2>Googleカレンダー（予約スケジュール）</h2>
+          <p class="cw-company-lead">Googleカレンダーの機能で、空いている時間を予約ページとして公開できます。無料の個人のGoogleアカウントでは、予約ページを1つ作れます。作成はパソコンのブラウザから行います。</p>
+          <div class="cw-spec-grid cw-spec-grid--price">
+            <div class="cw-spec-item cw-spec-item--main"><span class="cw-spec-label">無料で使える範囲</span><span class="cw-spec-value cw-spec-value--main">予約ページ1つ</span></div>
+            <div class="cw-spec-item"><span class="cw-spec-label">有料のGoogleのプランで増えるもの</span><span class="cw-spec-value cw-spec-value--sub">予約ページを複数、リマインダーメールの自動送信、複数のカレンダーでの空き状況の確認など（Google One プレミアム以上、Google Workspace）</span></div>
+          </div>
+          <h3>良い点</h3>
+          <ul>
+            <li>職員の予定をGoogleカレンダーで管理していれば、すぐに始められる</li>
+            <li>新しいサービスに登録しなくてよい</li>
+          </ul>
+          <h3>注意点</h3>
+          <ul>
+            <li>リマインダーメールの自動送信は、有料のGoogleのプランが必要</li>
+            <li>スマートフォンのカレンダーアプリからは作成できない</li>
+          </ul>
+          <div class="cw-btn-row">
+            <a href="https://support.google.com/calendar/answer/16287038?hl=ja" class="btn btn--outline" target="_blank" rel="noopener noreferrer">Googleの公式ヘルプを見る ↗</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 4．注意 ===== -->
+  <section class="cw-section" id="how-to-choose">
+    <div class="container">
+      <div class="cw-wrap-wide">
+        <div class="cwb-chapter">
+          <h2>4．福祉事業所で予約受付を使うときの5つの注意</h2>
+          <p class="cwb-chapter-sub">便利さと、安心して申し込める配慮を両立する</p>
+        </div>
+      </div>
+      <div class="cw-wrap-wide">
+        <div class="cw-guide-grid">
+          <div class="cw-guide-card">
+            <h3>1．フォームで聞くのは、連絡に必要なことだけ</h3>
+            <p>名前・連絡先・希望日時・見学か体験か、くらいにとどめます。障害の内容や病歴などは、予約の段階で書いてもらう必要はありません。くわしい話は、見学の日に直接うかがいましょう。</p>
+          </div>
+          <div class="cw-guide-card">
+            <h3>2．電話での受付も残す</h3>
+            <p>ネットでの申し込みが苦手な人もいます。予約ページの近くに電話番号と受付時間を書き、どちらからでも申し込めるようにします。</p>
+          </div>
+          <div class="cw-guide-card">
+            <h3>3．「予約確定」と「仮予約」を分ける</h3>
+            <p>送迎の有無や職員の都合で、すぐに確定できないこともあります。「申し込み後、事業所から連絡して確定します」と書いておくと、行き違いを防げます。</p>
+          </div>
+          <div class="cw-guide-card">
+            <h3>4．リマインドで、日時をもう一度伝える</h3>
+            <p>前日に日時・場所・持ち物を知らせると、うっかり忘れや当日の迷いが減ります。無料プランで使えない場合は、職員からの連絡で補いましょう。</p>
+          </div>
+          <div class="cw-guide-card">
+            <h3>5．ログイン情報は事業所で管理する</h3>
+            <p>予約には個人情報が含まれます。職員が交代しても管理できるよう、アカウントは事業所のものにし、使う人を決めておきます。予約ページは、<a href="shukyaku-keisaisaki-comparison.html">ホームページやGoogleマップなどの掲載先</a>からリンクしましょう。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 5．まとめ ===== -->
+  <section class="cw-section cw-section--tight" id="summary">
+    <div class="container">
+      <div class="cw-wrap-wide">
+        <div class="cw-banner cw-banner--overlay cw-chapter-banner cwb-chapter-banner">
+          <img src="../assets/images/comparisons/bright/chapter-summary.jpg" alt="職員たちが笑顔でハイタッチをしているイラスト" width="1130" height="377" loading="lazy">
+          <div class="cw-banner-scrim"></div>
+          <div class="cw-banner-text">
+            <h2>5．まとめ｜まず無料で試し、件数とリマインドで選ぶ</h2>
+          </div>
+        </div>
+      </div>
+      <div class="cw-wrap">
+        <p>見学・体験の予約は、多くの事業所で月に数件から数十件です。4つとも<strong>無料プランから始められる</strong>ので、まず1つ試し、職員が使いやすいか、申し込む人に分かりやすいかを確かめましょう。そのうえで、<strong>月の件数</strong>と<strong>前日のリマインドが必要か</strong>で選ぶと決めやすくなります。</p>
+        <ul>
+          <li>すでにGoogleカレンダーを使っている → Googleカレンダーの予約スケジュール（無料で1ページ）</li>
+          <li>件数を気にせず無料で → Airリザーブ（無料、リマインドは1年6.6万円～）</li>
+          <li>安くリマインドまで → RESERVA（有料は1年4.62万円～）</li>
+          <li>配信も一緒に → STORES 予約（有料は1年11.7万円～）</li>
+        </ul>
+        <p>どれを使う場合も、<strong>聞く項目は最小限、電話の窓口も残す、確定の連絡の流れを決める</strong>の3つを押さえておきましょう。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 6．よくある質問 ===== -->
+  <section class="cw-section cw-section--tight" id="faq">
+    <div class="container">
+      <div class="cw-wrap">
+        <h2 class="cw-faq-title">6．よくある質問</h2>
+        <details class="cw-faq-item">
+          <summary>ホームページに予約ページを載せるには、どうすればよいですか？</summary>
+          <div class="cw-faq-a">
+            <p>4つとも、予約ページのURLが発行されます。ホームページに「見学・体験を予約する」というボタンを置き、そのURLにリンクするのが簡単です。Googleマップのビジネスプロフィールや、LINE・Instagramのプロフィールにも同じURLを載せられます。</p>
+          </div>
+        </details>
+        <details class="cw-faq-item">
+          <summary>無料プランのままで、ずっと使えますか？</summary>
+          <div class="cw-faq-a">
+            <p>4つとも無料プランが用意されています。ただし、RESERVAとSTORES 予約は月50件まで、Googleカレンダーは予約ページ1つまでなどの制限があります。リマインドの自動送信が必要になったときなどに、有料プランを検討しましょう。料金や内容は変わることがあるため、公式サイトで確認してください。</p>
+          </div>
+        </details>
+        <details class="cw-faq-item">
+          <summary>問い合わせフォームだけでは足りませんか？</summary>
+          <div class="cw-faq-a">
+            <p>問い合わせフォームでも見学の申し込みは受けられます。予約受付ツールの違いは、空いている日時を見て選べることと、確認やリマインドのメールを自動で送れることです。日程調整のやり取りが負担になっている場合は、予約受付ツールが役立ちます。</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- RELATED:START -->
+  <section class="cw-section cw-section--tight cw-related-compare">
+    <div class="container">
+      <div class="cw-wrap">
+        <h2 class="cw-related-compare__title">関連する比較</h2>
+        <p class="cw-related-compare__label">集客の比較</p>
+        <ul class="cw-related-compare__list">
+          <li><a href="shukyaku-keisaisaki-comparison.html">利用者集客の掲載先</a></li>
+          <li><a href="meo-comparison.html">Googleマップ（MEO）対策</a></li>
+          <li><a href="chirashi-seisaku-comparison.html">チラシ・パンフレットの依頼先</a></li>
+        </ul>
+        <p class="cw-related-compare__label">ほかのジャンル</p>
+        <ul class="cw-related-compare__genres">
+          <li><a href="../#genre-homepage">ホームページ制作</a></li>
+          <li><a href="../#genre-saiyo">採用</a></li>
+          <li><a href="../#genre-hasshin">情報発信</a></li>
+          <li><a href="../#genre-chiiki">地域別</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <!-- RELATED:END -->
+
+  <!-- ===== 本記事の比較について（開示） ===== -->
+  <section class="cw-disclosure">
+    <div class="container">
+      <div class="cw-wrap">
+        <h2>本記事の比較について</h2>
+        <div class="cw-disclosure-box">
+          <p>本記事は、各サービスの公式サイトとGoogleのヘルプで公開されている情報をもとに、見学・体験の予約受付に使えるツールの料金と内容を比較しています。確認日は2026年12月22日です。</p>
+          <p>有料プランの1年間の費用は、最も安い有料プランの月額×12か月（税込）で、年払いの割引がある場合は年払いの額です。掲載順は、その費用の安い順です。Googleカレンダーは、有料のGoogleのプランの料金を公式ページで確認できなかったため、最後に掲載しています。</p>
+          <p>当サイトは、ホームページ制作会社の福祉ITパートナーの関連会社が運営しています。同社の公式サイトでは、見学・体験の予約受付ツールにあたるサービス・料金を確認できなかったため、本記事には掲載していません。掲載した各サービスから、広告費・紹介料は受け取っていません。</p>
+          <p>掲載したのは、無料プランがあり、公式サイトで料金を確認できたツールの一部で、すべてを網羅したものではありません。料金やサービス内容は変更される場合があります。最新の情報は、各サービスの公式サイトで直接ご確認ください。</p>
+          <p>主な出典：<a href="https://biz.reserva.be/price/" target="_blank" rel="noopener noreferrer">RESERVA 料金</a>／<a href="https://reserva.be/" target="_blank" rel="noopener noreferrer">RESERVA</a>／<a href="https://airregi.jp/reserve/" target="_blank" rel="noopener noreferrer">Airリザーブ</a>／<a href="https://airregi.jp/reserve/cost/" target="_blank" rel="noopener noreferrer">Airリザーブ 料金</a>／<a href="https://stores.fun/reserve/pricing" target="_blank" rel="noopener noreferrer">STORES 予約 料金</a>／<a href="https://support.google.com/calendar/answer/10729749?hl=ja" target="_blank" rel="noopener noreferrer">Google（予約スケジュールを作成する）</a>／<a href="https://support.google.com/calendar/answer/16287038?hl=ja" target="_blank" rel="noopener noreferrer">Google（予約スケジュールのプレミアム機能を比較する）</a>／<a href="https://fukushi-it-partner.com/" target="_blank" rel="noopener noreferrer">福祉ITパートナー</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+
+
+
+
+<footer class="site-footer">
+<div class="container">
+<p class="site-footer__sitename">福祉ホームページ制作比較ガイド</p>
+<nav class="site-footer__nav" aria-label="フッターナビゲーション">
+<ul>
+<li><a href="../">トップページ</a></li>
+<li><a href="../#comparisons">比較記事一覧</a></li>
+<li><a href="../blog/">お役立ち記事</a></li>
+<li><a href="../#criteria">比較基準</a></li>
+<li><a href="../about/">運営者情報・編集方針</a></li>
+</ul>
+</nav>
+<p class="site-footer__disclaimer">掲載情報は作成時点の公式情報をもとにしています。契約前に各社公式サイトで最新情報をご確認ください。</p>
+<p class="site-footer__disclosure">当サイトは、掲載企業の一社である福祉ITパートナーの関連会社が運営しています。</p>
+<p class="site-footer__copyright">&copy; 福祉ホームページ制作比較ガイド</p>
+</div>
+</footer>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
