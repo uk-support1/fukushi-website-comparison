@@ -346,5 +346,21 @@
     },
     "blogCta": false,
     "genre": "shukyaku"
+  },
+  {
+    "slug": "line-unyo",
+    "file": "comparisons/line-unyo-comparison.html",
+    "title": "LINE公式アカウントの運用｜自分で・ツール・代行の比較（福祉事業所向け）",
+    "cardTitle": "LINE公式アカウントの運用",
+    "desc": "自分で運用・Lステップ・運用代行のLキテを、1年間の費用、配信数、代行の範囲で比較。福祉事業所で気をつけたいことも。",
+    "companies": 3,
+    "countLabel": "3つの運用のしかたを比較",
+    "infoDate": "2026年12月時点",
+    "cover": {
+      "catch": "LINE公式アカウント／運用のしかたの比較",
+      "sub": "費用・配信数・代行の範囲"
+    },
+    "blogCta": false,
+    "genre": "hasshin"
   }
 ]
