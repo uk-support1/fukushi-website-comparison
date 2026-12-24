@@ -362,5 +362,21 @@
     },
     "blogCta": false,
     "genre": "hasshin"
+  },
+  {
+    "slug": "kenshu-elearning",
+    "file": "comparisons/kenshu-elearning-comparison.html",
+    "title": "障害福祉の職員研修・eラーニング｜4つの比較",
+    "cardTitle": "職員研修・eラーニング",
+    "desc": "厚生労働省の研修動画・Special Learning・ジョブメドレーアカデミー・ウェルビーラーニングを、職員10人・20人の1年間の費用と法定研修の講座で比較。",
+    "companies": 4,
+    "countLabel": "4つの動画研修を比較",
+    "infoDate": "2026年12月時点",
+    "cover": {
+      "catch": "職員研修・eラーニング／動画研修の比較",
+      "sub": "職員10人・20人の1年間の費用"
+    },
+    "blogCta": false,
+    "genre": "saiyo"
   }
 ]
