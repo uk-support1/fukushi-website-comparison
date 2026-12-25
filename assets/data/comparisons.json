@@ -378,5 +378,21 @@
     },
     "blogCta": false,
     "genre": "saiyo"
+  },
+  {
+    "slug": "web-koukoku",
+    "file": "comparisons/web-koukoku-comparison.html",
+    "title": "Web広告の運用代行｜自分で・代行2社の比較（福祉事業所向け）",
+    "cardTitle": "Web広告の運用代行",
+    "desc": "自分で運用・サイバーホルン・ニュートラルワークスを、手数料、最低出稿額、代行の範囲で比較。広告で気をつけたい表現も。",
+    "companies": 3,
+    "countLabel": "3つの方法を比較",
+    "infoDate": "2026年12月時点",
+    "cover": {
+      "catch": "Web広告の運用代行／3つの方法の比較",
+      "sub": "手数料と最低出稿額"
+    },
+    "blogCta": false,
+    "genre": "shukyaku"
   }
 ]
