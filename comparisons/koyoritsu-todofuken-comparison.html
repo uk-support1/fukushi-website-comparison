@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Admin analytics exclusion: must run before gtag.js (?analytics=off / ?analytics=on) -->
+<script>
+(function(){
+  var ID='G-KNYX0KWWLY',K='ga_exclude',m=null,err=false,note=null;
+  function hasCk(){try{return /(?:^|;\s*)ga_exclude=1(?:;|$)/.test(document.cookie)}catch(e){return false}}
+  function hasLs(){try{return localStorage.getItem(K)==='1'}catch(e){return false}}
+  function isOn(){return hasCk()||hasLs()}
+  function put(v){
+    try{document.cookie=K+'='+(v?'1':'')+'; Path=/; SameSite=Lax; Max-Age='+(v?34560000:0)+(location.protocol==='https:'?'; Secure':'')}catch(e){}
+    try{if(v)localStorage.setItem(K,'1');else localStorage.removeItem(K)}catch(e){}
+  }
+  var q=location.search;
+  if(q.length>1){
+    var parts=q.slice(1).split('&'),keep=[];
+    for(var i=0;i<parts.length;i++){
+      var kv=parts[i].split('='),key=kv[0];
+      try{key=decodeURIComponent(key)}catch(e){}
+      var val=kv.slice(1).join('=');
+      if(key==='analytics'&&(val==='off'||val==='on'))m=val;else keep.push(parts[i]);
+    }
+    if(m){
+      put(m==='off');
+      err=m==='off'?!isOn():isOn();
+      note=err?'設定を保存できませんでした。ブラウザのCookie設定をご確認ください':m==='off'?'このブラウザはアクセス解析から除外されました':'アクセス解析の除外設定を解除しました';
+      try{history.replaceState(history.state,'',location.pathname+(keep.length?'?'+keep.join('&'):'')+location.hash)}catch(e){}
+    }
+  }
+  if(isOn()){window['ga-disable-'+ID]=true;if(!m)put(true)}
+  else if(m==='off'){window['ga-disable-'+ID]=true}
+  if(note){
+    var show=function(){
+      var d=document.createElement('div');
+      d.setAttribute('role','status');
+      d.textContent=note;
+      d.style.cssText='position:fixed;left:50%;bottom:20px;transform:translateX(-50%);max-width:calc(100% - 32px);padding:10px 16px;border-radius:6px;color:#fff;font:13px/1.6 sans-serif;z-index:2147483647;pointer-events:none;box-shadow:0 2px 8px rgba(0,0,0,.25);background:'+(err?'#b3401f':'#1e493c');
+      document.body.appendChild(d);
+      setTimeout(function(){if(d.parentNode)d.parentNode.removeChild(d)},4000);
+    };
+    if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',show);else show();
+  }
+})();
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KNYX0KWWLY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-KNYX0KWWLY');
+</script>
+
+<title>障害者の雇用率 47都道府県を比較｜民間企業の実雇用率と達成企業の割合（令和8年）｜福祉ホームページ制作比較ガイド</title>
+<meta name="description" content="厚生労働省「令和8年 障害者雇用状況の集計結果」をもとに、民間企業の障害者の実雇用率と法定雇用率を達成した企業の割合を47都道府県で比較。全国は2.47％、最も高いのは沖縄県の3.35％。">
+<link rel="canonical" href="https://fukushi-hp-hikaku.com/comparisons/koyoritsu-todofuken-comparison.html">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="障害者の雇用率 47都道府県を比較｜民間企業の実雇用率と達成企業の割合（令和8年）">
+<meta property="og:description" content="厚生労働省「令和8年 障害者雇用状況の集計結果」をもとに、民間企業の障害者の実雇用率と法定雇用率を達成した企業の割合を47都道府県で比較。全国は2.47％、最も高いのは沖縄県の3.35％。">
+<meta property="og:url" content="https://fukushi-hp-hikaku.com/comparisons/koyoritsu-todofuken-comparison.html">
+<meta property="og:site_name" content="福祉ホームページ制作比較ガイド">
+<meta property="og:image" content="https://fukushi-hp-hikaku.com/assets/images/comparisons/koyoritsu-todofuken/card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="障害者の雇用率 47都道府県を比較｜民間企業の実雇用率と達成企業の割合（令和8年）">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "headline": "障害者の雇用率 47都道府県を比較｜民間企業の実雇用率と達成企業の割合（令和8年）",
+  "url": "https://fukushi-hp-hikaku.com/comparisons/koyoritsu-todofuken-comparison.html",
+  "datePublished": "2026-12-26",
+  "dateModified": "2026-12-26",
+  "image": "https://fukushi-hp-hikaku.com/assets/images/comparisons/koyoritsu-todofuken/card.jpg",
+  "publisher": {
+    "@type": "Organization",
+    "name": "福祉ホームページ制作比較ガイド"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://fukushi-hp-hikaku.com/" },
+    { "@type": "ListItem", "position": 2, "name": "障害者の雇用率（都道府県別）の比較", "item": "https://fukushi-hp-hikaku.com/comparisons/koyoritsu-todofuken-comparison.html" }
+  ]
+}
+</script>
+
+<link rel="icon" href="../favicon.ico?v=3" sizes="any">
+<link rel="icon" type="image/png" sizes="16x16" href="../favicon-v3-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-v3-32x32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="../favicon-v3-48x48.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon-v3.png">
+<link rel="icon" type="image/png" sizes="192x192" href="https://fukushi-hp-hikaku.com/favicon-v3-192x192.png">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="theme-color" content="#1e493c">
+
+<link rel="stylesheet" href="../assets/css/base.css">
+<link rel="stylesheet" href="../assets/css/comparison.css">
+<link rel="stylesheet" href="../assets/css/theme-bright.css">
+</head>
+<body class="cw-page cw-theme-bright">
+
+<header class="site-header">
+<div class="container site-header__inner">
+<a class="site-header__logo" href="../">
+<span class="site-header__logo-icon"><img src="../assets/images/brand/logo.png" alt=""></span>
+<span class="site-header__logo-text">福祉ホームページ制作比較ガイド</span>
+</a>
+
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="global-nav">
+<span class="nav-toggle__bar"></span>
+<span class="nav-toggle__bar"></span>
+<span class="nav-toggle__bar"></span>
+</button>
+
+<nav class="global-nav" id="global-nav">
+<ul class="global-nav__list">
+<li class="global-nav__item"><a class="global-nav__link" href="../#comparisons">比較記事</a></li>
+<li class="global-nav__item"><a class="global-nav__link" href="../blog/">お役立ち記事</a></li>
+<li class="global-nav__item"><a class="global-nav__link" href="../#criteria">比較基準</a></li>
+<li class="global-nav__item"><a class="global-nav__link" href="../about/">運営者情報</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<main>
+
+  <!-- ===== ヒーロー ===== -->
+  <section class="cwb-hero">
+    <div class="container">
+      <div class="cwb-hero-inner">
+        <div>
+          <p class="cwb-hero-tag">地域別の比較</p>
+          <h1>障害者の雇用率<br>47都道府県を比較（令和8年）</h1>
+          <p class="cwb-hero-lead">厚生労働省が公表した民間企業の実雇用率と、法定雇用率を達成した企業の割合を、都道府県ごとに一覧に</p>
+          <p class="cwb-hero-note">出典：厚生労働省「令和8年 障害者雇用状況の集計結果」（2026年12月26日確認）</p>
+          <a href="#ranking" class="btn">都道府県の一覧を見る</a>
+        </div>
+        <div class="cwb-hero-visual">
+          <ul class="cwb-hero-stats">
+            <li><strong>2.47％</strong>民間企業の実雇用率（全国）</li>
+            <li><strong>72.9万人</strong>民間企業で働く障害のある人（全国）</li>
+            <li><strong>3.35％</strong>最も高い沖縄県</li>
+            <li><strong>2.7％</strong>2026年7月からの民間企業の法定雇用率</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 導入文・目次 ===== -->
+  <section class="cw-section cw-section--tight">
+    <div class="container">
+      <div class="cw-wrap">
+        <p>企業には、従業員のうち一定の割合以上の障害のある人を雇う義務があり、この割合を<strong>法定雇用率</strong>といいます。厚生労働省は毎年、6月1日時点で企業が実際に雇っている割合（<strong>実雇用率</strong>）を集計し、全国・都道府県ごとに公表しています。</p>
+        <p>この記事では、厚生労働省の「<strong>令和8年 障害者雇用状況の集計結果</strong>」をもとに、民間企業の実雇用率と、法定雇用率を達成した企業の割合を47都道府県で比べます。就労移行支援や就労定着支援、A型・B型から一般就労をめざす方と、支援する事業所にとって、地域の雇用の状況をつかむ目安としてご覧ください。個々の企業や事業所の良し悪しを示すものではありません。</p>
+
+        <h2 class="cw-toc-title">目次</h2>
+        <div class="cw-toc-box">
+          <nav class="cw-toc" aria-label="目次">
+            <a href="#national"><span class="num">1．</span><span class="label">全国の状況</span><span class="arrow">›</span></a>
+            <a href="#ranking"><span class="num">2．</span><span class="label">47都道府県の実雇用率の一覧</span><span class="arrow">›</span></a>
+            <a href="#findings"><span class="num">3．</span><span class="label">一覧から分かること</span><span class="arrow">›</span></a>
+            <a href="#caution"><span class="num">4．</span><span class="label">実雇用率を見るときの4つの注意</span><span class="arrow">›</span></a>
+            <a href="#for-office"><span class="num">5．</span><span class="label">事業所の方へ｜一般就労への支援をホームページでどう伝えるか</span><span class="arrow">›</span></a>
+            <a href="#faq"><span class="num">6．</span><span class="label">よくある質問</span><span class="arrow">›</span></a>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 1．全国 ===== -->
+  <section class="cw-section cw-section--tight" id="national">
+    <div class="container">
+      <div class="cw-wrap-wide">
+        <div class="cwb-chapter">
+          <h2>1．全国の状況</h2>
+          <p class="cwb-chapter-sub">民間企業の実雇用率は2.47％。前年より0.06ポイント上昇</p>
+        </div>
+      </div>
+      <div class="cw-wrap">
+        <p>令和8年6月1日時点で、民間企業に雇われている障害のある人は<strong>728,810.0人</strong>、実雇用率は<strong>2.47％</strong>で、前年より0.06ポイント上がりました。法定雇用率を達成した企業の割合は<strong>47.3％</strong>で、前年より1.3ポイント上がっています。</p>
+        <p>集計時点の民間企業の法定雇用率は2.5％でした。2026年7月1日からは<strong>2.7％</strong>に引き上げられています。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 2．一覧 ===== -->
+  <section class="cw-section cw-section--tight" id="ranking">
+    <div class="container">
+      <div class="cw-wrap-wide">
+        <div class="cw-banner cw-banner--overlay cw-chapter-banner cwb-chapter-banner">
+          <img src="../assets/images/comparisons/bright/chapter-compare.jpg" alt="職員2人が色とりどりのカードを並べて見比べているイラスト" width="1130" height="377" loading="lazy">
+          <div class="cw-banner-scrim"></div>
+          <div class="cw-banner-text">
+            <h2>2．47都道府県の実雇用率の一覧</h2>
+          </div>
+        </div>
+      </div>
+      <div class="cw-wrap">
+        <p class="cw-section-lead">民間企業の実雇用率の高い順です（同じ値は同じ順位）。上位5県に色を付けています。「前年との差」と「全国との差」の単位はポイントです。</p>
+        <div class="cwb-rank-wrap">
+          <table class="cwb-rank-table">
+            <thead>
+              <tr><th scope="col">順</th><th scope="col">都道府県</th><th scope="col">実雇用率</th><th scope="col">前年との差</th><th scope="col">達成企業の割合</th><th scope="col">全国との差</th></tr>
+            </thead>
+            <tbody>
+              <tr class="cwb-rank-national"><td>—</td><th scope="row">全国</th><td><strong>2.47％</strong></td><td>+0.06</td><td>47.3％</td><td>—</td></tr>
+              <tr><td>1</td><th scope="row">沖縄県</th><td class="cw-matrix-best"><strong>3.35％</strong></td><td>+0.08</td><td>58.4％</td><td>+0.88</td></tr>
+              <tr><td>2</td><th scope="row">佐賀県</th><td class="cw-matrix-best"><strong>3.04％</strong></td><td>+0.17</td><td>67.1％</td><td>+0.57</td></tr>
+              <tr><td>3</td><th scope="row">島根県</th><td class="cw-matrix-best"><strong>3.01％</strong></td><td>+0.12</td><td>68.0％</td><td>+0.54</td></tr>
+              <tr><td>4</td><th scope="row">奈良県</th><td class="cw-matrix-best"><strong>3.00％</strong></td><td>+0.06</td><td>58.0％</td><td>+0.53</td></tr>
+              <tr><td>5</td><th scope="row">長崎県</th><td class="cw-matrix-best"><strong>2.88％</strong></td><td>+0.04</td><td>57.7％</td><td>+0.41</td></tr>
+              <tr><td>6</td><th scope="row">和歌山県</th><td><strong>2.85％</strong></td><td>+0.08</td><td>59.6％</td><td>+0.38</td></tr>
+              <tr><td>7</td><th scope="row">宮崎県</th><td><strong>2.81％</strong></td><td>±0.00</td><td>62.9％</td><td>+0.34</td></tr>
+              <tr><td>7</td><th scope="row">大分県</th><td><strong>2.81％</strong></td><td>+0.16</td><td>59.4％</td><td>+0.34</td></tr>
+              <tr><td>9</td><th scope="row">山口県</th><td><strong>2.78％</strong></td><td>+0.07</td><td>53.4％</td><td>+0.31</td></tr>
+              <tr><td>10</td><th scope="row">鳥取県</th><td><strong>2.75％</strong></td><td>+0.13</td><td>57.3％</td><td>+0.28</td></tr>
+              <tr><td>11</td><th scope="row">福井県</th><td><strong>2.71％</strong></td><td>−0.01</td><td>61.1％</td><td>+0.24</td></tr>
+              <tr><td>12</td><th scope="row">鹿児島県</th><td><strong>2.68％</strong></td><td>+0.03</td><td>56.3％</td><td>+0.21</td></tr>
+              <tr><td>12</td><th scope="row">愛媛県</th><td><strong>2.68％</strong></td><td>+0.10</td><td>51.2％</td><td>+0.21</td></tr>
+              <tr><td>14</td><th scope="row">滋賀県</th><td><strong>2.66％</strong></td><td>−0.01</td><td>55.4％</td><td>+0.19</td></tr>
+              <tr><td>14</td><th scope="row">熊本県</th><td><strong>2.66％</strong></td><td>+0.11</td><td>54.4％</td><td>+0.19</td></tr>
+              <tr><td>16</td><th scope="row">石川県</th><td><strong>2.63％</strong></td><td>+0.06</td><td>51.4％</td><td>+0.16</td></tr>
+              <tr><td>17</td><th scope="row">北海道</th><td><strong>2.61％</strong></td><td>+0.04</td><td>50.6％</td><td>+0.14</td></tr>
+              <tr><td>18</td><th scope="row">広島県</th><td><strong>2.60％</strong></td><td>+0.06</td><td>49.1％</td><td>+0.13</td></tr>
+              <tr><td>19</td><th scope="row">岐阜県</th><td><strong>2.58％</strong></td><td>+0.06</td><td>55.2％</td><td>+0.11</td></tr>
+              <tr><td>20</td><th scope="row">高知県</th><td><strong>2.57％</strong></td><td>−0.03</td><td>58.5％</td><td>+0.10</td></tr>
+              <tr><td>21</td><th scope="row">三重県</th><td><strong>2.56％</strong></td><td>+0.04</td><td>60.1％</td><td>+0.09</td></tr>
+              <tr><td>22</td><th scope="row">秋田県</th><td><strong>2.55％</strong></td><td>+0.05</td><td>60.4％</td><td>+0.08</td></tr>
+              <tr><td>23</td><th scope="row">長野県</th><td><strong>2.54％</strong></td><td>+0.07</td><td>57.1％</td><td>+0.07</td></tr>
+              <tr><td>23</td><th scope="row">栃木県</th><td><strong>2.54％</strong></td><td>+0.04</td><td>54.2％</td><td>+0.07</td></tr>
+              <tr><td>25</td><th scope="row">新潟県</th><td><strong>2.52％</strong></td><td>+0.07</td><td>58.3％</td><td>+0.05</td></tr>
+              <tr><td>25</td><th scope="row">京都府</th><td><strong>2.52％</strong></td><td>+0.05</td><td>50.3％</td><td>+0.05</td></tr>
+              <tr><td>27</td><th scope="row">福岡県</th><td><strong>2.51％</strong></td><td>+0.09</td><td>49.1％</td><td>+0.04</td></tr>
+              <tr><td>28</td><th scope="row">岡山県</th><td><strong>2.50％</strong></td><td>+0.05</td><td>50.4％</td><td>+0.03</td></tr>
+              <tr><td>28</td><th scope="row">兵庫県</th><td><strong>2.50％</strong></td><td>+0.05</td><td>49.5％</td><td>+0.03</td></tr>
+              <tr><td>28</td><th scope="row">千葉県</th><td><strong>2.50％</strong></td><td>+0.07</td><td>46.3％</td><td>+0.03</td></tr>
+              <tr><td>31</td><th scope="row">岩手県</th><td><strong>2.49％</strong></td><td>+0.06</td><td>55.7％</td><td>+0.02</td></tr>
+              <tr><td>31</td><th scope="row">福島県</th><td><strong>2.49％</strong></td><td>+0.06</td><td>55.1％</td><td>+0.02</td></tr>
+              <tr><td>31</td><th scope="row">静岡県</th><td><strong>2.49％</strong></td><td>+0.05</td><td>53.9％</td><td>+0.02</td></tr>
+              <tr><td>31</td><th scope="row">埼玉県</th><td><strong>2.49％</strong></td><td>+0.03</td><td>46.4％</td><td>+0.02</td></tr>
+              <tr><td>31</td><th scope="row">神奈川県</th><td><strong>2.49％</strong></td><td>+0.07</td><td>45.4％</td><td>+0.02</td></tr>
+              <tr><td>36</td><th scope="row">青森県</th><td><strong>2.47％</strong></td><td>−0.01</td><td>54.0％</td><td>+0.00</td></tr>
+              <tr><td>36</td><th scope="row">大阪府</th><td><strong>2.47％</strong></td><td>+0.02</td><td>42.9％</td><td>+0.00</td></tr>
+              <tr><td>38</td><th scope="row">愛知県</th><td><strong>2.45％</strong></td><td>+0.05</td><td>47.7％</td><td>−0.02</td></tr>
+              <tr><td>39</td><th scope="row">徳島県</th><td><strong>2.42％</strong></td><td>+0.02</td><td>55.9％</td><td>−0.05</td></tr>
+              <tr><td>40</td><th scope="row">香川県</th><td><strong>2.41％</strong></td><td>+0.03</td><td>57.6％</td><td>−0.06</td></tr>
+              <tr><td>41</td><th scope="row">群馬県</th><td><strong>2.40％</strong></td><td>+0.05</td><td>54.5％</td><td>−0.07</td></tr>
+              <tr><td>42</td><th scope="row">富山県</th><td><strong>2.39％</strong></td><td>+0.04</td><td>48.9％</td><td>−0.08</td></tr>
+              <tr><td>42</td><th scope="row">茨城県</th><td><strong>2.39％</strong></td><td>+0.07</td><td>46.2％</td><td>−0.08</td></tr>
+              <tr><td>44</td><th scope="row">宮城県</th><td><strong>2.38％</strong></td><td>±0.00</td><td>50.7％</td><td>−0.09</td></tr>
+              <tr><td>45</td><th scope="row">東京都</th><td><strong>2.37％</strong></td><td>+0.07</td><td>33.0％</td><td>−0.10</td></tr>
+              <tr><td>46</td><th scope="row">山梨県</th><td><strong>2.36％</strong></td><td>+0.08</td><td>54.4％</td><td>−0.11</td></tr>
+              <tr><td>47</td><th scope="row">山形県</th><td><strong>2.29％</strong></td><td>−0.10</td><td>55.1％</td><td>−0.18</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="cw-note">
+          <p>※出典：厚生労働省「令和8年 障害者雇用状況の集計結果」の「都道府県別の実雇用率等の状況」（令和8年6月1日現在、民間企業）。順位と全国との差は、資料の数値から当サイトが計算しました。</p>
+          <p>※都道府県別の数値は、企業の主たる事業所（本社など）の所在地で集計されており、実際に働いている場所とは異なる場合があります。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 3．分かること ===== -->
+  <section class="cw-section" id="findings">
+    <div class="container">
+      <div class="cw-wrap-wide">
+        <div class="cwb-chapter">
+          <h2>3．一覧から分かること</h2>
+          <p class="cwb-chapter-sub">数字そのものから言えることだけを整理</p>
+        </div>
+      </div>
+      <div class="cw-wrap-wide">
+        <div class="cw-guide-grid">
+          <div class="cw-guide-card"><h3>3％を超えたのは4県</h3><p>沖縄県（3.35％）、佐賀県（3.04％）、島根県（3.01％）、奈良県（3.00％）が3％以上でした。集計時点の法定雇用率2.5％以上だったのは30道府県です。</p></div>
+          <div class="cw-guide-card"><h3>40都道府県で上昇、5県で下降</h3><p>前年より上がったのは40都道府県、変わらなかったのは宮城県と宮崎県、下がったのは山形県（−0.10）、高知県（−0.03）、青森県・福井県・滋賀県（各−0.01）でした。上がり幅が大きかったのは佐賀県（+0.17）、大分県（+0.16）、鳥取県（+0.13）です。</p></div>
+          <div class="cw-guide-card"><h3>達成企業の割合は島根県が最も高い</h3><p>法定雇用率を達成した企業の割合は、島根県（68.0％）、佐賀県（67.1％）、宮崎県（62.9％）が高く、東京都（33.0％）、大阪府（42.9％）、神奈川県（45.4％）が低くなっています。</p></div>
+          <div class="cw-guide-card"><h3>最も低いのは山形県</h3><p>実雇用率が最も低いのは山形県（2.29％）で、山梨県（2.36％）、東京都（2.37％）、宮城県（2.38％）が続きます。最も高い沖縄県との差は1.06ポイントでした。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 4．注意 ===== -->
+  <section class="cw-section cw-section--tight" id="caution">
+    <div class="container">
+      <div class="cw-wrap-wide">
+        <div class="cw-banner cw-banner--overlay cw-chapter-banner cwb-chapter-banner">
+          <img src="../assets/images/comparisons/bright/chapter-choose.jpg" alt="分かれ道の標識の前で、職員たちが地図を広げて相談しているイラスト" width="1130" height="377" loading="lazy">
+          <div class="cw-banner-scrim"></div>
+          <div class="cw-banner-text">
+            <h2>4．実雇用率を見るときの4つの注意</h2>
+          </div>
+        </div>
+      </div>
+      <div class="cw-wrap-wide">
+        <div class="cw-guide-grid">
+          <div class="cw-guide-card"><h3>1．本社の所在地で数えている</h3><p>都道府県別の数値は、企業の主たる事業所の所在地で集計されています。東京都などに本社がある大企業の、ほかの地域の職場で働く人も、本社の都道府県で数えられます。</p></div>
+          <div class="cw-guide-card"><h3>2．集計の対象は一定規模以上の企業</h3><p>この集計は、障害者を雇う義務のある規模の民間企業が報告したものです。それより小さな企業の状況は、この数字からは分かりません。</p></div>
+          <div class="cw-guide-card"><h3>3．率が高い＝働きやすい、とは限らない</h3><p>実雇用率は、雇われている人の割合です。仕事の内容、職場の配慮、定着のしやすさまでは分かりません。</p></div>
+          <div class="cw-guide-card"><h3>4．地域の支援機関に相談する</h3><p>一般就労をめざす場合は、ハローワークや障害者就業・生活支援センター、就労移行支援事業所などに相談しながら、実際の求人や職場を確かめましょう。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 5．事業所向け ===== -->
+  <section class="cw-section cw-section--tight" id="for-office">
+    <div class="container">
+      <div class="cw-wrap-wide">
+        <div class="cw-banner cw-banner--overlay cw-chapter-banner cwb-chapter-banner">
+          <img src="../assets/images/comparisons/bright/chapter-summary.jpg" alt="職員たちが笑顔でハイタッチをしているイラスト" width="1130" height="377" loading="lazy">
+          <div class="cw-banner-scrim"></div>
+          <div class="cw-banner-text">
+            <h2>5．事業所の方へ｜一般就労への支援をホームページでどう伝えるか</h2>
+          </div>
+        </div>
+      </div>
+      <div class="cw-wrap">
+        <p>法定雇用率の引き上げで、障害のある人を雇いたい企業は増えています。就労移行支援や就労定着支援、A型・B型の事業所は、利用を考えている人だけでなく、企業の採用担当者にもホームページを見てもらえる可能性があります。次のような情報をまとめて載せておくと、利用者さんにも企業にも、支援の中身が伝わります。</p>
+        <ul>
+          <li>就職までの流れと、訓練・支援の内容</li>
+          <li>実習先や就職先の業種の例（企業名は先方の了解を得てから）</li>
+          <li>就職後の定着支援の内容</li>
+          <li>企業向けの相談窓口や、実習の受け入れのお願い</li>
+        </ul>
+        <p>就労移行支援のホームページに載せたい情報や制作会社の選び方は、「<a href="shuro-iko-comparison.html">就労移行支援のホームページ制作会社の比較</a>」で詳しく紹介しています。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 6．よくある質問 ===== -->
+  <section class="cw-section cw-section--tight" id="faq">
+    <div class="container">
+      <div class="cw-wrap">
+        <h2 class="cw-faq-title">6．よくある質問</h2>
+        <details class="cw-faq-item"><summary>実雇用率と法定雇用率は、何が違うのですか？</summary><div class="cw-faq-a"><p>法定雇用率は、企業が雇わなければならない障害のある人の割合で、国が決めています。実雇用率は、企業が実際に雇っている割合です。民間企業の法定雇用率は、2026年7月1日から2.7％になりました。</p></div></details>
+        <details class="cw-faq-item"><summary>自分の都道府県の、もっとくわしい数字は分かりますか？</summary><div class="cw-faq-a"><p>各都道府県の労働局も、同じ集計の結果を公表しています。業種別・企業規模別などの数字が載っていることもあるため、お住まいの都道府県の労働局のホームページを確認してみましょう。</p></div></details>
+        <details class="cw-faq-item"><summary>この数字はいつ更新されますか？</summary><div class="cw-faq-a"><p>厚生労働省は、毎年6月1日時点の状況を集計し、例年12月ごろに公表しています。新しい集計結果が公表されたら、この記事も更新します。</p></div></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- RELATED:START -->
+  <section class="cw-section cw-section--tight cw-related-compare">
+    <div class="container">
+      <div class="cw-wrap">
+        <h2 class="cw-related-compare__title">関連する比較</h2>
+        <p class="cw-related-compare__label">地域別の比較</p>
+        <ul class="cw-related-compare__list">
+          <li><a href="b-kouchin-todofuken-comparison.html">B型の平均工賃（都道府県別）</a></li>
+          <li><a href="a-chingin-todofuken-comparison.html">A型の平均賃金（都道府県別）</a></li>
+        </ul>
+        <p class="cw-related-compare__label">ほかのジャンル</p>
+        <ul class="cw-related-compare__genres">
+          <li><a href="../#genre-homepage">ホームページ制作</a></li>
+          <li><a href="../#genre-saiyo">採用</a></li>
+          <li><a href="../#genre-shukyaku">集客</a></li>
+          <li><a href="../#genre-hasshin">情報発信</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <!-- RELATED:END -->
+
+  <!-- ===== 本記事の比較について（開示） ===== -->
+  <section class="cw-disclosure">
+    <div class="container">
+      <div class="cw-wrap">
+        <h2>本記事の比較について</h2>
+        <div class="cw-disclosure-box">
+          <p>本記事の数値は、厚生労働省「令和8年 障害者雇用状況の集計結果」（2026年12月18日公表）から引用しています。確認日は2026年12月26日です。順位と全国との差は、資料の数値をもとに当サイトが計算しました。</p>
+          <p>本記事は都道府県ごとの集計を比べたもので、個々の企業や事業所の評価や順位づけを目的としたものではありません。</p>
+          <p>当サイトは、ホームページ制作会社の一社である福祉ITパートナーの関連会社が運営しています。本記事に企業の掲載はなく、広告費・紹介料は受け取っていません。</p>
+          <p>主な出典：<a href="https://www.mhlw.go.jp/stf/newpage_78061.html" target="_blank" rel="noopener noreferrer">厚生労働省「令和8年 障害者雇用状況の集計結果」</a>／<a href="https://www.mhlw.go.jp/content/11704000/001781659.pdf" target="_blank" rel="noopener noreferrer">同 集計結果（PDF）</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+
+
+
+
+<footer class="site-footer">
+<div class="container">
+<p class="site-footer__sitename">福祉ホームページ制作比較ガイド</p>
+<nav class="site-footer__nav" aria-label="フッターナビゲーション">
+<ul>
+<li><a href="../">トップページ</a></li>
+<li><a href="../#comparisons">比較記事一覧</a></li>
+<li><a href="../blog/">お役立ち記事</a></li>
+<li><a href="../#criteria">比較基準</a></li>
+<li><a href="../about/">運営者情報・編集方針</a></li>
+</ul>
+</nav>
+<p class="site-footer__disclaimer">掲載情報は作成時点の公式情報をもとにしています。契約前に各社公式サイトで最新情報をご確認ください。</p>
+<p class="site-footer__disclosure">当サイトは、掲載企業の一社である福祉ITパートナーの関連会社が運営しています。</p>
+<p class="site-footer__copyright">&copy; 福祉ホームページ制作比較ガイド</p>
+</div>
+</footer>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
