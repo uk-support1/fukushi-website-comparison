@@ -394,5 +394,21 @@
     },
     "blogCta": false,
     "genre": "shukyaku"
+  },
+  {
+    "slug": "koyoritsu-todofuken",
+    "file": "comparisons/koyoritsu-todofuken-comparison.html",
+    "title": "障害者の雇用率｜都道府県別の比較",
+    "cardTitle": "障害者の雇用率（都道府県別）",
+    "desc": "厚生労働省の令和8年の集計をもとに、民間企業の障害者の実雇用率と法定雇用率の達成企業の割合を47都道府県で比較。",
+    "companies": 47,
+    "countLabel": "47都道府県を比較",
+    "infoDate": "2026年12月時点",
+    "cover": {
+      "catch": "障害者の雇用率／都道府県別",
+      "sub": "令和8年・厚生労働省の集計"
+    },
+    "blogCta": false,
+    "genre": "chiiki"
   }
 ]
