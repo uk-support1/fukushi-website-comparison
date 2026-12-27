@@ -410,5 +410,21 @@
     },
     "blogCta": false,
     "genre": "chiiki"
+  },
+  {
+    "slug": "hp-tool",
+    "file": "comparisons/hp-tool-comparison.html",
+    "title": "ホームページ作成ツール｜自分で作る場合の比較（福祉事業所向け）",
+    "cardTitle": "ホームページ作成ツール（自分で作る）",
+    "desc": "Googleサイト・STUDIO・WordPress＋エックスサーバーを、1年間の費用、独自ドメイン、作りやすさで比較。",
+    "companies": 3,
+    "countLabel": "3つのツールを比較",
+    "infoDate": "2026年12月時点",
+    "cover": {
+      "catch": "ホームページ作成ツール／自分で作る場合",
+      "sub": "1年間の費用と独自ドメイン"
+    },
+    "blogCta": false,
+    "genre": "hasshin"
   }
 ]
