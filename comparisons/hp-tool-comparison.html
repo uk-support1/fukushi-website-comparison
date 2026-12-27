@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Admin analytics exclusion: must run before gtag.js (?analytics=off / ?analytics=on) -->
+<script>
+(function(){
+  var ID='G-KNYX0KWWLY',K='ga_exclude',m=null,err=false,note=null;
+  function hasCk(){try{return /(?:^|;\s*)ga_exclude=1(?:;|$)/.test(document.cookie)}catch(e){return false}}
+  function hasLs(){try{return localStorage.getItem(K)==='1'}catch(e){return false}}
+  function isOn(){return hasCk()||hasLs()}
+  function put(v){
+    try{document.cookie=K+'='+(v?'1':'')+'; Path=/; SameSite=Lax; Max-Age='+(v?34560000:0)+(location.protocol==='https:'?'; Secure':'')}catch(e){}
+    try{if(v)localStorage.setItem(K,'1');else localStorage.removeItem(K)}catch(e){}
+  }
+  var q=location.search;
+  if(q.length>1){
+    var parts=q.slice(1).split('&'),keep=[];
+    for(var i=0;i<parts.length;i++){
+      var kv=parts[i].split('='),key=kv[0];
+      try{key=decodeURIComponent(key)}catch(e){}
+      var val=kv.slice(1).join('=');
+      if(key==='analytics'&&(val==='off'||val==='on'))m=val;else keep.push(parts[i]);
+    }
+    if(m){
+      put(m==='off');
+      err=m==='off'?!isOn():isOn();
+      note=err?'設定を保存できませんでした。ブラウザのCookie設定をご確認ください':m==='off'?'このブラウザはアクセス解析から除外されました':'アクセス解析の除外設定を解除しました';
+      try{history.replaceState(history.state,'',location.pathname+(keep.length?'?'+keep.join('&'):'')+location.hash)}catch(e){}
+    }
+  }
+  if(isOn()){window['ga-disable-'+ID]=true;if(!m)put(true)}
+  else if(m==='off'){window['ga-disable-'+ID]=true}
+  if(note){
+    var show=function(){
+      var d=document.createElement('div');
+      d.setAttribute('role','status');
+      d.textContent=note;
+      d.style.cssText='position:fixed;left:50%;bottom:20px;transform:translateX(-50%);max-width:calc(100% - 32px);padding:10px 16px;border-radius:6px;color:#fff;font:13px/1.6 sans-serif;z-index:2147483647;pointer-events:none;box-shadow:0 2px 8px rgba(0,0,0,.25);background:'+(err?'#b3401f':'#1e493c');
+      document.body.appendChild(d);
+      setTimeout(function(){if(d.parentNode)d.parentNode.removeChild(d)},4000);
+    };
+    if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',show);else show();
+  }
+})();
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KNYX0KWWLY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-KNYX0KWWLY');
+</script>
+
+<title>ホームページ作成ツール｜自分で作る場合の3つを1年間の費用で比較（福祉事業所向け・2026年版）｜福祉ホームページ制作比較ガイド</title>
+<meta name="description" content="福祉事業所がホームページを自分で作る場合の作成ツール3つ（Googleサイト・STUDIO・WordPress＋エックスサーバー）を、1年間の費用、独自ドメイン、作りやすさで比較。事業所の名義で管理するなどの注意点も。">
+<link rel="canonical" href="https://fukushi-hp-hikaku.com/comparisons/hp-tool-comparison.html">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="ホームページ作成ツール｜自分で作る場合の3つを1年間の費用で比較（福祉事業所向け・2026年版）">
+<meta property="og:description" content="福祉事業所がホームページを自分で作る場合の作成ツール3つ（Googleサイト・STUDIO・WordPress＋エックスサーバー）を、1年間の費用、独自ドメイン、作りやすさで比較。事業所の名義で管理するなどの注意点も。">
+<meta property="og:url" content="https://fukushi-hp-hikaku.com/comparisons/hp-tool-comparison.html">
+<meta property="og:site_name" content="福祉ホームページ制作比較ガイド">
+<meta property="og:image" content="https://fukushi-hp-hikaku.com/assets/images/comparisons/hp-tool/card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ホームページ作成ツール｜自分で作る場合の3つを1年間の費用で比較（福祉事業所向け・2026年版）">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "headline": "ホームページ作成ツール｜自分で作る場合の3つを1年間の費用で比較（福祉事業所向け・2026年版）",
+  "url": "https://fukushi-hp-hikaku.com/comparisons/hp-tool-comparison.html",
+  "datePublished": "2026-12-27",
+  "dateModified": "2026-12-27",
+  "image": "https://fukushi-hp-hikaku.com/assets/images/comparisons/hp-tool/card.jpg",
+  "publisher": {
+    "@type": "Organization",
+    "name": "福祉ホームページ制作比較ガイド"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://fukushi-hp-hikaku.com/" },
+    { "@type": "ListItem", "position": 2, "name": "ホームページ作成ツールの比較", "item": "https://fukushi-hp-hikaku.com/comparisons/hp-tool-comparison.html" }
+  ]
+}
+</script>
+
+<link rel="icon" href="../favicon.ico?v=3" sizes="any">
+<link rel="icon" type="image/png" sizes="16x16" href="../favicon-v3-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-v3-32x32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="../favicon-v3-48x48.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon-v3.png">
+<link rel="icon" type="image/png" sizes="192x192" href="https://fukushi-hp-hikaku.com/favicon-v3-192x192.png">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="theme-color" content="#1e493c">
+
+<link rel="stylesheet" href="../assets/css/base.css">
+<link rel="stylesheet" href="../assets/css/comparison.css">
+<link rel="stylesheet" href="../assets/css/theme-bright.css">
+</head>
+<body class="cw-page cw-theme-bright">
+
+<header class="site-header">
+<div class="container site-header__inner">
+<a class="site-header__logo" href="../">
+<span class="site-header__logo-icon"><img src="../assets/images/brand/logo.png" alt=""></span>
+<span class="site-header__logo-text">福祉ホームページ制作比較ガイド</span>
+</a>
+
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="global-nav">
+<span class="nav-toggle__bar"></span>
+<span class="nav-toggle__bar"></span>
+<span class="nav-toggle__bar"></span>
+</button>
+
+<nav class="global-nav" id="global-nav">
+<ul class="global-nav__list">
+<li class="global-nav__item"><a class="global-nav__link" href="../#comparisons">比較記事</a></li>
+<li class="global-nav__item"><a class="global-nav__link" href="../blog/">お役立ち記事</a></li>
+<li class="global-nav__item"><a class="global-nav__link" href="../#criteria">比較基準</a></li>
+<li class="global-nav__item"><a class="global-nav__link" href="../about/">運営者情報</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<main>
+
+  <!-- ===== ヒーロー ===== -->
+  <section class="cwb-hero">
+    <div class="container">
+      <div class="cwb-hero-inner">
+        <div>
+          <p class="cwb-hero-tag">情報発信の比較</p>
+          <h1>ホームページを自分で作る<br>作成ツール3つを1年間の費用で比較（2026年版）</h1>
+          <p class="cwb-hero-lead">制作会社に頼む前に、職員の手で作る方法も。独自ドメイン、スマホ表示、続けやすさで比べる</p>
+          <p class="cwb-hero-note">2026年12月27日時点の公式情報をもとに比較</p>
+          <a href="#compare-table" class="btn">まず比較表を見る</a>
+        </div>
+        <div class="cwb-hero-visual">
+          <ul class="cwb-hero-stats">
+            <li><strong>0円</strong>Googleサイトは無料で作って公開できる</li>
+            <li><strong>7,080円</strong>STUDIOで独自ドメインを使える最も安いプランの1年間</li>
+            <li><strong>13,200円</strong>WordPress用サーバーの1年間（ドメイン1つ無料）</li>
+            <li><strong>名前</strong>事業所の独自ドメインは、事業所の名義で</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 導入文・目次 ===== -->
+  <section class="cw-section cw-section--tight">
+    <div class="container">
+      <div class="cw-wrap">
+        <p>開業したばかりで予算が少ない、まずは事業所の基本情報だけ載せたい。そんなときは、ホームページを<strong>自分で作る</strong>方法もあります。いまは専門知識がなくても、画面の操作でページを作れるツールが増えています。</p>
+        <p>この記事では、<strong>3つの作成ツール</strong>（Googleサイト／STUDIO／WordPress＋レンタルサーバー）について、公式サイトで確認できた料金、独自ドメイン、スマホ表示を比べます。制作会社に頼む場合との違いや、福祉事業所が載せておきたい情報も整理します。</p>
+        <p>掲載順は、<strong>独自ドメインで公開する場合の1年間の費用（ツールの料金。ドメイン代は除く）の安い順</strong>です。「おすすめNo.1」を決める記事ではありません。</p>
+
+        <h2 class="cw-toc-title">目次</h2>
+        <div class="cw-toc-box">
+          <nav class="cw-toc" aria-label="目次">
+            <a href="#compare-table"><span class="num">1．</span><span class="label">3つの作成ツールの比較表</span><span class="arrow">›</span></a>
+            <a href="#by-purpose"><span class="num">2．</span><span class="label">事業所の状況別に選ぶ</span><span class="arrow">›</span></a>
+            <a href="#companies"><span class="num">3．</span><span class="label">3つの料金・特徴</span><span class="arrow">›</span></a>
+            <a href="#how-to-choose"><span class="num">4．</span><span class="label">自分で作るときの5つの注意</span><span class="arrow">›</span></a>
+            <a href="#summary"><span class="num">5．</span><span class="label">まとめ｜まず自分で作り、続かなければ相談する</span><span class="arrow">›</span></a>
+            <a href="#faq"><span class="num">6．</span><span class="label">よくある質問</span><span class="arrow">›</span></a>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 1．比較表 ===== -->
+  <section class="cw-section cw-section--tight" id="compare-table">
+    <div class="container">
+      <div class="cw-wrap-wide">
+        <div class="cw-banner cw-banner--overlay cw-chapter-banner cwb-chapter-banner">
+          <img src="../assets/images/comparisons/bright/chapter-compare.jpg" alt="職員2人が色とりどりのカードを並べて見比べているイラスト" width="1130" height="377" loading="lazy">
+          <div class="cw-banner-scrim"></div>
+          <div class="cw-banner-text">
+            <h2>1．3つの作成ツールの比較表</h2>
+          </div>
+        </div>
+        <p class="cw-section-lead">1年間の費用は、独自ドメインで公開できる最も安いプランを12か月使う場合の、ツール（サーバー）の料金です。ドメインの取得・更新の費用は、ドメインの登録事業者や種類で変わるため含めていません。</p>
+        <p class="cw-matrix-hint">← 左右にスライドして比較できます →</p>
+        <div class="cw-matrix-wrap">
+          <table class="cw-matrix-table">
+            <thead>
+              <tr>
+                <th scope="col"><span class="cw-matrix-sub">項目</span></th>
+                <th scope="col"><span class="cw-matrix-name">Googleサイト</span><span class="cw-matrix-type">Googleの無料ツール</span></th>
+                <th scope="col"><span class="cw-matrix-name">STUDIO</span><span class="cw-matrix-type">デザイン重視の作成ツール</span></th>
+                <th scope="col"><span class="cw-matrix-name">WordPress＋エックスサーバー</span><span class="cw-matrix-type">サーバーを借りて作る</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">1年間の費用<span class="cw-matrix-sub">独自ドメインで公開・ドメイン代は除く</span></th>
+                <td class="cw-matrix-price cw-matrix-best"><span class="cw-price-total">0円</span><span class="cw-price-break">ドメインは自分で取得して接続</span></td>
+                <td class="cw-matrix-price"><span class="cw-price-total">7,080円</span><span class="cw-price-break">Mini 年払い 月590円×12（月払いは月1,290円）。税の表記なし</span></td>
+                <td class="cw-matrix-price"><span class="cw-price-total">13,200円</span><span class="cw-price-break">スタンダード 12か月契約 月1,100円×12（税込・一括前払い）。初期費用0円</span></td>
+              </tr>
+              <tr>
+                <th scope="row">無料で始める</th>
+                <td class="cw-matrix-text cw-matrix-best">無料（sites.google.com のアドレス）</td>
+                <td class="cw-matrix-text">Freeプランあり（50ページまで、独自ドメインは使えない）</td>
+                <td class="cw-matrix-text">なし（WordPress自体は無料のソフト）</td>
+              </tr>
+              <tr>
+                <th scope="row">独自ドメイン</th>
+                <td class="cw-matrix-text">接続できる（所有権の確認が必要）</td>
+                <td class="cw-matrix-text">Miniプランから接続できる</td>
+                <td class="cw-matrix-text">12か月以上の契約で1つ永久無料（24か月以上で2つ）</td>
+              </tr>
+              <tr>
+                <th scope="row">作りやすさ</th>
+                <td class="cw-matrix-text">◎ 機能が少なく、迷いにくい</td>
+                <td class="cw-matrix-text">○ 自由に配置でき、デザインの幅が広い</td>
+                <td class="cw-matrix-text">△ 設定やテーマ選びに知識が必要</td>
+              </tr>
+              <tr>
+                <th scope="row">向いている事業所</th>
+                <td class="cw-matrix-text">まず費用をかけずに、基本情報を載せたい</td>
+                <td class="cw-matrix-text">見た目にこだわって、少ない費用で作りたい</td>
+                <td class="cw-matrix-text">ブログや機能を増やしながら、長く育てたい</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="cw-note">
+          <p>※確認日は2026年12月27日です。エックスサーバーは税込の表示、STUDIOは税込・税別の表記がないため表示の額のままです。</p>
+          <p>※作りやすさの◎○△は、各ツールの公式サイトの説明をもとにした当サイトの見方で、全ツールを同じ基準（機能の多さと、設定に必要な知識）で評価しています。</p>
+          <p>※Wix・Jimdo・ペライチなどのツールもありますが、今回は公式サイトで日本円の料金を確認できなかったため掲載していません。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 2．状況別 ===== -->
+  <section class="cw-section" id="by-purpose">
+    <div class="container">
+      <div class="cw-wrap-wide">
+        <div class="cw-banner cw-banner--overlay cw-chapter-banner cwb-chapter-banner">
+          <img src="../assets/images/comparisons/bright/chapter-choose.jpg" alt="分かれ道の標識の前で、職員たちが地図を広げて相談しているイラスト" width="1130" height="377" loading="lazy">
+          <div class="cw-banner-scrim"></div>
+          <div class="cw-banner-text">
+            <h2>2．事業所の状況別に選ぶ</h2>
+          </div>
+        </div>
+      </div>
+      <div class="cw-wrap-wide">
+        <div class="cw-pick-grid">
+          <div class="cw-purpose-card">
+            <span class="cw-purpose-label">開業前後で、まず情報を載せたい</span>
+            <div class="cw-purpose-recommend"><span class="cw-purpose-recommend-label">候補：</span><span class="cw-purpose-links"><a class="cw-purpose-btn" href="#googlesites">Googleサイト</a></span></div>
+            <p class="cw-purpose-desc">無料で作って公開できます。事業所の名前、住所、サービスの内容、連絡先、地図など、基本の情報を早く載せたいときに向いています。</p>
+          </div>
+          <div class="cw-purpose-card">
+            <span class="cw-purpose-label">見た目にもこだわりたい</span>
+            <div class="cw-purpose-recommend"><span class="cw-purpose-recommend-label">候補：</span><span class="cw-purpose-links"><a class="cw-purpose-btn" href="#studio">STUDIO</a></span></div>
+            <p class="cw-purpose-desc">画面の上で自由に配置できます。独自ドメインを使うなら、最も安いMiniプラン（年払いで月590円）から使えます。</p>
+          </div>
+          <div class="cw-purpose-card">
+            <span class="cw-purpose-label">ブログやお知らせを増やしたい</span>
+            <div class="cw-purpose-recommend"><span class="cw-purpose-recommend-label">候補：</span><span class="cw-purpose-links"><a class="cw-purpose-btn" href="#wordpress">WordPress</a></span></div>
+            <p class="cw-purpose-desc">記事の追加や機能の拡張がしやすく、長く育てたいホームページに向いています。そのぶん、更新やセキュリティの管理が必要です。</p>
+          </div>
+          <div class="cw-purpose-card">
+            <span class="cw-purpose-label">作る時間がない・続ける自信がない</span>
+            <div class="cw-purpose-recommend"><span class="cw-purpose-recommend-label">候補：</span><span class="cw-purpose-links"><a class="cw-purpose-btn" href="welfare-comparison.html">制作会社の比較を見る</a></span></div>
+            <p class="cw-purpose-desc">職員が作り、更新し続けるのが難しい場合は、制作会社に頼む方法もあります。福祉事業所向けの制作会社を、料金とサポートで比べています。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 3．各ツール ===== -->
+  <section class="cw-section cw-section--tight" id="companies">
+    <div class="container">
+      <div class="cw-wrap-wide">
+        <div class="cwb-chapter">
+          <h2>3．3つの料金・特徴</h2>
+          <p class="cwb-chapter-sub">良い点と注意点を、同じ基準で整理</p>
+        </div>
+      </div>
+      <div class="cw-wrap">
+        <div class="cw-company" id="googlesites">
+          <span class="cw-company-type">Googleの無料ツール</span>
+          <h2>Googleサイト</h2>
+          <p class="cw-company-lead">Googleアカウントがあれば使える、ホームページの作成ツールです。作ったサイトは sites.google.com のアドレスで公開でき、独自ドメイン（カスタムドメイン）を接続することもできます。</p>
+          <div class="cw-spec-grid cw-spec-grid--price">
+            <div class="cw-spec-item cw-spec-item--main"><span class="cw-spec-label">1年間の費用</span><span class="cw-spec-value cw-spec-value--main">0円</span></div>
+            <div class="cw-spec-item"><span class="cw-spec-label">独自ドメイン</span><span class="cw-spec-value cw-spec-value--sub">ドメインの登録事業者で取得し、Search Consoleで所有権を確認して接続（1サイトに最大5つ）。ドメイン代は別</span></div>
+          </div>
+          <h3>良い点</h3>
+          <ul>
+            <li>費用をかけずに、すぐ作って公開できる</li>
+            <li>機能が絞られていて、初めてでも迷いにくい</li>
+          </ul>
+          <h3>注意点</h3>
+          <ul>
+            <li>デザインや機能の自由度は低め</li>
+            <li>独自ドメインの接続は、DNSの設定など少し手間がかかる</li>
+          </ul>
+          <div class="cw-btn-row">
+            <a href="https://support.google.com/sites/answer/9068867?hl=ja" class="btn btn--outline" target="_blank" rel="noopener noreferrer">Googleサイトのヘルプ（カスタムドメイン）を見る ↗</a>
+          </div>
+        </div>
+
+        <div class="cw-company" id="studio">
+          <span class="cw-company-type">デザイン重視の作成ツール</span>
+          <h2>STUDIO</h2>
+          <p class="cw-company-lead">画面の上で文字や画像を自由に配置して、ホームページを作れるツールです。Freeプランでも50ページまで作れ、有料のMiniプランから独自ドメインを接続して公開できます。</p>
+          <div class="cw-spec-grid cw-spec-grid--price">
+            <div class="cw-spec-item cw-spec-item--main"><span class="cw-spec-label">1年間の費用</span><span class="cw-spec-value cw-spec-value--main">7,080円</span></div>
+            <div class="cw-spec-item"><span class="cw-spec-label">料金（年払い／月払い）</span><span class="cw-spec-value cw-spec-value--sub">Free 0円／Mini 月590円・1,290円／Personal 月1,190円・1,720円／Business 月3,980円・5,460円。税の表記なし</span></div>
+          </div>
+          <h3>良い点</h3>
+          <ul>
+            <li>デザインの自由度が高く、見た目を整えやすい</li>
+            <li>独自ドメインで公開できるプランが、年払いなら月590円から</li>
+          </ul>
+          <h3>注意点</h3>
+          <ul>
+            <li>Freeプランは独自ドメインを使えず、フォームの回答は100件まで</li>
+            <li>自由に配置できるぶん、スマホでの見え方も自分で確認する必要がある</li>
+          </ul>
+          <div class="cw-btn-row">
+            <a href="https://studio.design/ja/pricing" class="btn btn--outline" target="_blank" rel="noopener noreferrer">STUDIOの料金ページを見る ↗</a>
+          </div>
+        </div>
+
+        <div class="cw-company" id="wordpress">
+          <span class="cw-company-type">サーバーを借りて作る</span>
+          <h2>WordPress＋エックスサーバー</h2>
+          <p class="cw-company-lead">無料のソフトのWordPressを、レンタルサーバーに入れて作る方法です。ここでは、エックスサーバーの最も安いスタンダードプランで比べています。12か月以上の契約で、独自ドメインが1つ永久無料になります。</p>
+          <div class="cw-spec-grid cw-spec-grid--price">
+            <div class="cw-spec-item cw-spec-item--main"><span class="cw-spec-label">1年間の費用</span><span class="cw-spec-value cw-spec-value--main">13,200円</span></div>
+            <div class="cw-spec-item"><span class="cw-spec-label">スタンダード（税込・月額換算）</span><span class="cw-spec-value cw-spec-value--sub">3か月 1,320円／6か月 1,210円／12か月 1,100円／24か月 1,045円／36か月 990円。初期費用0円、契約期間分を一括前払い</span></div>
+          </div>
+          <h3>良い点</h3>
+          <ul>
+            <li>ドメイン代を含めて考えると、費用の見通しが立てやすい</li>
+            <li>ブログやお知らせ、問い合わせフォームなど、機能を増やしやすい</li>
+          </ul>
+          <h3>注意点</h3>
+          <ul>
+            <li>WordPressやプラグインの更新など、セキュリティの管理が必要</li>
+            <li>デザインのテーマ選びや設定に、ある程度の知識がいる</li>
+          </ul>
+          <p>管理のポイントは「<a href="../blog/wordpress-security-checklist/">WordPressのセキュリティ対策チェックリスト</a>」で解説しています。</p>
+          <div class="cw-btn-row">
+            <a href="https://www.xserver.ne.jp/price/index.php" class="btn btn--outline" target="_blank" rel="noopener noreferrer">エックスサーバーの料金ページを見る ↗</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 4．注意 ===== -->
+  <section class="cw-section" id="how-to-choose">
+    <div class="container">
+      <div class="cw-wrap-wide">
+        <div class="cwb-chapter">
+          <h2>4．自分で作るときの5つの注意</h2>
+          <p class="cwb-chapter-sub">作ったあとも、事業所の窓口として使い続けられるように</p>
+        </div>
+      </div>
+      <div class="cw-wrap-wide">
+        <div class="cw-guide-grid">
+          <div class="cw-guide-card">
+            <h3>1．アカウントとドメインは事業所の名義で</h3>
+            <p>職員の個人のアカウントで作ると、退職したときに更新できなくなります。ツールのアカウントやドメインは、事業所のメールアドレスで登録し、ログイン情報を事業所で管理しましょう。</p>
+          </div>
+          <div class="cw-guide-card">
+            <h3>2．スマホでの見え方を必ず確認する</h3>
+            <p>利用を考えている人やご家族の多くは、スマホでホームページを見ます。公開する前に、スマホで文字の大きさ、電話番号のタップ、地図の表示を確かめましょう。</p>
+          </div>
+          <div class="cw-guide-card">
+            <h3>3．載せておきたい情報をそろえる</h3>
+            <p>サービスの内容、対象の方、1日の流れ、営業日、住所と地図、連絡先は最低限そろえます。載せたい情報は「<a href="../blog/hp-must-have-contents/">ホームページに載せるべき項目チェックリスト</a>」も参考にしてください。</p>
+          </div>
+          <div class="cw-guide-card">
+            <h3>4．問い合わせフォームの個人情報に気をつける</h3>
+            <p>フォームで聞く項目は、連絡に必要なものだけにします。暗号化（SSL）されているかも確認しましょう。くわしくは「<a href="../blog/contact-form-personal-info/">問い合わせフォームと個人情報</a>」をご覧ください。</p>
+          </div>
+          <div class="cw-guide-card">
+            <h3>5．更新する人と頻度を決める</h3>
+            <p>情報が古いままのホームページは、かえって不安を与えます。誰が、どのくらいの頻度で更新するかを決めておきましょう。自分で作るか頼むかの考え方は「<a href="../blog/hp-builder-vs-agency/">自作か制作会社か｜作り方4パターンの比較</a>」で解説しています。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 5．まとめ ===== -->
+  <section class="cw-section cw-section--tight" id="summary">
+    <div class="container">
+      <div class="cw-wrap-wide">
+        <div class="cw-banner cw-banner--overlay cw-chapter-banner cwb-chapter-banner">
+          <img src="../assets/images/comparisons/bright/chapter-summary.jpg" alt="職員たちが笑顔でハイタッチをしているイラスト" width="1130" height="377" loading="lazy">
+          <div class="cw-banner-scrim"></div>
+          <div class="cw-banner-text">
+            <h2>5．まとめ｜まず自分で作り、続かなければ相談する</h2>
+          </div>
+        </div>
+      </div>
+      <div class="cw-wrap">
+        <p>ホームページは、<strong>無料や年1万円前後のツールでも自分で作れます</strong>。まずは基本の情報を載せて公開し、更新が続くか、問い合わせにつながるかを見てみましょう。</p>
+        <ul>
+          <li>費用をかけずに始めたい → Googleサイト（0円）</li>
+          <li>見た目にこだわりたい → STUDIO（1年7,080円～）</li>
+          <li>長く育てたい → WordPress＋エックスサーバー（1年13,200円、ドメイン1つ無料）</li>
+        </ul>
+        <p>作る時間がない、更新が続かない、と分かったら、制作会社に頼む方法もあります。福祉事業所向けの制作会社は「<a href="welfare-comparison.html">福祉事業所向けホームページ制作会社の比較</a>」で比べています。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 6．よくある質問 ===== -->
+  <section class="cw-section cw-section--tight" id="faq">
+    <div class="container">
+      <div class="cw-wrap">
+        <h2 class="cw-faq-title">6．よくある質問</h2>
+        <details class="cw-faq-item">
+          <summary>独自ドメインは必要ですか？</summary>
+          <div class="cw-faq-a">
+            <p>なくても公開はできますが、事業所の名前が入ったアドレスのほうが、名刺やチラシに載せたときに覚えてもらいやすく、信頼感も出ます。ツールを変えても同じアドレスを使い続けられる点も利点です。基本は「<a href="../blog/domain-server-ssl-basics/">ドメイン・サーバー・SSLの基本</a>」で解説しています。</p>
+          </div>
+        </details>
+        <details class="cw-faq-item">
+          <summary>途中で別のツールや制作会社に乗り換えられますか？</summary>
+          <div class="cw-faq-a">
+            <p>独自ドメインを事業所の名義で持っていれば、アドレスはそのままで乗り換えられます。ただし、ページの中身はツールごとに作り直しになることが多いため、文章や写真は手元にも保存しておきましょう。</p>
+          </div>
+        </details>
+        <details class="cw-faq-item">
+          <summary>情報公表システムに載っていれば、ホームページはいりませんか？</summary>
+          <div class="cw-faq-a">
+            <p>障害福祉サービス等情報公表システムには、事業所の基本情報が載ります。ホームページでは、事業所の雰囲気や1日の流れなど、利用を考えている人が知りたい情報を、事業所の言葉で伝えられます。くわしくは「<a href="../blog/kouhyou-gimu-website/">ホームページ等で公表すべき情報まとめ</a>」をご覧ください。</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- RELATED:START -->
+  <section class="cw-section cw-section--tight cw-related-compare">
+    <div class="container">
+      <div class="cw-wrap">
+        <h2 class="cw-related-compare__title">関連する比較</h2>
+        <p class="cw-related-compare__label">情報発信の比較</p>
+        <ul class="cw-related-compare__list">
+          <li><a href="sns-unyo-comparison.html">SNS運用の依頼先</a></li>
+          <li><a href="douga-seisaku-comparison.html">動画制作の依頼先</a></li>
+          <li><a href="koushin-daikou-comparison.html">ホームページ更新代行</a></li>
+          <li><a href="line-unyo-comparison.html">LINE公式アカウントの運用</a></li>
+        </ul>
+        <p class="cw-related-compare__label">ほかのジャンル</p>
+        <ul class="cw-related-compare__genres">
+          <li><a href="../#genre-homepage">ホームページ制作</a></li>
+          <li><a href="../#genre-saiyo">採用</a></li>
+          <li><a href="../#genre-shukyaku">集客</a></li>
+          <li><a href="../#genre-chiiki">地域別</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <!-- RELATED:END -->
+
+  <!-- ===== 本記事の比較について（開示） ===== -->
+  <section class="cw-disclosure">
+    <div class="container">
+      <div class="cw-wrap">
+        <h2>本記事の比較について</h2>
+        <div class="cw-disclosure-box">
+          <p>本記事は、各ツールの公式サイトとGoogleのヘルプで公開されている情報をもとに、ホームページを自分で作る場合の作成ツールの料金と内容を比較しています。確認日は2026年12月27日です。</p>
+          <p>1年間の費用は、独自ドメインで公開できる最も安いプランを12か月使う場合のツール（サーバー）の料金で、ドメインの費用は含めていません。掲載順は、その費用の安い順です。作りやすさの評価は、全ツールを同じ基準で行っています。</p>
+          <p>当サイトは、ホームページ制作会社の福祉ITパートナーの関連会社が運営しています。同社はホームページの制作を請け負う会社で、自分で作るための作成ツールは提供していないため、本記事には掲載していません。制作会社に頼む場合の比較は、別の記事で行っています。掲載した各ツールから、広告費・紹介料は受け取っていません。</p>
+          <p>掲載したのは、公式サイトで料金を確認できたツールの一部で、すべてを網羅したものではありません。料金やサービス内容は変更される場合があります。最新の情報は、各ツールの公式サイトで直接ご確認ください。</p>
+          <p>主な出典：<a href="https://support.google.com/sites/answer/9068867?hl=ja" target="_blank" rel="noopener noreferrer">Googleサイト ヘルプ（カスタムドメイン）</a>／<a href="https://studio.design/ja/pricing" target="_blank" rel="noopener noreferrer">STUDIO 料金</a>／<a href="https://www.xserver.ne.jp/price/index.php" target="_blank" rel="noopener noreferrer">エックスサーバー 料金</a>／<a href="https://www.xserver.ne.jp/" target="_blank" rel="noopener noreferrer">エックスサーバー（独自ドメイン永久無料）</a>／<a href="https://fukushi-it-partner.com/" target="_blank" rel="noopener noreferrer">福祉ITパートナー</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+
+
+
+
+<footer class="site-footer">
+<div class="container">
+<p class="site-footer__sitename">福祉ホームページ制作比較ガイド</p>
+<nav class="site-footer__nav" aria-label="フッターナビゲーション">
+<ul>
+<li><a href="../">トップページ</a></li>
+<li><a href="../#comparisons">比較記事一覧</a></li>
+<li><a href="../blog/">お役立ち記事</a></li>
+<li><a href="../#criteria">比較基準</a></li>
+<li><a href="../about/">運営者情報・編集方針</a></li>
+</ul>
+</nav>
+<p class="site-footer__disclaimer">掲載情報は作成時点の公式情報をもとにしています。契約前に各社公式サイトで最新情報をご確認ください。</p>
+<p class="site-footer__disclosure">当サイトは、掲載企業の一社である福祉ITパートナーの関連会社が運営しています。</p>
+<p class="site-footer__copyright">&copy; 福祉ホームページ制作比較ガイド</p>
+</div>
+</footer>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
