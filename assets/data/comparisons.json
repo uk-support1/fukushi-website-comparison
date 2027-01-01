@@ -426,5 +426,21 @@
     },
     "blogCta": false,
     "genre": "hasshin"
+  },
+  {
+    "slug": "shashin-satsuei",
+    "file": "comparisons/shashin-satsuei-comparison.html",
+    "title": "写真の出張撮影｜自分で・依頼先2社の比較（福祉事業所向け）",
+    "cardTitle": "写真の出張撮影",
+    "desc": "自分で撮る・PIXTAオンデマンド・フォトサービスを、2時間撮影の費用、対応エリア、納品で比較。写真の同意の注意点も。",
+    "companies": 3,
+    "countLabel": "3つの方法を比較",
+    "infoDate": "2027年1月時点",
+    "cover": {
+      "catch": "写真の出張撮影／3つの方法の比較",
+      "sub": "2時間撮影の費用と対応エリア"
+    },
+    "blogCta": false,
+    "genre": "hasshin"
   }
 ]
