@@ -442,5 +442,21 @@
     },
     "blogCta": false,
     "genre": "hasshin"
+  },
+  {
+    "slug": "posting",
+    "file": "comparisons/posting-comparison.html",
+    "title": "チラシの配布（ポスティング・新聞折込）｜4つの比較（福祉事業所向け）",
+    "cardTitle": "チラシの配布（ポスティング・新聞折込）",
+    "desc": "自分たちで配る・ラクスルのポスティング・新聞折込・日本郵便のタウンメールを、5,000枚の配布費用、届く相手、エリアの指定で比較。",
+    "companies": 4,
+    "countLabel": "4つの配り方を比較",
+    "infoDate": "2027年1月時点",
+    "cover": {
+      "catch": "チラシの配布／4つの配り方の比較",
+      "sub": "5,000枚の配布費用とエリア"
+    },
+    "blogCta": false,
+    "genre": "shukyaku"
   }
 ]
